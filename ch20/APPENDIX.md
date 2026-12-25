@@ -76,7 +76,7 @@ Every proposed verse below scans cleanly as *āryā* (`30 + 27` morae, 0 faults,
   > वर्गादिष्वसमयुजः क्रमोत्क्रमाद्वर्धयेत् पादान् ॥
   *Increase the first foot and decrease the last foot by 1 each time until they swap places. In the varga and the other classes, increase the odd and even feet in direct and reverse order.*
 
-- **`20.3` (`MS 3`) — `open`** *(proposed edit `द्व्याद्याः` → `द्व्याद्यान्`; Table 1 confirms *prastāra*; exact *sopa* / *yavamadhya* rule open)*
+- **`20.3` (`MS 3`) — `open`** *(adopted `द्व्याद्याः` → `द्व्याद्यान्`; Table 1 confirms *prastāra*; exact *sopa* / *yavamadhya* rule open)*
   > एकैकेन द्व्याद्यान् सोपेष्वधिकेषु तत्प्रतिष्ठेषु ।
   > वर्गादिरभीष्टान्तः प्रस्तारो भवति यवमध्यः ॥
   *Increase the 2nd and onward feet by 1 each in the sopa forms and in larger meters founded on that Pratiṣṭhā base [v.l. entered therein]. The listing that begins with varga and ends with the desired meter is barley-bellied [v.l. arises from the barley-middle].*
@@ -91,7 +91,7 @@ Every proposed verse below scans cleanly as *āryā* (`30 + 27` morae, 0 faults,
   > रूपाद्युद्धृतघाते वर्गाद्यानां परा संख्या ॥
   *Starting from the number of terms, take as many numbers increasing by 1 as the number of feet minus 1. Multiply them together and divide by the product of 1, 2, and so on up to the same count. That gives the final count for the varga and the other classes.*
 
-- **`20.6` (`MS 6`) — `probable`** *(proposed edit `अर्धाद्द्विगुणा` → 1497 MS `अध्वा द्विगुणा`; Table 1 labels *prastāra*, while `20.6b` echoes the `2S - 1` writing-space formula of Piṅgala's Ṛk recension / Kedāra 6.9 and `20.19`)*
+- **`20.6` (`MS 6`) — `probable`** *(adopted `अर्धाद्द्विगुणा` → 1497 MS `अध्वा द्विगुणा`; Table 1 labels *prastāra*, while `20.6b` echoes the `2S - 1` writing-space formula of Piṅgala's Ṛk recension / Kedāra 6.9 and `20.19`)*
   > रूपाधिकपादार्धे विषमेषूर्ध्वः समेषु पादार्धे ।
   > अध्वा द्विगुणा व्येकाङ्गुलान्यधस्तस्य सर्वेषाम् ॥
   *When the number of feet is odd, the upper part stands at half of 1 more than the number of feet, and when even, at half the number of feet. Below it, for all of them, the writing space is twice the count less 1 digits.*
@@ -111,7 +111,7 @@ Every proposed verse below scans cleanly as *āryā* (`30 + 27` morae, 0 faults,
   > विषमायां व्येकायां दलं क्रमादुत्क्रमात्सैकम् ॥
   *With the middle values formed and halved, when the count is even, add the half in direct order and in reverse order. When the count is odd, subtract 1, then add the half in direct order and the half plus 1 in reverse order.*
 
-- **`20.10` (`MS 10`) — `open`** *(proposed edit `कल्प्योपचिते` → 1497 MS `कल्प्योपचितो`; Table 1 confirms `uddiṣṭa (alternative)`; `20.10b` verified as inverse of `20.8`, `20.10a` open)*
+- **`20.10` (`MS 10`) — `open`** *(adopted `कल्प्योपचिते` → 1497 MS `कल्प्योपचितो`; Table 1 confirms `uddiṣṭa (alternative)`; `20.10b` verified as inverse of `20.8`, `20.10a` open)*
   > समसंख्यायां सोपात् क्रमोत्क्रमाभ्यां तथैव विषमायाम् ।
   > कल्प्योपचितो दृष्टे प्रथमः शेषाक्षराण्यन्ते ॥
   *When the count is even, proceed from the sopa in direct and reverse order, and likewise when it is odd. When [an entry] is given, the first [foot yields] the accumulated layout-count, and the remaining syllables go at the end.*
@@ -128,7 +128,7 @@ Every proposed verse below scans cleanly as *āryā* (`30 + 27` morae, 0 faults,
   > न्यासो वर्गोऽन्योनः प्रस्तारोऽर्धसमविषमाणाम् ॥
   *Below the first [unexhausted] entry, place the next pattern; keep the rest the same, and place the first pattern before it. That layout, the square less the other [class], is the listing of half-equal and uneven meters.*
 
-- **`20.13` (`MS 13`) — `probable`** *(proposed avagraha `नष्टेऽन्त्यात्`; Table 1 confirms *naṣṭa*; meter rules out a simple copyist swap with `उद्दिष्टे`, and `20.13a` Horner multiplication $x \mapsto x K_i - (K_i - p_i)$ runs meter → index; single vs. two-step equal-meter reduction in `20.13b` awaits commentaries)*
+- **`20.13` (`MS 13`) — `probable`** *(adopted avagraha `नष्टेऽन्त्यात्`; Table 1 confirms *naṣṭa*; meter rules out a simple copyist swap with `उद्दिष्टे`, and `20.13a` Horner multiplication $x \mapsto x K_i - (K_i - p_i)$ runs meter → index; single vs. two-step equal-meter reduction in `20.13b` awaits commentaries)*
   > नष्टेऽन्त्यात् स्वाधस्थोनकल्पघातोऽर्धतुल्यविषमाणाम् ।
   > व्येकः पृथक् स्ववर्गोद्धृतः फलं तुल्यकल्पानाम् ॥
   *When finding what is lost for half-equal and uneven meters, start from the last foot, multiply by each foot's pattern-count, and subtract the patterns standing below it. For meters with equal pattern-counts, subtract 1, set it aside separately, and divide by its own count or its square to get the result.*
@@ -158,12 +158,12 @@ Every proposed verse below scans cleanly as *āryā* (`30 + 27` morae, 0 faults,
   > द्विगुणान्तैः संशुद्धैर्वर्गपरैर्मन्दरो लघुभिः ॥
   *Set the light-syllable count at the beginning and halve it onward as far as it clears, subtracting the preceding divided entries down below. With the doubled last entries subtracted after the square, that is the Mandara by light syllables.*
 
-- **`20.18` (`MS 19`) — `probable`** *(proposed edit `प्रस्तारादुक्तवद्` → MS/1966 `प्रस्ताराद्युक्तवद्`; Table 1 reveals title `akṣara-yantra`, left for further study)*
+- **`20.18` (`MS 19`) — `probable`** *(adopted `प्रस्तारादुक्तवद्` → MS/1966 `प्रस्ताराद्युक्तवद्`; Table 1 reveals title `akṣara-yantra`, left for further study)*
   > कृत्वाधोऽधः कल्प्यान्येकाद्येकोत्तरानधस्तेषाम् ।
   > स्वात्परतोऽन्यैक्यमधः प्रस्ताराद्युक्तवदिहाद्यैः ॥
   *Set the places one below another, and below them write the numbers from 1 upward with a common difference of 1. Below each entry, write the sum of the other entries after it. With the first entries here, prastāra and the rest work just as stated before.*
 
-- **`20.19` (`MS 20`) — `proved by calculation`** *(proposed edit `षष्ट्येका ... स्यात्` → MS/1966 `षष्ट्यैका ... ध्वा`; Table 1 confirms *adhvan*, matching Piṅgala's Ṛk recension `ekone 'dhvā` and Kedāra 6.9)*
+- **`20.19` (`MS 20`) — `proved by calculation`** *(adopted `षष्ट्येका ... स्यात्` → MS/1966 `षष्ट्यैका ... ध्वा`; Table 1 confirms *adhvan*, matching Piṅgala's Ṛk recension `ekone 'dhvā` and Kedāra 6.9)*
   > गुरुषष्ट्यैका विघटी द्विगुणा व्येकाङ्गुलानि संख्याध्वा ।
   > विंशतिरार्या विंशश्छन्दश्चित्युत्तरोऽध्यायः ॥
   *Sixty heavy syllables make 1 vighaṭī. The writing space is twice the count less 1 digits. This is the twentieth chapter, the Supplement on the Stack of Meters, in 20 āryā verses.*

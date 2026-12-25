@@ -1824,13 +1824,13 @@ Complete working English translation of all 25 chapters (**1,099 verses**), tran
 
 **20.2.** Add 1 to the first foot and subtract 1 from the last foot, step by step, until they reverse places. In the varga and the other classes, increase the odd and even feet in direct and reverse order.
 
-**20.3.** Increase by 1 each time for meters of 2 feet and upward, in the sopa forms and in larger meters founded on that Pratiṣṭhā base. The listing that starts with varga and ends with the desired meter is barley-bellied.
+**20.3.** Increase the 2nd and onward feet by 1 each in the sopa forms and in larger meters founded on that Pratiṣṭhā base. The listing that starts with varga and ends with the desired meter is barley-bellied.
 
 **20.4.** The last foot minus 3 is the total count for 2-footed meters. From this you get the separate counts for 3-footed meters and upward. Write those numbers one below another, each 1 less than the one above, and separately add upward from 1 at the bottom.
 
 **20.5.** Start from the number of terms and take as many syllable counts as the number of feet minus 1, increasing by 1 at each step. Multiply them together and divide by the product of 1, 2, and so on up to the same count. That gives the final count for the varga and the other classes.
 
-**20.6.** When the number of feet is odd, the upper part stands at half of 1 more than the number of feet, and when even, at half the number of feet. Below it, for all of them, from the half onward, take twice the count minus 1 digits.
+**20.6.** When the number of feet is odd, the upper part stands at half of 1 more than the number of feet, and when even, at half the number of feet. Below it, for all of them, the writing space is twice the count less 1 digits.
 
 **20.7.** Work with the middle values, with those diminished by half, with the feet in direct order, and with the equal feet in reverse order and the rest. When the number is odd, remove the value minus 1 in the middle, and form the first ones from this.
 
@@ -1838,7 +1838,7 @@ Complete working English translation of all 25 chapters (**1,099 verses**), tran
 
 **20.9.** Take the middle numbers you have formed and halve them. When the count is even, add the half in direct order and in reverse order. When the count is odd, subtract 1, then add the half in direct order and the half plus 1 in reverse order.
 
-**20.10.** When the count is even, proceed from the sopa in direct and reverse order, and do the same when the count is odd. Once you have arranged the accumulated table and the entry is given, you get the first foot, and the remaining syllables go in the last foot.
+**20.10.** When the count is even, proceed from the sopa in direct and reverse order, and do the same when the count is odd. When an entry is given, the first foot yields the accumulated layout-count, and the remaining syllables go at the end.
 
 **20.11.** The count of equal, half-equal, and uneven meters is the product of the patterns of a foot, of a half-verse, and of the whole verse. Take the product of its own first count with the other feet, and for the class after it, take the product of the preceding counts with the count plus 1.
 
@@ -1856,9 +1856,9 @@ Complete working English translation of all 25 chapters (**1,099 verses**), tran
 
 **20.17.** Set the count of light-syllable meters at the beginning and halve it onward. Go down row by row and subtract the preceding divided entries as far as it clears. With the doubled last entries subtracted after the square, you get the Mandara by light syllables.
 
-**20.18.** Set the arrangements one below another, and below them write the numbers from 1 upward with a common difference of 1. Below each entry, write the sum of the other entries after it. From the listing, work here with the first entries just as stated before.
+**20.18.** Set the arrangements one below another, and below them write the numbers from 1 upward with a common difference of 1. Below each entry, write the sum of the other entries after it. With the first entries here, prastāra and the rest work just as stated before.
 
-**20.19.** Sixty heavy syllables make 1 vighaṭī. Twice the count, less 1, is the number of digits. This is the twentieth chapter, the Supplement on the Stack of Meters, in 20 āryā verses.
+**20.19.** Sixty heavy syllables make 1 vighaṭī. The writing space is twice the count less 1 digits. This is the twentieth chapter, the Supplement on the Stack of Meters, in 20 āryā verses.
 
 ## Chapter 21
 
