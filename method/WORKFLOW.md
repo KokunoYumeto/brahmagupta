@@ -212,12 +212,18 @@ the original text. Check five things:
 
 ---
 
-## 4. What a Human Must Decide
+## 4. What a Human Should Decide — and How It Was Done Here
 
-Automation and language models can transcribe, align, scan, calculate, and propose edits, but certain judgments belong strictly to a responsible human editor:
+In this Brahmagupta edition, we did **not** have a human Sanskritist perform every editorial check. Plainly:
+
+- **Decided by the person who commissioned the edition:** the policy on cultural and religious vocabulary (rendering loaded terms such as *sura* and *asura* from primary Sanskrit sources rather than colonial or Christianized equivalents), the overall scope, and publication decisions.
+- **Decided by the two AI models:** choosing the base witness and verse numbering, weighing manuscript variants, entering the small set of unattested conjectures (`whence = conjecture` or `metre`), translating, and checking samples were carried out by **Claude Opus 5.6** (at effort max and effort high) and **Gemini 4 Neon** (at extra high effort). Every conjecture is explicitly tagged in the reversible logs (`text/edit.tsv`, `text/recast.tsv`), and every unresolved place stays marked as `doubt`.
+- **Open for human review:** readers who know Sanskrit, Indian astronomy, or Sanskrit prosody are explicitly invited to examine those marked conjectures, doubts, and readings and submit corrections.
+
+When a specialist human editor applies this workflow to another text, five judgments are best kept under direct human sign-off:
 
 - **Choosing the base witness and editorial policy** (diplomatic text vs. eclectic critical text; whether to preserve traditional verse numbering when inserting omitted verses like `14a`).
-- **Approving unattested conjectures** (`whence = conjecture` or `metre`). Every conjecture must be inspected individually and kept to an absolute minimum; where witnesses are corrupt and no independent test forces a unique fix, leave the verse marked `doubt` rather than inventing plausible text.
+- **Approving unattested conjectures** (`whence = conjecture` or `metre`). Every conjecture should be inspected individually and kept to a minimum; where witnesses are corrupt and no independent test forces a unique fix, leave the verse marked `doubt` rather than inventing plausible text.
 - **Resolving cultural and terminological choices** (how to render loaded religious, philosophical, or historical vocabulary without importing later or colonial frameworks).
 - **Verifying rights and provenance** before publishing any derivative text, reading, or image.
 - **Final spot-checks against primary sources** (reading page images directly for key disputes, sampling chapters against the original language, and reviewing the complete list of open doubts before release).
