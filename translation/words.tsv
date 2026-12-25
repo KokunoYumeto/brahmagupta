@@ -1,0 +1,75 @@
+Sanskrit	glossary	found in 39 parts	status
+siddhānta	siddhānta	siddhānta (12); siddhāntas (1)	aligned
+tantra	treatise	treatises (38); treatise (5)	aligned
+gaṇita	mathematics, calculation	mathematics (5); calculation (26); calculations (1)	aligned
+gaṇaka	mathematician	mathematician (30); mathematicians (2)	aligned
+ācārya	master	master (7); masters (3)	aligned
+daivavid, sāṃvatsara	astronomer	astronomers (1)	aligned
+sura, deva, amara	the shining ones	shining ones (8)	aligned (0 gods/bright powers)
+asura, daitya	the elder ones	elder ones (7)	aligned (0 demons/dark powers)
+pitṛ	ancestors	ancestors (3)	aligned
+ṛṣi	sage	sage (3)	aligned (0 seers)
+śruti	the Veda (geometry: hypotenuse)	Veda (3); hypotenuse (107); hypotenuses (6)	aligned (context-distinct)
+smṛti	the remembered teachings	remembered teachings (10)	aligned
+tārāgraha	star-planet	star-planets (1)	aligned
+saura; cāndra; sāvana; nākṣatra	solar; lunar; civil; sidereal	solar (34); lunar (154); civil (32); sidereal (5)	aligned
+adhimāsa	intercalary month	intercalary months (36); intercalary-month (8)	aligned
+avama, ūnarātra, kṣayāha	omitted lunar day	omitted lunar days (37); omitted-lunar-day (8); omitted lunar day (2)	aligned
+tithi	lunar day	lunar days (77); lunar day (48); lunar-day (10); tithi (1)	aligned (1.24 defines 'A tithi is a lunar day')
+parvan	syzygy, new or full moon	syzygy (4); syzygies (3); new and full moons (1)	aligned
+pakṣa	half month	half month (10)	harmonized (17.02, 21.35: half-month -> half month)
+karaṇa (calendar)	half lunar day	half lunar days (6); half lunar day (2)	aligned
+ghaṭikā, nāḍikā; vināḍikā; prāṇa	ghaṭikā, nāḍikā; vināḍikā; prāṇa	ghaṭikās (111); ghaṭikā (13); nāḍikās (50); nāḍikā (5); vināḍikās (9); vināḍikā (4); prāṇas (59); prāṇa (2)	aligned
+yojana; hasta; aṅgula	yojana; cubit; digit	yojanas (11); cubit (1); digits (16); digit (11)	aligned
+mandocca; śīghrocca	slow apogee; fast apogee	slow apogee (23); slow apogees (12); fast apogee (35); fast apogees (7)	aligned (bare 'apogee' only when generic or Sun/Moon's sole apogee)
+manda-phala; śīghra-phala	slow correction; fast correction	slow correction (15); fast correction (10)	aligned
+kendra	anomaly	anomaly (31); anomalies (1)	aligned
+paridhi; nīcoccavṛtta	circumference, epicycle	epicycle (29); epicycles (16); circumference (24)	aligned
+bhukti, gati	daily motion	daily motion (81); daily motions (18)	aligned
+vakra; anuvakra	retrograde; retrograde ends	retrograde ends (1); retrograde (21)	aligned (anuvakra = retrograde ends)
+kakṣā	orbit	orbit (18); orbits (8)	aligned
+trijyā	Radius	Radius (120)	aligned (50/50 capitalized; lowercase 'radius' only for non-trijyā circles/day radius)
+jyā, jīvā; koṭijyā; utkramajyā	Sine; Cosine; Versed Sine	Sine (372); Sines (39); Cosine (11); Versed Sine (18); Versed Sines (4)	aligned (0 lowercase sine/cosine/versed sine)
+bhujaphala; koṭiphala	base result; upright result	base result (10); upright result (3)	aligned
+krānti, apakrama; vikṣepa	declination; latitude	declination (78); declinations (7); latitude (139); latitudes (11)	aligned
+akṣa; lamba, avalambaka	geographical latitude; colatitude (geometry: perpendicular)	geographical latitude (36); colatitude (30); perpendicular (12); perpendiculars (2)	aligned
+viṣuvacchāyā, palabhā	equinoctial shadow	equinoctial shadow (36)	aligned
+svāhorātra, dyujyā	day circle, day radius	day circle (7); day circles (1); day radius (17); day radii (2)	aligned
+kṣitijyā, kujyā	Earth Sine	Earth Sine (14)	aligned
+caradala, carārdha; kṣayavṛddhijyā	ascensional difference; Sine of decrease and increase	ascensional difference (49); ascensional differences (2); Sine of decrease and increase (7)	harmonized (3.29 aligned with 2.58, 3.34)
+unmaṇḍala	six o'clock circle	six o'clock circle (4)	aligned
+kṣitija; samamaṇḍala; yāmyottara; khamadhya	horizon; prime vertical; meridian; zenith	horizon (20); prime vertical (19); meridian (10); zenith (42)	aligned
+deśāntara; rekhā	difference of longitude; prime meridian	difference of longitude (12); prime meridian (6)	aligned
+lagna, vilagna; astalagna	ascendant; descendant	ascendant (68); ascendants (3); descendant (20)	aligned
+vitribhalagna	ascendant minus 3 signs	ascendant minus 3 signs (12)	harmonized (all 12 occurrences now 'ascendant minus 3 signs')
+rāśyudaya	rising time of a sign	rising times (25); rising time (4)	aligned
+śaṅku; dṛgjyā; agrā	gnomon / Sine of the altitude; Sine of the zenith distance; Sine of the amplitude	gnomon (96); gnomons (8); Sine of the altitude (20); Sine of the zenith distance (23); Sine of the amplitude (32)	aligned
+śaṅkutala, nṛtala	base of the gnomon (physical ground point: foot of the gnomon)	base of the gnomon (15); foot of the gnomon (5); foot of a gnomon (2)	intentional distinction (10.42 distinguishes astronomical segment śaṅkutala = h tan φ from physical foot on ground)
+dṛkkṣepa; dṛggati	Sine of the zenith distance / altitude of the highest point of the ecliptic	zenith distance of the highest point of the ecliptic (4); altitude of the highest point of the ecliptic (1)	aligned
+lambana; nati, avanati	parallax in longitude; parallax in latitude	parallax in longitude (17); parallax in latitude (16)	aligned
+grāsa; grāhaka, grāhya; chādaka, chādya	the bite; the one that seizes/is seized; covers/is covered	bite (29); seizes (8); seized (10); covers (15); cover (4); covered (5)	aligned (0 obscured part)
+sparśa, pragraha; nimīlana; unmīlana; mokṣa	the touch; the closing; the opening; the release	the touch (15); the closing (7); the opening (8); the release (12)	aligned (0 first/last contact; 'contact circle' in 16.04-05 is samparkamaṇḍala)
+sthiti; vimarda; valana; parilekha	duration; totality; deflection; drawing	duration (30); durations (1); totality (12); deflection (16); drawing (11); drawings (3)	aligned
+śṛṅgonnati; śukla	elevation of the horn; bright part	elevation of the horn (6); elevation of the Moon's horn (5); bright part (16)	aligned
+grahayuti; dṛkkarman; kālāṃśa	conjunction; correction for the observer; degrees of time	conjunction (37); conjunctions (7); correction for the observer (5); degrees of time (7)	aligned (dṛṣṭibhāga/dṛgaṃśa in 6.13, 9.03 = degrees of visibility)
+pradakṣiṇa	clockwise	clockwise (4)	aligned (shrine note included)
+bhārdha	half a circle / half the circle of asterisms	half a circle (14); half the circle (4)	harmonized (19.11: half the zodiac -> half a circle; 0 'zodiac' left)
+tripraśna	the three questions	Three Questions (5); three questions (3)	harmonized (10.45, 10.65: three problems -> three questions)
+uttara (chapter title)	Supplement	Supplement on (5); supplement on (3); Supplement to (2)	harmonized (2.67, 14.55, 15.60 aligned to Supplement/supplement)
+pramāṇa, phala, icchā	the measure, the fruit, the wish	the measure (10); the fruit (6); the wish (3)	aligned (0 argument/demand/requisition)
+sthūla; sūkṣma	rough; exact	rough (10); exact (37)	aligned (12.50 sthūla = coarse grain; 8.07 āsanna = approximate)
+hṛdaya, hṛdayarajju	heart, heart-rope	heart-rope (1); heart (4)	aligned (0 circumradius/central line)
+viṣama, aviṣama (quadrilaterals)	uneven, not uneven	uneven (16); not uneven (2)	aligned (0 scalene/trapezium)
+kuṭṭaka, kuṭṭākāra	the grinder, the grinding	grinder (17); grinding (7)	aligned (0 pulverizer in body)
+dhana, sva; ṛṇa; śūnya, kha	positive; negative; zero	positive (80); negative (80); zero (22)	aligned (wealth/debt/sky in NOTES)
+varṇa	color	color (13); colors (4)	aligned (0 colours)
+madhyamāharaṇa	taking away the middle term	taking away the middle term (1)	aligned (0 elimination of the middle term)
+bhāvita	product of unknowns	product of unknowns (5)	aligned
+vargaprakṛti	square-nature	square-nature (1)	aligned (0 affected square)
+kaniṣṭha, ādya; jyeṣṭha, antya	lesser root; greater root	lesser root (6); lesser roots (2); greater root (8); greater roots (1)	aligned (0 first/last root)
+kṣepa, prakṣepa; śodhaka	additive; subtractive	additive (10); additives (1); subtractive (4); subtractives (1)	aligned
+vajravadha	the thunderbolt product	thunderbolt products (1)	aligned (0 cross product)
+karaṇī	surd	surd (3); surds (2)	aligned
+khāta; citi; krākacika; rāśi (mound)	excavation; stack; saw; mound	excavation (2); stacks (1); saw (1); mound (2)	aligned (śreḍhī appears only in Dvivedin's section heading, not inside the verses)
+gola; bhūgola; yantra	sphere; globe of the Earth; instrument	sphere (24); globe of the Earth (3); instruments (7); instrument (5)	aligned (golabandha appears only in Dvivedin's section heading)
+jyotiścakra; bhacakra, uḍucakra	the wheel of lights; the wheel of the stars	wheel of lights (1); wheel of the stars (5)	harmonized (1.03, 21.04, 21.05, 21.53, 21.59, D.03; measure-cakra stays 'full/half circle')

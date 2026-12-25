@@ -1,0 +1,78 @@
+=====BEGIN=====
+[BG_21.01] For people on Earth, the circling of the planets and stars is not the same everywhere. Because you understand this from the sphere, I will explain the sphere.
+[BG_21.02] The globe of the Earth lies inside the orbit of the stars, surrounded by the orbits of the Moon, Mercury, Venus, the Sun, Mars, Jupiter, and Saturn. It is acquired through the good and bad deeds of living beings.
+[BG_21.03] The globe of the Earth sits in empty space. On top of it, on Meru, live the shining ones, and at its bottom live the elder ones. Above and below them, in space at the two ends of the axis of the circle of stars, stand the two poles.
+[BG_21.04] The wheel of the stars is fastened to the two poles and lies along the horizon. Driven by the Pravaha wind, it turns clockwise for the shining ones and counterclockwise for the elder ones.
+[BG_21.05] Elsewhere, in every direction, the cage of stars rises and the pole dips. At Laṅkā, the wheel of the stars moves from east to west, and both poles sit on the horizon.
+[BG_21.06] At the equinox, the shining ones see the Sun move clockwise along the horizon, and the elder ones see it move counterclockwise. People living where the latitude is zero see it move due west.
+[BG_21.07] The shining ones always see the northern half of the ecliptic, from Aries on, move clockwise. The elder ones always see the southern half, from Libra on, move counterclockwise.
+[BG_21.08] Once the Sun has risen, the shining ones and the elder ones see it for half a solar year. The ancestors on the Moon see it for half a lunar month, and people on Earth see it for their own daytime.
+[BG_21.09] Laṅkā lies a quarter of the Earth's circumference from the top of the Earth and from its bottom. North of Laṅkā, at one-fifteenth of the Earth's circumference, lies Ujjayinī.
+[BG_21.10] Multiply the degrees of latitude by the Earth's circumference and divide by the degrees in a circle. The equator lies that many yojanas away. Convert the degrees of zenith distance into yojanas in the same way, and the Sun stands overhead at that distance. Find everything else by proportion.
+[BG_21.11] The circumference of the sky in yojanas is the Moon's revolutions multiplied by 324,000. Divide that by any planet's revolutions to get its orbit. The Sun's orbit is one-sixtieth of the orbit of the stars.
+[BG_21.12] Along their own orbits, the planets travel equal numbers of yojanas. In 60 solar years they travel as many yojanas as the circumference of the stars, and in the solar years of a kalpa they travel as many as the circumference of the sky.
+[BG_21.13] Below the circle of stars lie the orbits of Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon, in that order. Starting from Saturn, they grow faster in their daily motion in minutes.
+[BG_21.14] On a small circle the signs and degrees are small, and on a large one they are large. The Moon completes its small circle in a short time, while Saturn completes its large circle in a long time.
+[BG_21.15] Square the minutes in a circle, divide by 10, and take the square root. That is the diameter. Half of it is the Radius used to measure the hypotenuse in yojanas.
+[BG_21.16] Because the Radius of the minutes in a revolution does not come out in whole minutes, and the Sines are not exact, I chose another Radius.
+[BG_21.17] Make marks at every eighth of a sign, going forward and backward from the quadrant junctions, and tie strings between each matching pair. Those strings are the chords, and their halves
+[BG_21.18] are the Sines. The differences between the Sines are the Sine differences. Those very differences, taken in reverse from the last, give the Versed Sine, or the arrow is the Versed Sine. From those two you find the arc.
+[BG_21.19] Multiply the square of the Radius separately by 1, 2, and 3, take a quarter of each, and take their square roots. Those are the Sines of 8, 12, and 16 parts. From them come the rest.
+[BG_21.20] Take the matching direct Sine and Versed Sine of an even number of parts, add their squares, and take a quarter of the sum. Keep that quantity intact and subtract it from the square of the Radius. Take the square root of that quantity and of the remainder. The first
+[BG_21.21] is the Sine of half that number of parts, and the second is the Sine of 24 minus that half, to generate the Sines of 4, 2, 1, 10, 11, 5, 7, 6, 3, 9, and the rest.
+[BG_21.22] In this way you can find fewer or more Sine parts. The starting parts are the half-chords of a sixth, a quarter, and a third of the circle's circumference.
+[BG_21.23] Or multiply the diameter by the Versed Sine of an even number of parts, take a quarter, and follow the rest of the same steps to get the parts just stated. There is no simpler way to find the Sines than this.
+[BG_21.24] The center of the orbit circle is at the center of the Earth. On its own orbit, the mean planet revolves forward from the slow apogee and backward from the fast apogee.
+[BG_21.25] The center of the epicycle sits at the mean planet and revolves. On its circumference, from its own apogee, the planet moves at the mean rate, backward for the slow apogee and, for the fast apogee,
+[BG_21.26] forward. Because an observer on Earth does not see the true planet on the orbit at the same place as the mean planet, the difference between it and the mean planet is negative or positive for the mean planet.
+[BG_21.27] Because the upright result lies above the Radius in the first and last quadrants and below it in the second and third, add it to the Radius or subtract it from the Radius to get the upright.
+[BG_21.28] The square root of the sum of the squares of that upright and the base result is the hypotenuse. Multiply the Radius by the base result, divide by the hypotenuse, and take the arc of the quotient. By calculation, that gives the fast correction.
+[BG_21.29] Divide the hypotenuse by the Radius and multiply by the epicycle to get the multiplier for the base and the upright. When you repeat this for the slow correction, that correction comes out equal to the first one. For that reason, we do not use the hypotenuse here.
+[BG_21.30] The apogee is devised to explain the motion of a planet, and so is the node. The decrease and increase in daily motion and in diameter depend on the hypotenuse.
+[BG_21.31] Multiply the orbit by the Radius and divide by the minutes in a circle to get the hypotenuse. Multiply that hypotenuse by the planet's own hypotenuse in minutes and divide by the Radius to get the true hypotenuse.
+[BG_21.32] The Earth is made of earth, the Sun of fire, and the Moon of water. Their diameters in yojanas are 1,581, 6,522, and 480.
+[BG_21.33] Multiply the Moon's true hypotenuse by the difference between the diameters of the Earth and the Sun, divide by the Sun's hypotenuse, and subtract that from the Earth's diameter. The result is the diameter of the Earth's shadow at the Moon's orbit.
+[BG_21.34] Multiply the Radius by that diameter and divide by the Moon's hypotenuse to get the measure of the shadow in minutes. In the same way, multiply the Radius by the diameter of the Sun or the Moon and divide by its own hypotenuse.
+[BG_21.35] If the latitude is less than half the sum of their diameters, the Earth's shadow covers the Moon at the end of the fifteenth lunar day of the bright half month, and the Moon covers the Sun at the end of the fifteenth lunar day of the dark half month.
+=====END=====
+=====NOTES=====
+BG_21.02	term	śubhāśubhaiḥ karmabhiḥ	good and bad deeds	karman: actions, good and bad, through which living beings acquire (upātta) their world
+BG_21.03	term	devāḥ	the shining ones	deva: the shining beings living on Meru at the north pole
+BG_21.03	term	daityāḥ	the elder ones	daitya: children of Diti, equivalent to asura (pūrvadevāḥ, earlier shining ones, also called suradviṣaḥ, opponents of the shining ones), living at the south pole
+BG_21.04	term	amarāṇām	the shining ones	amara: the undying ones, synonym of deva and sura
+BG_21.04	term	asurāṇām	the elder ones	asura: the elder beings (pūrvadevāḥ, suradviṣaḥ) living at the south pole
+BG_21.04	term	savyagam; apasavyagam	clockwise; counterclockwise	savya here means moving left to right along the horizon (keeping Meru on the right, like walking clockwise around a shrine); apasavya is the reverse, right to left
+BG_21.04	term	pravahānila	the Pravaha wind	pravaha: the cosmic onward-driving wind that carries the sphere of stars westward each day
+BG_21.05	term	bhapañjaraḥ	the cage of stars	literally star-cage: the spherical framework of circles carrying the stars
+BG_21.05	math	anyatra	Elsewhere	anywhere away from the poles (glossed meruto 'nyatra by Dvivedin, read from the page image), where the celestial equator tilts up from the horizon and the elevated pole drops from the zenith
+BG_21.06	term	devāḥ; asurāḥ	the shining ones; the elder ones	deva and asura: dwellers at the north and south poles
+BG_21.07	term	devāḥ; daityāḥ	the shining ones; the elder ones	deva and daitya: dwellers at the north and south poles
+BG_21.08	term	devadaityāḥ	the shining ones and the elder ones	deva and daitya: dwellers at the north and south poles
+BG_21.08	term	pitaraḥ	The ancestors	pitṛ: the ancestors, who live on the far side of the Moon and have one lunar month as their day and night
+BG_21.09	term	avantī	Ujjayinī	Avantī is another name for Ujjayinī, on the prime meridian
+BG_21.09	math	bhūparidheḥ pañcadaśabhāge	at one-fifteenth of the Earth's circumference	360 degrees divided by 15 gives 24 degrees N, Brahmagupta's latitude for Ujjayinī (actual latitude is about 23°11' N)
+BG_21.10	term	viṣuvat	The equator	viṣuvat literally means equinox, used here for the equinoctial line, the terrestrial equator
+BG_21.11	term	śūnyakhakhajināgni	324,000	bhūtasaṃkhyā read right to left: zero (0), sky (0), sky (0), Jinas (24), fires (3) = 324,000 yojanas, the Moon's orbit
+BG_21.15	math	maṇḍalaliptākṛter daśahṛtāyāḥ	Square the minutes in a circle, divide by 10, and take the square root	uses Brahmagupta's fine value pi = sqrt(10), giving diameter sqrt(21,600^2 / 10) = 6,830.52 minutes and Radius 3,415.26 minutes for yojana distances in 21.31
+BG_21.16	math	vyāsadalam anyat	another Radius	because 21,600 / (2*sqrt(10)) = 3,415.26 is not a whole number of minutes, Brahmagupta adopts R = 3,270 for his Sine table in Chapter 2
+BG_21.18	term	jyārdhāni	the Sines	jyārdha literally means half-chord; half of a full chord of arc 2A is Sin(A)
+BG_21.18	math	tāny eva vyastāny antyād athaveṣur utkramajyā	Those very differences, taken in reverse from the last, give the Versed Sine, or the arrow is the Versed Sine	summing the Sine differences in reverse from the 24th gives Versin(A_k) = R - Cos(A_k), geometrically the arrow (iṣu) from the chord midpoint to the arc
+BG_21.20	math	tulyakramotkramajyāsamakhaṇḍakavargayuticaturbhāgam	add their squares, and take a quarter of the sum	(Sin^2(2A) + Versin^2(2A)) / 4 = Sin^2(A), and R^2 - Sin^2(A) = Sin^2(90° - A), yielding both Sin(m) and Sin(24 - m) from an even entry 2m
+BG_21.21	term	jina	24	bhūtasaṃkhyā: the 24 Jinas (Tīrthaṅkaras), the number of Sine parts in a quadrant
+BG_21.21	term	kṛtayamalaikadigīśeṣusaptarasaguṇanava	4, 2, 1, 10, 11, 5, 7, 6, 3, 9	bhūtasaṃkhyā list of single indices: Kṛta yuga (4), twins (2), one (1), directions (10), forms of Śiva (11), arrows (5), seven (7), tastes (6), qualities (3), nine (9)
+BG_21.21	math	kṛtayamalaikadigīśeṣusaptarasaguṇanavādīnām	4, 2, 1, 10, 11, 5, 7, 6, 3, 9, and the rest	starting from 8, 12, 16 (21.19) and 24 (R), halving and complementing against 24 in this order generates all remaining 20 Sines: (4,20), (2,22), (1,23), (10,14), (11,13), (5,19), (7,17), (6,18), (3,21), (9,15)
+BG_21.22	math	jyārdhāni vṛttaparidheḥ ṣaṣṭhacaturthatribhāgānām	the half-chords of a sixth, a quarter, and a third of the circle's circumference	half-chords of 60°, 90°, and 120° equal Sin(30°), Sin(45°), and Sin(60°), the 8th, 12th, and 16th Sines of 21.19
+BG_21.23	math	utkramasamakhaṇḍaguṇād vyāsād	multiply the diameter by the Versed Sine of an even number of parts	uses 2R * Versin(2A) / 4 = R * Versin(2A) / 2 = Sin^2(A), avoiding two squarings
+BG_21.25	math	madhyagaḥ svoccāt tatparidhau	On its circumference, from its own apogee, the planet moves at the mean rate	the planet moves along the epicycle from the epicycle's own highest point (svocca) at the same angular rate as the mean anomaly, keeping its epicycle radius parallel to the apogee line
+BG_21.26	term	ṛṇaṃ dhanaṃ vā	negative or positive	ṛṇa (literally debt) = negative, subtracted; dhana (literally wealth) = positive, added
+BG_21.28	term	तद्भुजफल	that upright and the base result	Restored from the 1497 MS and 1966 edition (matching bhujaphala in the second half); the 1902 print (1902 print (Chicago copy) p. 193, read from the page image) omitted the vowel sign u (tadbhajaphala).
+BG_21.29	math	asakṛn mānde tat phalam ādyasamaṃ nātra karṇo 'smāt	When you repeat this for the slow correction, that correction comes out equal to the first one. For that reason, we do not use the hypotenuse here.	with a slow epicycle scaled by K/R, Sin(correction) = (R/K) * (K/R) * bhujaphala_0 = bhujaphala_0, so the hypotenuse K cancels identically at convergence
+BG_21.31	math	vyāsārdhaguṇā ... trijyāhṛtaḥ	Multiply the orbit by the Radius ... divide by the Radius	first Radius is 21,600 / (2*sqrt(10)) from 21.15 giving mean yojana distance C / (2*sqrt(10)); second Radius is the tabular Radius (3,270) to which the planet's hypotenuse in minutes belongs
+BG_21.32	term	śaśivasutithibhiḥ	1,581	bhūtasaṃkhyā read right to left: moon (1), Vasus (8), lunar days (15) = 1,581 yojanas (5,000 / sqrt(10) = 1,581.14)
+BG_21.32	term	yamapakṣaśararasaiḥ	6,522	bhūtasaṃkhyā read right to left: twins (2), half-months (2), arrows (5), tastes (6) = 6,522 yojanas
+BG_21.32	term	śūnyavasuvedaiḥ	480	bhūtasaṃkhyā read right to left: zero (0), Vasus (8), Vedas (4) = 480 yojanas (at 15 yojanas per minute on the Moon's 324,000-yojana orbit, 480 / 15 = 32 minutes)
+BG_21.34	term	tamaḥpramāṇakalāḥ	the measure of the shadow in minutes	tamas: literally the darkness, used here for the Earth's shadow disk
+BG_21.34	math	vyāsārdhaṃ ... trijyā	the Radius ... the Radius	both vyāsārdha and trijyā here are the minute-circle Radius 21,600 / (2*sqrt(10)) = 3,415.26 from 21.15 (matching the first half of 21.31), giving mean angular diameters of 32.00' for the Moon, 32.52' for the Sun, and 80.76' for the Earth's shadow
+BG_21.35	term	विक्षेपो	latitude	1902 print lacks the vowel sign e above kṣa (printed vikṣapo, read from the page image; emended to vikṣepo in the restored text and confirmed by Dvivedin's commentary, 1497 MS, 1966 edition, and metre)
+BG_21.35	math	vikṣepo yady ūnaḥ	If the latitude is less	for a solar eclipse, the Moon's apparent latitude after parallax (avanati) must be used rather than its true geocentric latitude
+=====END NOTES=====

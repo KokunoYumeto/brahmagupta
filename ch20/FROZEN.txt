@@ -1,0 +1,5 @@
+05:08:36 UTC, 25 Dec 2026: sha256 RESTORED.md e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888, check.py 9dfcad1140bfc2b443896d09f9b80566d105305f33d0fb1834810559c75ae792; frozen before the paper of 2026 was given to Gemini
+
+Note on published files:
+- ch20/RESTORED.md in this repository is byte-for-byte identical to the frozen file above (SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888). Because it was not modified after freezing, it retains original working-folder relative filenames (scan1902/, strips66/, ms1497/, scratch/ms_crops/) for non-redistributed scans and crops; no scan images or host paths are included.
+- ch20/check.py in this repository is a path-sanitized standalone port of the frozen check.py that imports ../tools/check_metre.py so it runs cleanly outside the original workspace without changing any verse or combinatorial check.

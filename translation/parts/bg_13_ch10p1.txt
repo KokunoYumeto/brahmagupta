@@ -1,0 +1,79 @@
+=====BEGIN=====
+[BG_10.01] In Aries, 8 and 20. In Taurus, the same minus 32 minutes. In Gemini, 3 and 7. In Cancer, 3, 16, and 18. In Leo, 9 and 27.
+[BG_10.02] In Virgo, 5 and 20. In Libra, 3 and 19. In Scorpio, 2, 14, and 19, each with 5 minutes added. In Sagittarius, 1, 14, 20, and 25.
+[BG_10.03] In Capricorn, 8 and 20. In Aquarius, 20 and 26. In Pisces, 7 and 30. These are, one by one, the degrees of polar longitude at the junction stars of Aśvinī and the rest.
+[BG_10.04] When a planet is less than the polar longitude, its conjunction with the star is yet to come. When it is greater, the conjunction is past. For a retrograde planet, it is the reverse. Everything else is as in the conjunction of planets. The latitudes of the stars are measured from the declination of their polar longitude.
+[BG_10.05] North: 10, 12, and 5. South: 5, 10, and 11. North: 6, then 0. South: 7, then 0. North: 12 and 13.
+[BG_10.06] South: 11 and 2. North: 37 degrees. South: 1 1/2, 3, 4, 8 1/2, 5 1/3, and 5.
+[BG_10.07] North: 62, 30, and 36. In the opposite direction, 18 minutes. North: 24, 26, and 0 degrees.
+[BG_10.08] For the junction star of Rohiṇī, the degrees of latitude are decreased by 27 minutes. For Kṛttikā, they are decreased by 29 minutes.
+[BG_10.09] For Citrā, they are decreased by 15 minutes. For Viśākhā, by 7. For Anurādhā, by 76. For Jyeṣṭhā, by 30.
+[BG_10.10] A planet covers a junction star when its true latitude lies in the same direction as the star's latitude, is greater than the star's latitude minus half the planet's diameter, and is less than the star's latitude plus half that diameter.
+[BG_10.11] Whichever planet has a southern latitude greater than 2 degrees at 17 degrees of Taurus pierces the cart of Rohiṇī.
+[BG_10.12] At the northern limit of its latitude, the Moon pierces the third star of Maghā. With no latitude, the Moon pierces Puṣya, Revatī, and Śatabhiṣaj.
+[BG_10.13] Even after you do the correction for the observer taught by Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, observation and calculation do not agree day by day at rising or setting.
+[BG_10.14] Because this happens for the stars, Agastya, and Mṛgavyādha, I will teach a correction for the observer where observation and calculation agree. Give this to a student who has lived with you a long time.
+[BG_10.15] Call the Sine of the declination "that declination." Add the degrees of latitude and the arc of declination when they lie in the same direction, or take their difference when they lie in opposite directions. The Sine of that result is its own Sine of the declination.
+[BG_10.16] You find them this way for the polar longitudes of a star and Agastya. On a planet, do the first correction for the observer with that declination of the planet, and from that result find its own Sine of the declination too, just as for a star or Agastya.
+[BG_10.17] Multiply the latitude by the declination of the planet plus 3 signs, and divide by the Radius to get prāṇas. Convert them using the rising times, and subtract them from the planet when those two lie in the same direction, or add them when they lie in opposite directions. Do this for a planet, not for the polar longitude of a star or Agastya.
+[BG_10.18] From that Sine of the declination and the body's own Sine of the declination, compute separately the prāṇas of ascensional difference for the Moon and the rest, just as for the Sun. Take their difference when the two declinations lie in the same direction, and their sum when they lie in opposite directions.
+[BG_10.19] Using the rising times, subtract those prāṇas from the planet, or from the polar longitude of a star or of Agastya, when the latitude is north, and add them when it is south. This gives the ascendant.
+[BG_10.20] That holds for the rising of a planet, a star, or Agastya. At setting, add 6 signs first, add those prāṇas when the latitude is north and subtract them when it is south, and add 6 signs again. This gives the descendant.
+[BG_10.21] When the ascendant at night is greater than the rising ascendant and less than the point of the descendant plus 6 signs, the Moon is visible, and by day too. Otherwise it is not visible.
+[BG_10.22] If the rising ascendant is less than the ascendant, the planet's rising was earlier. If it is greater, the planet's rising is later. Make the smaller equal to the larger using the rising times of the respective signs to get the ghaṭikās.
+[BG_10.23] If the descendant plus 6 signs is less than the ascendant, setting was earlier. If it is greater, setting is later. Make the smaller equal to the larger to get the ghaṭikās.
+[BG_10.24] With the instantaneous elements and the nāḍikās found in a single step, compute the elevation of the horn of the Moon for every ghaṭikā, by day or by night, as before.
+[BG_10.25] When it is visible, find the meridian shadow and the shadow at any desired time just as for the Sun, using its own declination. In the same way, take the daily motion multiplied by the intervening ghaṭikās between planets, stars, and Agastya.
+[BG_10.26] Divide that by 60. Subtract the quotient from the planet when rising or setting was earlier, and add it when later. Repeat this process to get the daily rising and setting.
+[BG_10.27] Find the rising and setting of a planet from a desired time, or from sunrise or sunset. Find the ascendant from the planet's instantaneous rising ascendant, descendant, and other elements.
+[BG_10.28] When rising was earlier, make the rising ascendant equal to the ascendant by means of the rising times. When it is later, make the ascendant equal to the rising ascendant. Repeat this with the instantaneous elements for those ghaṭikās.
+[BG_10.29] That gives the rising. For setting, when it was earlier, make the descendant plus 6 signs equal to the ascendant. When it is later, make the ascendant equal to the descendant plus half a circle.
+[BG_10.30] A planet that is less than the Sun and has smaller daily motion has risen, or will rise, in the east. One that is greater than the Sun and has greater daily motion has risen, or will rise, in the west. Mercury and Venus have smaller daily motion when they are retrograde.
+[BG_10.31] One that is less than the Sun and has greater daily motion has set, or will set, in the east. One that is greater than the Sun and has smaller daily motion has set, or will set, in the west. For this reason, I now state the ghaṭikās of visibility.
+[BG_10.32] The Moon is visible at 2 ghaṭikās from the Sun. Venus, Jupiter, Mercury, Saturn, and Mars are visible at 1 1/2 ghaṭikās, increased successively by 1/3 of a ghaṭikā for each.
+[BG_10.33] Take the difference between the ghaṭikās separating the planet and the Sun and its own ghaṭikās of visibility. From that difference, find the minutes as before, and divide them by the difference of their daily motions. That gives the days for the shortfall or excess of nāḍikās.
+[BG_10.34] For retrograde Mercury and Venus, subtraction and addition of their own minutes of daily motion are reversed. In the same way, at rising and setting, a retrograde planet's own result is reversed.
+[BG_10.35] Agastya stands at 27 degrees of Gemini, with a southern latitude of 77 degrees from that point's declination. With degrees of zenith distance,
+=====END=====
+=====NOTES=====
+BG_10.01	term	नख	20	bhūtasaṃkhyā: finger- and toenails = 20
+BG_10.01	term	रद	32	bhūtasaṃkhyā: teeth = 32 (giving 7°28' and 19°28' in Taurus, i.e., 37°28' and 49°28' for Kṛttikā and Rohiṇī)
+BG_10.01	term	गुणस्वर	3 and 7	bhūtasaṃkhyā: guṇa (three qualities) = 3, svara (seven musical notes) = 7
+BG_10.01	term	धृति	18	bhūtasaṃkhyā: the 18-syllable meter dhṛti = 18
+BG_10.01	term	त्रिघन	27	literally cube of 3 = 27
+BG_10.02	term	अतिधृति	19	bhūtasaṃkhyā: the 19-syllable meter atidhṛti = 19
+BG_10.02	term	इषु	5	bhūtasaṃkhyā: five arrows = 5 (giving 2°5', 14°5', and 19°5' in Scorpio)
+BG_10.02	term	शशाङ्कमनुनखतत्त्वैः	1, 14, 20, and 25	bhūtasaṃkhyā: śaśāṅka (moon) = 1, manu (14 Manus) = 14, nakha (nails) = 20, tattva (25 Sāṅkhya principles) = 25 (the fourth star is Abhijit at 265°)
+BG_10.03	term	मुनि	7	bhūtasaṃkhyā: seven sages = 7
+BG_10.03	term	ध्रुवक	polar longitude	the ecliptic longitude cut by the declination circle through a star
+BG_10.03	term	योगतारा	junction star	the principal star of an asterism with which conjunction is reckoned
+BG_10.05	term	अर्कविषया	12, and 5	bhūtasaṃkhyā: arka (12 Ādityas/Suns) = 12, viṣaya (5 sense-objects) = 5
+BG_10.05	term	शरदशभवा	5, 10, and 11	bhūtasaṃkhyā: śara (5 arrows) = 5, bhava (11 Rudras) = 11
+BG_10.05	term	रसाः	6	bhūtasaṃkhyā: six tastes = 6
+BG_10.05	term	खम्	0	bhūtasaṃkhyā: kha (sky/empty space) = 0
+BG_10.05	term	सूर्य	12	bhūtasaṃkhyā: 12 Suns = 12
+BG_10.06	term	भवयमलाः	11 and 2	bhūtasaṃkhyā: bhava (11 Rudras) = 11, yamala (twins) = 2
+BG_10.06	term	अर्धनवम	8 1/2	Sanskrit ordinal idiom "half-ninth" = 8 1/2
+BG_10.06	term	सत्र्यंशविषयशराः	5 1/3, and 5	viṣaya (5 sense-objects) with 1/3 added = 5 1/3; śara (5 arrows) = 5
+BG_10.07	term	जिनषड्विंशत्यम्बराणि	24, 26, and 0	bhūtasaṃkhyā: jina (24 Jinas/Tīrthaṅkaras) = 24, ambara (sky) = 0
+BG_10.08	term	प्राजेश	Rohiṇī	literally "belonging to Prajāpati," the presiding deity of Rohiṇī (net latitude 4°33' south; trighana = cube of 3 = 27)
+BG_10.08	term	आग्नेयस्य	Kṛttikā	literally "belonging to Agni," the presiding deity of Kṛttikā (net latitude 4°31' north)
+BG_10.09	term	मैत्रस्य	Anurādhā	literally "belonging to Mitra," the presiding deity of Anurādhā (net latitude 1°44' south)
+BG_10.09	term	ऐन्द्रस्य	Jyeṣṭhā	literally "belonging to Indra," the presiding deity of Jyeṣṭhā (net latitude 3°30' south)
+BG_10.10	math	समदिक्स्थः	in the same direction	assumes the star's latitude is at least half the planet's diameter; stars at 0° latitude are covered in either direction when the planet's latitude is less than its semidiameter
+BG_10.11	term	शकटम्	cart	the V-shaped asterism of Rohiṇī (the Hyades), pictured as a cart
+BG_10.12	term	पित्र्यस्य	Maghā	literally "belonging to the ancestors (pitṛ)," the presiding deities of Maghā
+BG_10.12	term	पौष्णं वारुणम्	Revatī, and Śatabhiṣaj	literally "belonging to Pūṣan" (Revatī) and "belonging to Varuṇa" (Śatabhiṣaj)
+BG_10.12	math	वारुणमविक्षिप्तः	With no latitude, the Moon pierces ... Śatabhiṣaj	in 10.7 Śatabhiṣaj has latitude 18' south, just beyond the Moon's mean semidiameter (about 16') and near its perigee semidiameter
+BG_10.14	term	मुनि	Agastya	literally "the sage," Brahmagupta's name throughout this chapter for the star Agastya (Canopus), not the bhūtasaṃkhyā for 7
+BG_10.14	term	मृगव्याधानाम्	Mṛgavyādha	literally "the Deer-Hunter," the star Sirius
+BG_10.14	term	चिरोषिताय	who has lived with you a long time	literally "long-resident," a pupil who has stayed long at the teacher's house
+BG_10.15	term	तत्क्रान्तिः	that declination	Brahmagupta's label for the Sine of the declination of the ecliptic longitude or polar longitude, contrasted with svakrāntijyā, the body's own Sine of the declination including latitude
+BG_10.16	doubt	ग्रहतत्क्रान्त्या च ... स्वक्रान्तिजीवा च	with that declination of the planet ... find its own Sine of the declination too	read from the page image (1902 p. 136): Sudhākara takes grahatatkrāntyā ca with the first correction (glossing tatkrānti as the shifted declination of 10.17 because it is of the same kind) and keeps ca; MS 1497 and the 1966 print read svakrāntijīvā vā ("or"), which instead lets grahatatkrāntyā ca pair with bhamunidhruvayoḥ as an alternative way to get the planet's own Sine of the declination directly from the uncorrected planet
+BG_10.17	math	सत्रिभक्रान्त्योः	declination of the planet plus 3 signs	here means the Sine of that declination, since the product is divided by the Radius; this first correction (āyana-dṛkkarman) uses the standard small-angle approximation omitting division by cos² δ
+BG_10.25	term	ग्रहभमुनीनामन्तरघटिका	the intervening ghaṭikās between planets, stars, and Agastya	read from the page image (1902 p. 140): Sudhākara construes evam grahabhamunīnām with antaraghaṭikāguṇāṃ bhuktim (the time separating the rising or setting of a planet from that of a star or Agastya), not with the shadow clause in the first half
+BG_10.27	doubt	तात्कालिकैर्विलग्नं ग्रहोदयास्तमयलग्नाद्यैः	Find the ascendant from the planet's instantaneous rising ascendant, descendant, and other elements.	read from the page image (1902 p. 141): 1902 prints vilagnam as a separate object, which Sudhākara takes as finding the ascendant from the planet's rising and setting elements; MS 1497 and the 1966 print omit the anusvāra (vilagnagrahodayāstamayalagnādyaiḥ, metrically equal), making the ascendant an instrumental input for finding rising and setting
+BG_10.33	term	स्वदृश्यघटिका	its own ghaṭikās of visibility	compound with sva-dṛśya ("its own visibility"), not locative ghaṭikāsu + adṛśya ("invisible"); confirmed by Sudhākara (read from the page image, 1902 p. 143), whereas MS 1497 and the 1966 print have a garbled pāda b
+BG_10.33	math	ततो लिप्ताः प्राग्वत् तदन्तरहृता हीनाधिकनाडिका दिवसाः	From that difference, find the minutes as before, and divide them by the difference of their daily motions. That gives the days for the shortfall or excess of nāḍikās.	the shortfall or excess nāḍikās are converted to ecliptic minutes via the sign rising times and divided by the relative daily motion of planet and Sun (sum when Mercury or Venus is retrograde, per 10.34); whether the actual ghaṭikās fall short or exceed determines whether the days are elapsed or remaining
+BG_10.35	term	नतैर्भागैः	With degrees of zenith distance,	enjambed into 10.36 (navater ūnair dṛśyaḥ, "less than 90, it is visible"); read from the page image (1902 pp. 143-144): nata here is meridian zenith distance from the zenith, so Agastya (true declination about 53°02' south from 23°58' north minus 77°) is visible only where latitude plus 53°02' is less than 90° (MS 1497 and the 1966 print corrupt bhāge 'gastyo natair to bhāgenastyonnatair)
+=====END NOTES=====
