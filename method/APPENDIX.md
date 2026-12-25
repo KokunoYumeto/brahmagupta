@@ -1,4 +1,4 @@
-# Appendix: How the Text Was Restored
+# Appendix: Transcription, Collation, and Open Doubts
 
 Brahmagupta composed the *Brāhmasphuṭasiddhānta* (628 CE) in strict Sanskrit verse—almost entirely in the *āryā* meter, where every half-verse must sum to an exact count of rhythmic beats (morae) and obey fixed foot boundaries. Writing mathematics and astronomy in verse aided memory; fourteen centuries later, it also gives an editor an independent sieve, because almost every typo, dropped syllable, or garbled number leaves a detectable break in the rhythm or in the arithmetic.
 

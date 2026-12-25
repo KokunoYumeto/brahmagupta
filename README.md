@@ -4,13 +4,13 @@
 
 - **[Bilingual PDF — Sanskrit + English + 1,327 notes + Appendices](book/brahmagupta_sanskrit_english.pdf)** (218 pp., 2.0 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))
 - **[English-Only PDF — Clean Reading Text](book/brahmagupta_english.pdf)** (92 pp., 0.7 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))
-- **Hexagon deposit (`pdfLaTeX` source + 255 pp. bilingual PDF, submitted 25 Dec 2026):** [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900) *(under review)*
+- **Hexagon deposit (`pdfLaTeX` source + bilingual PDF, submitted 25 Dec 2026):** [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900) *(held for revision)*
 
 **Or read directly in your browser (Markdown):**
 
 - **[Read the English translation](read/english.md)** · **[Read the Sanskrit original](read/sanskrit.md)**
 - **Chapter 20 blind restoration & 2024 Adyar comparison:** [Verse-by-verse comparison](ch20/COMPARISON.md) · [Frozen blind restoration](ch20/RESTORED.md) · [Chapter 20 appendix](ch20/APPENDIX.md)
-- **How it was restored & standalone workflow tools:** [How the text was restored](method/APPENDIX.md) · [Step-by-step workflow](method/WORKFLOW.md) · [Python tools](tools/)
+- **Transcription, collation & standalone workflow tools:** [Transcription, collation, and open doubts](method/APPENDIX.md) · [Step-by-step workflow](method/WORKFLOW.md) · [Python tools](tools/)
 
 *(Working edition; part of the [Modern LaTeX Manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts) collection.)*
 
@@ -50,10 +50,10 @@
 
 ## Summary of What Is Here
 
-1. **Restored Sanskrit text (`text/`):** **1,099 verses** (**1,090** in clean Sanskrit meter, **5** by classical prosodic licence, **4** out of meter where no better reading is attested), together with the complete reversible decision logs ([`text/edit.tsv`](text/edit.tsv), **401** word edits including the final fixes of 25 December in `12.16`, `16.31`, and all six Chapter 20 readings; [`text/recast.tsv`](text/recast.tsv), **30** whole-verse recasts; and [`text/ch20_proposals.tsv`](text/ch20_proposals.tsv), archiving the six applied Chapter 20 proposals).
+1. **AI-transcribed and collated Sanskrit text (`text/`):** **1,099 verses** after Sudhākara Dvivedin's 1902 Benares print, collated against a 1497 CE Devanāgarī manuscript and the 1966 New Delhi edition (**1,090** in clean Sanskrit meter, **5** by classical prosodic licence, **4** out of meter where no better reading is attested), together with the complete reversible decision logs ([`text/edit.tsv`](text/edit.tsv), **401** word edits including the final fixes of 25 December in `12.16`, `16.31`, and all six Chapter 20 readings; [`text/recast.tsv`](text/recast.tsv), **30** whole-verse recasts; and [`text/ch20_proposals.tsv`](text/ch20_proposals.tsv), archiving the six applied Chapter 20 proposals).
 2. **Complete English translation and glossaries (`translation/`):** All **1,099 verses** in 39 raw parts ([`translation/parts/`](translation/parts/)), produced in two independent passes (translator + fresh second reader, Gemini 4 Neon at extra high effort) with **1,327** structured notes (**763** term, **517** math, **33** open doubts, **14** slips), a primary-Sanskrit glossary ([`old_readers.tsv`](translation/old_readers.tsv), 73 verbatim quotations from classical Sanskrit sources), aligned terminology ([`glossary.txt`](translation/glossary.txt), [`words.tsv`](translation/words.tsv)), and 8 verbatim excerpts from H. T. Colebrooke's 1817 translation ([`older_english.tsv`](translation/older_english.tsv)).
 3. **Chapter 20 blind restoration and comparison (`ch20/`):** A blind restoration of Chapter 20 (*Chandaścityuttarādhyāya*) hashed and frozen in our local log (`SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888`, 25 December 2026, 05:08:36 UTC) prior to opening Clemency Montelle's ICM 2026 paper ("Counting on the Past: The Birth of Combinatorics in Classical India", *Proc. ICM 2026*, Vol. 7, pp. 609–625, [doi:10.1137/25M180634X](https://doi.org/10.1137/25M180634X), CC BY 4.0) on the 2024 rediscovery of the Adyar Library Malayalam manuscript with two medieval commentaries (by Aditya Kolachana, Clemency Montelle, Kim Plofker, and K. Ramasubramanian, with B. Balaji and Abhijith Sreekumar), followed by a verse-by-verse comparison ([`ch20/COMPARISON.md`](ch20/COMPARISON.md)) and appendix ([`ch20/APPENDIX.md`](ch20/APPENDIX.md)).
-4. **Reproducible restoration workflow and standalone Python tools (`method/`, `tools/`):** Python 3 standard-library-only tools (zero external dependencies, zero hard-coded paths) for multi-witness alignment, deterministic Sanskrit meter checking, trap-calibrated manuscript reading, and single-occurrence reversible edit application.
+4. **Reproducible transcription/collation workflow and standalone Python tools (`method/`, `tools/`):** Python 3 standard-library-only tools (zero external dependencies, zero hard-coded paths) for multi-witness alignment, deterministic Sanskrit meter checking, trap-calibrated manuscript reading, and single-occurrence reversible edit application.
 
 ---
 
@@ -66,11 +66,11 @@ book/
 
 read/
   english.md          Complete English translation (all 25 chapters, 1,099 verses)
-  sanskrit.md         Complete restored Sanskrit text (all 25 chapters, 1,099 verses)
+  sanskrit.md         Complete AI-transcribed and collated Sanskrit text (all 25 chapters, 1,099 verses)
   chapters/           25 bilingual chapter pages (ch01.md .. ch24.md, chD.md) with all 1,327 notes
 
 text/
-  text.json           Restored Sanskrit text (1,099 verses, with embedded provenance)
+  text.json           AI-transcribed and collated Sanskrit text (1,099 verses, with embedded provenance)
   edit.tsv            401 reversible word/phrase decisions (ch, no, old, new, whence, note)
   recast.tsv          30 whole-verse replacements and insertions
   chapters.tsv        25-chapter index (number, Sanskrit name, English name, contents)
@@ -92,7 +92,7 @@ ch20/
   check.py            Standalone executable check of all 20 verses (meter + combinatorics)
 
 method/
-  APPENDIX.md         "How the Text Was Restored" (for general readers)
+  APPENDIX.md         "Transcription, Collation, and Open Doubts" (for general readers)
   WORKFLOW.md         Step-by-step manual & prompt templates for restoring another text
 
 tools/
