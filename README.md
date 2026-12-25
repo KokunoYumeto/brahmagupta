@@ -1,13 +1,17 @@
 # Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE)
 
-**Read the work directly (all 25 chapters, 1,099 verses):**
+**Read the book directly (PDF — all 25 chapters, 1,099 verses):**
 
-- **[Read the English translation](read/english.md)** — all 25 chapters, 1,099 verses
-- **[Read the Sanskrit original](read/sanskrit.md)** — all 25 chapters, 1,099 restored verses in Devanāgarī
-- **Read Chapter 20 (blind restoration & comparison with the 2024 Adyar commentaries):** [Verse-by-verse comparison](ch20/COMPARISON.md) · [Frozen blind restoration](ch20/RESTORED.md) · [Chapter 20 appendix](ch20/APPENDIX.md)
-- **How it was restored & how to reproduce the workflow:** [How the text was restored](method/APPENDIX.md) · [Step-by-step workflow](method/WORKFLOW.md) · [Standalone Python tools](tools/)
+- **[Bilingual PDF — Sanskrit + English + 1,327 notes + Appendices](book/brahmagupta_sanskrit_english.pdf)** (215 pp., 1.9 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))
+- **[English-Only PDF — Clean Reading Text](book/brahmagupta_english.pdf)** (90 pp., 0.6 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))
 
-*(Working edition; the final typeset LaTeX reader PDFs are planned after 30 December 2026. Part of the [Modern LaTeX Manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts) collection.)*
+**Or read directly in your browser (Markdown):**
+
+- **[Read the English translation](read/english.md)** · **[Read the Sanskrit original](read/sanskrit.md)**
+- **Chapter 20 blind restoration & 2024 Adyar comparison:** [Verse-by-verse comparison](ch20/COMPARISON.md) · [Frozen blind restoration](ch20/RESTORED.md) · [Chapter 20 appendix](ch20/APPENDIX.md)
+- **How it was restored & standalone workflow tools:** [How the text was restored](method/APPENDIX.md) · [Step-by-step workflow](method/WORKFLOW.md) · [Python tools](tools/)
+
+*(Working edition; part of the [Modern LaTeX Manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts) collection.)*
 
 ---
 
@@ -55,6 +59,10 @@
 ## Repository Contents
 
 ```text
+book/
+  brahmagupta_sanskrit_english.pdf  Bilingual reading PDF (215 pp.: Sanskrit, English, 1,327 notes, 6 appendices)
+  brahmagupta_english.pdf           Clean English reading PDF (90 pp.: English, glossary, Colebrooke comparison)
+
 read/
   english.md          Complete English translation (all 25 chapters, 1,099 verses)
   sanskrit.md         Complete restored Sanskrit text (all 25 chapters, 1,099 verses)
@@ -125,7 +133,7 @@ sha256sum ch20/RESTORED.md
   - The 1966 critical edition (New Delhi): consulted only for individual control readings (`whence = 66` or `ms66`); neither its full text nor its page images are included.
   - A Devanāgarī manuscript dated *saṃvat* 1554 (1497 CE, Bhṛgupura on the Revā; Bhau Daji Memorial, Mumbai): consulted only for textual readings (`whence = ms` or `ms66`); no photographs or crops of the manuscript are included.
 - **Texts typed by others:** Takao Hayashi typed chapters 12, 18, 19, 20 and part of 21 (1993, revised 2002; CC BY-NC-SA). We compared our text with his, and some notes in `text/edit.tsv` say "so Hayashi". His text is not reproduced here. Mantha Srinivasu published chapters 12 and 18 in 2026; those files are restricted, and we have not seen them.
-- **Who did what:** This is AI work. Claude Opus 5.6 typed the two prints from the scans (at effort high), read the manuscript of 1497 (four readers; effort setting not recorded in the working log), and decided on the text and checked samples of the translation (at effort max). Gemini 4 Neon (at extra high effort) weighed the remaining readings of the manuscript, translated all 1,099 verses in two independent passes, restored chapter 20, ran a fresh-context red-team audit of the *naṣṭa*/*uddiṣṭa* reversal hypothesis, and wrote the comparison, the workflow and the tools. Cultural and religious terminology choices (such as *sura* and *asura*) were decided by the person who commissioned the edition.
+- **Who did what:** This is AI work. Claude Opus 5.6 typed the two prints from the scans (at effort high), read the manuscript of 1497 (four readers; effort setting not recorded in the working log), and decided on the text and checked samples of the translation (at effort max). Gemini 4 Neon (at extra high effort) weighed the remaining readings of the manuscript, translated all 1,099 verses in two independent passes, restored chapter 20, ran a fresh-context red-team audit of the *naṣṭa*/*uddiṣṭa* reversal hypothesis, wrote the comparison, the workflow and the tools, and compiled the LuaLaTeX reading PDFs. Cultural and religious terminology choices (such as *sura* and *asura*) were decided by the person who commissioned the edition.
 - **Comparison excerpts & quoted translation:** H. T. Colebrooke, *Algebra, with Arithmetic and Mensuration* (London, 1817; public domain). The quoted English translation of Chapter 20, verse 1 in `ch20/COMPARISON.md` is taken from Clemency Montelle, *"Counting on the Past: The Birth of Combinatorics in Classical India"*, *Proceedings of the International Congress of Mathematicians 2026*, Vol. 7, pp. 609–625 ([doi:10.1137/25M180634X](https://doi.org/10.1137/25M180634X)), © 2026 International Mathematical Union, published by SIAM under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Rights and license:** The rights in the original work belong to its author or the author's representatives or heirs. Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are dedicated to the public domain under CC0 1.0 (see `LICENSE`). This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
 - **Note on frozen `ch20/RESTORED.md`:** `ch20/RESTORED.md` is kept byte-for-byte identical to the pre-paper freeze (`SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888`) so anyone can verify its SHA-256 digest. It therefore retains original working-folder relative filenames (`scan1902/`, `strips66/`, `ms1497/`, `scratch/ms_crops/`) referring to non-redistributed scans and detail crops; no scan images or host paths are included in this repository.
