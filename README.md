@@ -2,8 +2,8 @@
 
 **Read the book directly (PDF — all 25 chapters, 1,099 verses):**
 
-- **[Bilingual PDF — Sanskrit + English + 1,327 notes + Appendices](book/brahmagupta_sanskrit_english.pdf)** (215 pp., 1.9 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))
-- **[English-Only PDF — Clean Reading Text](book/brahmagupta_english.pdf)** (90 pp., 0.6 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))
+- **[Bilingual PDF — Sanskrit + English + 1,327 notes + Appendices](book/brahmagupta_sanskrit_english.pdf)** (218 pp., 2.0 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))
+- **[English-Only PDF — Clean Reading Text](book/brahmagupta_english.pdf)** (92 pp., 0.7 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))
 
 **Or read directly in your browser (Markdown):**
 
@@ -60,8 +60,8 @@
 
 ```text
 book/
-  brahmagupta_sanskrit_english.pdf  Bilingual reading PDF (215 pp.: Sanskrit, English, 1,327 notes, 6 appendices)
-  brahmagupta_english.pdf           Clean English reading PDF (90 pp.: English, glossary, Colebrooke comparison)
+  brahmagupta_sanskrit_english.pdf  Bilingual reading PDF (218 pp.: Sanskrit, English, 1,327 notes, 6 appendices)
+  brahmagupta_english.pdf           Clean English reading PDF (92 pp.: English, cited glossary, Colebrooke comparison)
 
 read/
   english.md          Complete English translation (all 25 chapters, 1,099 verses)
@@ -78,6 +78,7 @@ text/
 translation/
   parts/              39 translated parts (bg_01_ch1p1.txt .. bg_39_chDp2.txt, 1,099 verses + 1,327 notes)
   glossary.txt        Aligned Sanskrit-to-English technical vocabulary
+  glossary_cited.tsv  Source-cited glossary (all 68 rows with verified BSS verses, classical Sanskrit & English references)
   old_readers.tsv     73 verbatim primary-Sanskrit quotations from classical treatises and lexica
   older_english.tsv   8 verbatim comparison excerpts from H. T. Colebrooke (1817)
   words.tsv           74 harmonized technical-term groups across all 39 parts
@@ -133,7 +134,7 @@ sha256sum ch20/RESTORED.md
   - The 1966 critical edition (New Delhi): consulted only for individual control readings (`whence = 66` or `ms66`); neither its full text nor its page images are included.
   - A Devanāgarī manuscript dated *saṃvat* 1554 (1497 CE, Bhṛgupura on the Revā; Bhau Daji Memorial, Mumbai): consulted only for textual readings (`whence = ms` or `ms66`); no photographs or crops of the manuscript are included.
 - **Texts typed by others:** Takao Hayashi typed chapters 12, 18, 19, 20 and part of 21 (1993, revised 2002; CC BY-NC-SA). We compared our text with his, and some notes in `text/edit.tsv` say "so Hayashi". His text is not reproduced here. Mantha Srinivasu published chapters 12 and 18 in 2026; those files are restricted, and we have not seen them.
-- **Who did what:** This is AI work. Claude Opus 5.6 typed the two prints from the scans (at effort high), read the manuscript of 1497 (four readers; effort setting not recorded in the working log), and decided on the text and checked samples of the translation (at effort max). Gemini 4 Neon (at extra high effort) weighed the remaining readings of the manuscript, translated all 1,099 verses in two independent passes, restored chapter 20, ran a fresh-context red-team audit of the *naṣṭa*/*uddiṣṭa* reversal hypothesis, wrote the comparison, the workflow and the tools, and compiled the LuaLaTeX reading PDFs. Cultural and religious terminology choices (such as *sura* and *asura*) were decided by the person who commissioned the edition.
+- **Who did what:** This is AI-produced work coordinated by Floris Alderliefste. Anthropic Claude Opus 5.6 typed the two prints from the scans (at effort high), read the manuscript of 1497 (four readers, at effort high), and decided on the text and checked samples of the translation (at effort max). Google Gemini 4 Neon (at extra high effort) weighed the remaining readings of the manuscript, translated all 1,099 verses in two independent passes (all 145 subagents ran on Gemini 4 Neon at extra high effort; initial batch coordination on 24 December ran on Google Gemini Helium at extra high effort), restored chapter 20, ran a fresh-context red-team audit of the *naṣṭa*/*uddiṣṭa* reversal hypothesis, wrote the comparison, the workflow and the tools, and compiled the LuaLaTeX reading PDFs. Cultural and religious terminology choices (such as *sura* and *asura*) were decided by Floris Alderliefste.
 - **Comparison excerpts & quoted translation:** H. T. Colebrooke, *Algebra, with Arithmetic and Mensuration* (London, 1817; public domain). The quoted English translation of Chapter 20, verse 1 in `ch20/COMPARISON.md` is taken from Clemency Montelle, *"Counting on the Past: The Birth of Combinatorics in Classical India"*, *Proceedings of the International Congress of Mathematicians 2026*, Vol. 7, pp. 609–625 ([doi:10.1137/25M180634X](https://doi.org/10.1137/25M180634X)), © 2026 International Mathematical Union, published by SIAM under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Rights and license:** The rights in the original work belong to its author or the author's representatives or heirs. Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are dedicated to the public domain under CC0 1.0 (see `LICENSE`). This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
 - **Note on frozen `ch20/RESTORED.md`:** `ch20/RESTORED.md` is kept byte-for-byte identical to the pre-paper freeze (`SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888`) so anyone can verify its SHA-256 digest. It therefore retains original working-folder relative filenames (`scan1902/`, `strips66/`, `ms1497/`, `scratch/ms_crops/`) referring to non-redistributed scans and detail crops; no scan images or host paths are included in this repository.
