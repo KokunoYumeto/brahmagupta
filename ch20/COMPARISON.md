@@ -57,7 +57,7 @@ The first comparison (`COMPARISON_FIRST.md`) was substantially accurate in its 1
 1. On **verse `20.1`**, there are three divergences from Montelle's translation, not just *soma* vs. *sopa*.
 2. On **verses `20.4` and `20.5`**, `COMPARISON_FIRST.md` stated that our verse 5 gave `17, 91, 165` for 24 syllables. Strictly speaking, frozen `RESTORED.md` and `check.py` explicitly worked 24-syllable *gāyatrī* for **$p = 3$ (`91`)** and **$p = 4$ (`9×10×11/(1×2×3) = 165`)** only (`check.py` tested `(11, 2)`, `(15, 3)`, `(19, 4)`, `(24, 3)`, `(24, 4)`, `(25, 5)`, omitting `(24, 2)`). Our restored 2-pāda rule (`A - 3` / $g/1$) evaluates immediately to `17` (`17/1`) at $N = 24, p = 2$, but `17` itself does not appear inside the frozen files.
 3. On **verse `20.7`**, `RESTORED.md` Section 2 actually misclassified `20.7` into the *naṣṭa* group (`20.7–20.10a`), even though the verse entry itself correctly described a middle-value construction.
-4. On **verses `20.13` and `20.14`**, the reversal of *naṣṭa* and *uddiṣṭa* relative to Piṅgala/Halāyudha is **metrically proved to be authorial**, not a scribal slip or mere translation choice.
+4. On **verses `20.13` and `20.14`**, the reversal of *naṣṭa* and *uddiṣṭa* relative to Piṅgala/Halāyudha is not a simple exchange of the two words by a copyist: each fits the meter only in its own verse. If our reading of the two rules is right, Brahmagupta himself used the names this way round.
 5. On **verses `20.14a` and `20.15`**, Dvivedin 1902 did not simply omit verse `16`; it spliced the first half of MS v. `15` (`20.14a`) onto the second half of MS v. `16` (`20.15`), so Table 1's `15` and `(16)` correspond directly to our `20.14a` and `20.15`.
 
 ---
@@ -168,7 +168,7 @@ Yet inspecting the explicit mathematical operations in the Sanskrit verses thems
   > असकृद्वर्गांशयुते सैके वार्धसमविषमाणाम् ॥ १४ ॥
   The verse explicitly instructs **repeated division by the pattern-count** (`कल्पहृते`, `असकृत्`), taking the 1-based remainder (`अतीतैः`) as the first foot and the quotient plus 1 (`फले सरूपे`) as the next foot, after shifting a reduced index upward by adding the quotient by $K$ or $K^2$ plus 1 (`वर्गांशयुते सैके`)—the mixed-radix division algorithm that converts a **given serial number into its feet** (precisely the procedure Virahāṅka 6.40 and Hemacandra 8.5 teach under **naṣṭa**!).
 
-**Metrical proof that the reversal is authorial, not scribal:**
+**The meter rules out a simple exchange of the two words:**
 Could a copyist have accidentally swapped the words `नष्टे` and `उद्दिष्टे` between `20.13` and `20.14`? **No.** In Sanskrit āryā prosody:
 - `नष्टे` (`naṣ-ṭe`) weighs $2 + 2 = 4$ morae;
 - `उद्दिष्टे` (`ud-diṣ-ṭe`) weighs $2 + 2 + 2 = 6$ morae.

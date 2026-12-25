@@ -76,9 +76,21 @@ sha256sum ch20/RESTORED.md
 - **Control witnesses (readings only):**
   - The 1966 critical edition (New Delhi): consulted only for individual control readings (`whence = 66` or `ms66`); neither its full text nor its page images are included.
   - A Devanāgarī manuscript dated *saṃvat* 1554 (1497 CE, Bhṛgupura on the Revā; Bhau Daji Memorial, Mumbai): consulted only for textual readings (`whence = ms` or `ms66`); no photographs or crops of the manuscript are included.
+- **Texts typed by others:** Takao Hayashi typed chapters 12, 18, 19, 20 and part of 21 (1993, revised 2002; CC BY-NC-SA). We compared our text with his, and some notes in `text/edit.tsv` say "so Hayashi". His text is not reproduced here. Mantha Srinivasu published chapters 12 and 18 in 2026; those files are restricted, and we have not seen them.
+- **Who did what:** This is AI work. Claude Opus 5.6 typed the two prints from the scans (effort high), read the manuscript of 1497, and decided on the text and checked samples of the translation (effort max). Gemini 4 Neon (extra high effort) weighed the remaining readings of the manuscript, translated, restored chapter 20, and wrote the comparison, the workflow and the tools.
 - **Comparison excerpts:** H. T. Colebrooke, *Algebra, with Arithmetic and Mensuration* (London, 1817; public domain).
 - **License:** Our original work in this repository (code, notes, translation, appendices, workflow) is dedicated to the public domain under CC0 1.0 Universal (see `LICENSE`).
 - **Note on frozen `ch20/RESTORED.md`:** `ch20/RESTORED.md` is kept byte-for-byte identical to the pre-paper freeze (`SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888`) so anyone can verify its cryptographic hash. It therefore retains original working-folder relative filenames (`scan1902/`, `strips66/`, `ms1497/`, `scratch/ms_crops/`) referring to non-redistributed scans and detail crops; no scan images or host paths are included in this repository.
+
+---
+
+## What the Blind Test Does Not Show
+
+- The paper came out in 2026. The model that restored chapter 20 had not opened it, but we cannot rule out that it was in the model's training data. Two things speak against that: the model missed the subject of verse 9, and it read *sopa* where the paper has *soma*.
+- al-Bīrūnī's *India*, in English since 1888, already has the foot of four syllables and the 17 rows for a meter of 24 syllables. The model opened it only after the test, but it may know it from its training.
+- The checksum shows that `ch20/RESTORED.md` has not changed since it was noted. The time comes from our own log.
+- In 16 of the 20 verses the subject is the one in the paper, but the Sanskrit often names the subject itself. What counts is the rules read out of verses 4 and 5.
+- That Brahmagupta uses *naṣṭa* and *uddiṣṭa* the other way round is a hypothesis. The meter shows only that a copyist did not simply exchange the two words.
 
 ---
 
