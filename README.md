@@ -1,17 +1,21 @@
-# ब्राह्मस्फुटसिद्धान्तः · Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE)
+# ब्रह्मगुप्तः · Brahmagupta: two books of astronomy, in Sanskrit and English
+
+Brahmagupta, the son of Jiṣṇu, wrote the *Brāhmasphuṭasiddhānta* in 628, when he was thirty. It sets out his own astronomy and his mathematics in full, with the rules for zero and negative numbers, cyclic quadrilaterals and indeterminate equations. The *Khaṇḍakhādyaka*, 37 years later, is a handbook of short rules for daily use. Here are both, with a new English translation, notes, and all data and programs.
+
+| | PDF | In the browser |
+| --- | --- | --- |
+| **Both books in one volume** | [Sanskrit and English](book/brahmagupta_two_books.pdf) (379 pp., 4.4 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_two_books.pdf)) | |
+| **First book · ब्राह्मस्फुटसिद्धान्तः** *Brāhmasphuṭasiddhānta*, 628 CE. 24 chapters and the appended *Dhyānagrahopadeśa*, 1,099 verses | [Sanskrit and English, with 1,327 notes and appendices](book/brahmagupta_sanskrit_english.pdf) (294 pp., 3.3 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))<br>[English](book/brahmagupta_english.pdf) (89 pp., 0.7 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))<br>[संस्कृतमूलपाठः](book/brahmagupta_sanskrit.pdf) (65 pp., 0.6 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit.pdf)) | [English](read/english.md)<br>[संस्कृतमूलपाठः](read/sanskrit.md)<br>[Chapter by chapter, with notes](#read-by-chapter-sanskrit--english--notes-together) |
+| **Second book · खण्डखाद्यकम्** *Khaṇḍakhādyaka*, 665 CE. Handbook, supplement, and the verses in Bhaṭṭotpala's commentary, 248 verses | [Sanskrit and English, with 375 notes and appendices](book/khandakhadyaka_sanskrit_english.pdf) (84 pp., 1.1 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/khandakhadyaka_sanskrit_english.pdf)) | [Front page](khandakhadyaka/README.md)<br>[English](khandakhadyaka/read/english.md)<br>[संस्कृतमूलपाठः](khandakhadyaka/read/sanskrit.md) |
+
+The first book is also on Hexagon: [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900). The rest of this page is about the first book. The second has [a page of its own](khandakhadyaka/README.md).
+
+---
+
+# ब्राह्मस्फुटसिद्धान्तः · *Brāhmasphuṭasiddhānta* (628 CE)
 
 **जिष्णुसुतब्रह्मगुप्तविरचितः ब्राह्मस्फुटसिद्धान्तः (ध्यानग्रहोपदेशसहितः, शक ५५० / ६२८ ई॰)** — २४ अध्यायाः ध्यानग्रहोपदेशश्च (१,०९९ पद्यानि)।
 
-**Read the book directly (PDF — 24 chapters and the appended *Dhyānagrahopadeśa*, 1,099 verses):**
-
-- **[Bilingual Three-Part PDF — Part I (English Translation) + Part II (Sanskrit, English & 1,327 Notes) + Part III (Appendices)](book/brahmagupta_sanskrit_english.pdf)** (293 pp., 3.1 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))
-- **[English Translation PDF](book/brahmagupta_english.pdf)** (89 pp., 0.7 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))
-- **[संस्कृतमूलपाठः · Sanskrit Text PDF (Devanāgarī)](book/brahmagupta_sanskrit.pdf)** (65 pp., 0.5 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit.pdf))
-- **Hexagon deposit (`pdfLaTeX` source + three-part PDF):** [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900)
-
-**Or read directly in your browser (Markdown):**
-
-- **[Read the English translation](read/english.md)** · **[संस्कृतमूलपाठः · Read the Sanskrit text](read/sanskrit.md)**
 - **Chapter 20 blind restoration & 2024 Adyar comparison:** [Verse-by-verse comparison](ch20/COMPARISON.md) · [Frozen blind restoration](ch20/RESTORED.md) · [Chapter 20 appendix](ch20/APPENDIX.md)
 - **Transcription, collation & standalone workflow tools:** [Transcription, collation, and open doubts](method/APPENDIX.md) · [Step-by-step workflow](method/WORKFLOW.md) · [Python tools](tools/)
 
@@ -66,9 +70,13 @@
 
 ```text
 book/
-  brahmagupta_sanskrit_english.pdf  Three-part PDF (293 pp.: Part I English, Part II Sanskrit+English+1,327 notes, Part III 6 appendices)
+  brahmagupta_two_books.pdf         Both books in one volume (379 pp.)
+  brahmagupta_sanskrit_english.pdf  Three-part PDF (294 pp.: Part I English, Part II Sanskrit+English+1,327 notes, Part III 6 appendices)
   brahmagupta_english.pdf           English translation PDF (89 pp.: English, cited glossary, Colebrooke comparison)
   brahmagupta_sanskrit.pdf          संस्कृतमूलपाठः · Devanāgarī Sanskrit reading PDF (65 pp.)
+  khandakhadyaka_sanskrit_english.pdf  The second book (84 pp.)
+
+khandakhadyaka/       The second book: reading pages, text, translation, notes, method and programs (own README)
 
 read/
   english.md          Complete English translation (24 chapters and the appended Dhyānagrahopadeśa, 1,099 verses)
@@ -141,7 +149,7 @@ sha256sum ch20/RESTORED.md
   - The 1966 critical edition (New Delhi): consulted only for individual control readings (`whence = 66` or `ms66`); neither its full text nor its page images are included.
   - A Devanāgarī manuscript dated *saṃvat* 1554 (1497 CE, Bhṛgupura on the Revā; Bhau Daji Memorial, Mumbai): consulted only for textual readings (`whence = ms` or `ms66`); no photographs or crops of the manuscript are included.
 - **Texts typed by others:** Takao Hayashi typed chapters 12, 18, 19, 20 and part of 21 (1993, revised 2002; CC BY-NC-SA). We compared our text with his, and some notes in `text/edit.tsv` say "so Hayashi". His text is not reproduced here. Mantha Srinivasu published chapters 12 and 18 in 2026; those files are restricted, and we have not seen them.
-- **Who did what:** This is AI-produced work coordinated by Floris Alderliefste. Anthropic Claude Opus 5.6 typed the two prints from the scans (at effort high), read the manuscript of 1497 (four readers, at effort high), and decided on the text and checked samples of the translation (at effort max). Google Gemini 4 Neon (at extra high effort) weighed the remaining readings of the manuscript, translated all 1,099 verses in two independent passes (all 145 subagents ran on Gemini 4 Neon at extra high effort; initial batch coordination on 24 December ran on Google Gemini Helium at extra high effort), restored chapter 20, ran a fresh-context red-team audit of the *naṣṭa*/*uddiṣṭa* reversal hypothesis, wrote the comparison, the workflow and the tools, and compiled the initial `LuaLaTeX` GitHub reading PDFs and `pdfLaTeX` Hexagon deposit (`hexagon:2612.07900`). Google Gemini 4 Carbon (at high effort) verified and built the second-edition three-part layout, pure-Devanāgarī Sanskrit readers, and cross-reference checks. Cultural and religious terminology choices (such as *sura* and *asura*) were decided by Floris Alderliefste.
+- **Who did what:** This is AI-produced work coordinated by Floris Alderliefste. Anthropic Claude Opus 5.6 typed the two prints from the scans (at effort high), read the manuscript of 1497 (four readers, at effort high), and decided on the text and checked samples of the translation (at effort max). Google Gemini 4 Neon (at extra high effort) weighed the remaining readings of the manuscript, translated all 1,099 verses in two independent passes (all 145 subagents ran on Gemini 4 Neon at extra high effort; initial batch coordination on 24 December ran on Google Gemini Helium at extra high effort), restored chapter 20, ran a fresh-context red-team audit of the *naṣṭa*/*uddiṣṭa* reversal hypothesis, wrote the comparison, the workflow and the tools, and compiled the initial `LuaLaTeX` GitHub reading PDFs and `pdfLaTeX` Hexagon deposit (`hexagon:2612.07900`). Google Gemini 4 Carbon (at high effort) verified and built the second-edition three-part layout, pure-Devanāgarī Sanskrit readers, and cross-reference checks. On 27 December Claude Opus 5.6 (at effort max) made the English of 39 verses clearer, most of which also stand in the second book, and put the references in the notes in order. Who made the second book is told on [its page](khandakhadyaka/README.md). Cultural and religious terminology choices (such as *sura* and *asura*) were decided by Floris Alderliefste.
 - **Comparison excerpts & quoted translation:** H. T. Colebrooke, *Algebra, with Arithmetic and Mensuration* (London, 1817; public domain in the European Union and the United States). The quoted English translation of Chapter 20, verse 1 in `ch20/COMPARISON.md` is taken from Clemency Montelle, *"Counting on the Past: The Birth of Combinatorics in Classical India"*, *Proceedings of the International Congress of Mathematicians 2026*, Vol. 7, pp. 609–625 ([doi:10.1137/25M180634X](https://doi.org/10.1137/25M180634X)), © 2026 International Mathematical Union, published by SIAM under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **अधिकारसूचना (संस्कृतम्) —** मूलग्रन्थस्य अधिकाराः तस्य कर्तुः अथवा कर्तुः प्रतिनिधीनां उत्तराधिकारिणां वा सन्ति। ब्रह्मगुप्तस्य मूलसंस्कृतग्रन्थः (६२८ ई॰) सुधाकरद्विवेदिनः काशीमुद्रणं च (१९०१–१९०२ ई॰, संपादकनिधनं १९१० ई॰) यूरोपीयसंघे संयुक्तराज्ये च सार्वजनिकक्षेत्रे स्तः। यत्र कृत्रिममेधानिर्मिते प्रतिलिपिकरणे, अनुवादे, पाठसंशोधने, अक्षरविन्यासे च अस्माकमधिकाराः सन्ति, ते सर्वे CC0 1.0 इत्यनेन सार्वजनिकक्षेत्राय समर्पिताः सन्ति (`LICENSE` दृश्यताम्)। इदं संस्करणं शैक्षणिकाय अवाणिज्यिकाय च प्रयोजनाय प्रकाशितमस्ति, वयं च कमप्यविद्यमानमधिकारं न याचामहे। यदि अस्मिन् ग्रन्थे भवतामधिकाराः सन्ति अत्र प्रकाशने च भवतामापत्तिरस्ति, तर्हि कृपया GitHub-समस्यां (GitHub issue) उद्घाटयन्तु, वयं च तत् अपसारयिष्यामः।
 - **Rights and license (English) —** The rights in the original work belong to its author or the author's representatives or heirs. Both Brahmagupta's original treatise (628 CE) and Sudhākara Dvivedin's Benares edition (1901–1902; editor died 1910) are in the public domain in the European Union and the United States. Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are dedicated to the public domain under CC0 1.0 (see `LICENSE`). This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
