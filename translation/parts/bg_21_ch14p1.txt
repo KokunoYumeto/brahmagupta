@@ -29,7 +29,7 @@
 [BG_14.28] Subtract the planet's own apogee, find the correction as before, and apply it with negative and positive reversed to the true planet kept intact. Repeat this again and again. When it stops changing, that is the mean planet.
 =====END=====
 =====NOTES=====
-BG_14.01	math	कोटिं भुजेन बाहुं कोट्या	the upright from the base and the base from the upright	Here upright and base refer to the Cosine and the Sine of the base (the legs of the right triangle with hypotenuse Radius), as answered in 14.07.
+BG_14.01	math	कोटिं भुजेन बाहुं कोट्या	the upright from the base and the base from the upright	Here upright and base refer to the Cosine and the Sine of the base (the legs of the right triangle with hypotenuse Radius), as answered in 14.7.
 BG_14.03	math	स्वोच्चं स्वफलस्पष्टं	makes a planet's apogee true with its own correction	Refers to the eccentric-circle method of 14.15-14.18, which finds the true planet by adding or subtracting the geocentric anomaly directly to or from the apogee instead of correcting the mean planet.
 BG_14.04	term	विना ज्याभिः	without Sines	Means without a table of Sines, using the direct rational approximations in 14.23-14.26.
 BG_14.05	term	इष्टाश्विन्यौदयिकान्	reckoned at the rising of a chosen planet or of Aśvinī	Mean planets calculated for the rising of a chosen planet (iṣṭa) or of the asterism Aśvinī (marking 0 degrees Aries), rather than for sunrise.
@@ -39,7 +39,7 @@ BG_14.06	term	व्यतिपाताद्यन्तौ	the beginning and
 BG_14.08	term	अन्त्यफलज्या	the Sine of the extreme correction	Antyaphala (literally "end result") is the correction at the end of a quadrant (90 degrees anomaly), equal to paramaphala (greatest correction). Its Sine is the epicycle radius r.
 BG_14.08	term	मृगकर्क्यादौ	Starting from Capricorn ... starting from Cancer	Refers to the two halves of the anomaly: the six signs Capricorn through Gemini (quadrants 4 and 1, where distance exceeds sqrt(R^2 + r^2)) and Cancer through Sagittarius (quadrants 2 and 3).
 BG_14.08	math	त्रिज्यान्त्यफलकृतियुतेः	the squares of the Radius and of the extreme correction	Here "extreme correction" stands for its Sine r (the epicycle radius), giving K = sqrt(R^2 + r^2 +- 2r * Cosine), which is the Law of Cosines in Indian trigonometric form.
-BG_14.09	math	द्विगुणान्त्यफलहृतं	twice the extreme correction	As in 14.08, "extreme correction" stands for its Sine r (the epicycle radius), giving Cosine = |(R^2 + r^2) - K^2| / (2r), and then Sine(base) = sqrt(R^2 - Cosine^2) by 14.07.
+BG_14.09	math	द्विगुणान्त्यफलहृतं	twice the extreme correction	As in 14.8, "extreme correction" stands for its Sine r (the epicycle radius), giving Cosine = |(R^2 + r^2) - K^2| / (2r), and then Sine(base) = sqrt(R^2 - Cosine^2) by 14.7.
 BG_14.10	term	प्रतिमण्डल	eccentric circle	Literally "counter-circle" or "matching circle", congruent to the concentric orbit circle (kakṣāmaṇḍala), with its center offset from the Earth's center toward the apogee by the epicycle radius r.
 BG_14.11	term	अनुलोमं ... प्रतिलोमम्	forward ... backward	Literally "with the grain" and "against the grain": increasing in longitude from the slow apogee, and decreasing in longitude relative to the faster-moving fast apogee.
 BG_14.12	term	ऋणं धनं वा	negative or positive	Literally "debt" (ṛṇa) and "wealth" (dhana), aligned throughout as negative and positive, matching "less than" (ūna) and "greater than" (adhika) in order.

@@ -2,7 +2,7 @@
 [BG_10.36] When they are less than 90, he is visible. Increase his rising ascendant by 2 ghaṭikās using the rising times to get his rising Sun. Take his descendant at setting,
 [BG_10.37] add 6 signs to it, decrease it by those 2 ghaṭikās using the rising times, and add 6 signs again to get his setting Sun. Do the same for Mṛgahartṛ with 2 1/6 ghaṭikās.
 [BG_10.38] Do the same for the asterisms with 2 1/3 ghaṭikās. Any asterism whose rising Sun is less than its setting Sun is always visible.
-[BG_10.39] When the Sun lies between the rising Sun and the setting Sun, the asterism is visible. Otherwise it has set. Divide the minutes by which the Sun falls short of or exceeds them by the Sun's daily motion to get the days.
+[BG_10.39] When the Sun lies between the rising Sun and the setting Sun, the asterism is visible. Otherwise it has set. Take the minutes by which the Sun falls short of or exceeds them, and divide by the Sun's daily motion to get the days.
 [BG_10.40] Mṛgavyādha lies at the 26th degree of Gemini, with a southern latitude of 40 degrees from the declination of that degree. Treat the rest just like Agastya.
 [BG_10.41] Multiply the Sine of its own declination by the Radius and divide by the Sine of the colatitude to get the Sine of the amplitude. Every day, the rising and setting of the stars, the planets, and the sage take place at the tip of the Sine of the amplitude.
 [BG_10.42] Take the sum of the Sine of the amplitude and the base of the gnomon when they have the same direction, and their difference when they have opposite directions. That gives the distance of the foot of the gnomon from the east-west line, and the planet or star lies at the tip of that gnomon.

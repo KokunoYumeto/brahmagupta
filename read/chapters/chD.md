@@ -106,7 +106,7 @@ Subtract a tenth part from the lunar days and add the Sun's asterisms. That give
 
 Double the nāḍikās of the lunar day's span, divide by the cube of 3, and subtract the result from the Sun. Subtract the nāḍikās of the lunar day, minus their 85th part, from the Moon.
 
-- **[math]** `द्विगुणास्त्रिघनोद्धृता रवेः शोध्याः` → *Double ... divide by the cube of 3, and subtract the result from the Sun* — The cube of 3 is 27; in 1 nāḍikā (1/60 day) the Sun moves 0.07392 sixtieth of an asterism (approximated by 2/27 = 0.07407) and the Moon moves 0.98823 (approximated by 84/85 = 0.98824). Subtracting these motions reduces the Sun and Moon from the end of the lunar day back to sunrise. Verses D.12 to D.34 stand on a misplaced leaf in the 1966 manuscript (witness66.json, pp. 693–696, placed before D.01 on p. 699). Here trighanoddhṛtā raveḥ is an editorial conjecture correcting 1902's rasaguṇoddhṛtāḥ (36) and 1966's corrupt triguṇā khe, while pañcāśītyaṃśonāḥ comes from 1966 (1902 printed pañcāśītyadhikonāḥ).
+- **[math]** `द्विगुणास्त्रिघनोद्धृता रवेः शोध्याः` → *Double ... divide by the cube of 3, and subtract the result from the Sun* — The cube of 3 is 27; in 1 nāḍikā (1/60 day) the Sun moves 0.07392 sixtieth of an asterism (approximated by 2/27 = 0.07407) and the Moon moves 0.98823 (approximated by 84/85 = 0.98824). Subtracting these motions reduces the Sun and Moon from the end of the lunar day back to sunrise. Verses D.12 to D.34 stand on a misplaced leaf in the 1966 manuscript (witness66.json, pp. 693–696, placed before D.1 on p. 699). Here trighanoddhṛtā raveḥ is an editorial conjecture correcting 1902's rasaguṇoddhṛtāḥ (36) and 1966's corrupt triguṇā khe, while pañcāśītyaṃśonāḥ comes from 1966 (1902 printed pañcāśītyadhikonāḥ).
 
 ### D.13
 
@@ -144,7 +144,7 @@ For arcs of half a sign, the Sine differences are 39, 36, 31, 24, 15, and 5. The
 
 गतभोग्यखण्डकान्तरदलविकलवधाच्छतैर्नवभिराप्तैः । तद्युतिदलं युतोनं भोग्यादूनाधिकं भोग्यम् ॥ १७ ॥
 
-Take half the difference between the last traversed difference and the current tabular difference, multiply it by the residual arc, and divide by 900. Add this quotient to half their sum if half their sum is less than the current tabular difference, or subtract it if half their sum is greater. That gives the current difference.
+Take half the difference between the last traversed difference and the current tabular difference, multiply it by the residual arc, and divide by 900. Add this quotient to half their sum if half their sum is less than the current tabular difference, or subtract it if half their sum is greater. That gives the corrected current difference.
 
 - **[term]** `विकल` → *residual arc* — Here vikala means the incomplete or residual arc in minutes within a 900-minute interval (distinct from vikalā, seconds of arc).
 - **[math]** `गतभोग्यखण्डकान्तरदलविकलवधात्` → *Take half the difference between the last traversed difference and the current tabular difference, multiply it by the residual arc* — Brahmagupta's second-order (quadratic) interpolation formula: with residual fraction t = v/900, the adjusted current difference is (D_g + D_b)/2 + t(D_b − D_g)/2, which is multiplied by t and added to the sum of traversed differences.
@@ -189,7 +189,7 @@ The corrections from the Moon's anomaly are 5, 5, 5, 4, 3, 2, and 1. In the same
 
 अर्कोनचन्द्रलिप्ताः खयमस्वरभाजिताः फलं तिथयः । गतगम्ये षष्टिगुणे भुक्त्यन्तरभाजिते घटिकाः ॥ २२ ॥
 
-Subtract the Sun from the Moon, take the minutes, and divide by 720. The quotient is the lunar days. Multiply the elapsed and remaining parts by 60 and divide by the difference of the daily motions. That gives the ghaṭikās.
+Divide the minutes of the Moon minus the Sun by 720, and the quotient is the number of lunar days that have passed. Multiply the elapsed and the remaining minutes of the current one by 60 and divide by the difference of their daily motions to get ghaṭikās.
 
 - **[term]** `खयमस्वर` → *720* — bhūtasaṃkhyā: kha (0), yama (2), svara (7 musical notes) = 720 (minutes in 12°, one lunar day).
 
@@ -197,7 +197,7 @@ Subtract the Sun from the Moon, take the minutes, and divide by 720. The quotien
 
 भान्यश्विन्यादीनि ग्रहलिप्ताः खखवसूद्धृता लब्धम् । भुक्तिहृते गतगम्ये दिवसाः षष्ट्याहते घटिकाः ॥ २३ ॥
 
-Divide a planet's minutes by 800. The quotient is the asterisms starting with Aśvinī. Divide the elapsed and remaining parts by the daily motion to get days, and multiply by 60 to get ghaṭikās.
+Divide a planet's minutes by 800. The quotient is the number of asterisms it has passed, counted from Aśvinī. Divide the elapsed and the remaining minutes of the current asterism by the daily motion to get days, and multiply by 60 to get ghaṭikās.
 
 - **[term]** `खखवसु` → *800* — bhūtasaṃkhyā: kha (0), kha (0), vasu (8) = 800 (minutes in 13° 20', one of the 27 asterisms).
 
@@ -205,7 +205,7 @@ Divide a planet's minutes by 800. The quotient is the asterisms starting with A�
 
 रविचन्द्रयोगलिप्ताः खखवसुभिर्भाजिताः फलं योगः । गतगम्ये षष्टिगुणे गतियोगविभाजिते घटिकाः ॥ २४ ॥
 
-Take the minutes of the sum of the Sun and the Moon and divide by 800. The quotient is the yoga. Multiply the elapsed and remaining parts by 60 and divide by the sum of their daily motions to get the ghaṭikās.
+Take the minutes of the sum of the Sun and the Moon and divide by 800. The quotient is the number of yogas that have passed. Multiply the elapsed and the remaining minutes of the current one by 60 and divide by the sum of their daily motions to get the ghaṭikās.
 
 ### D.25
 
@@ -519,16 +519,16 @@ For the daily motion too, apply the two halved corrections and the two full corr
 
 नवतिथयो १५९ऽष्टि १६ विभक्ताः पञ्चरसा ६५ वसु ८ हृता दश १० त्रिहृताः । विषुवच्छायागुणिताः स्वदेशजाश्चरदलविनाड्यः ॥ ६१ ॥
 
-159 divided by 16, 65 divided by 8, and 10 divided by 3, each multiplied by the equinoctial shadow, are the vināḍikās of the ascensional difference for your own place.
+159 divided by 16, 65 divided by 8, and 10 divided by 3, each multiplied by the equinoctial shadow, are the vināḍikās of the ascensional difference for Aries, Taurus, and Gemini at your own place.
 
-- **[term]** `नवतिथयो १५९ऽष्टि १६ विभक्ताः पञ्चरसा ६५ वसु ८ हृता दश १० त्रिहृताः । विषुवच्छायागुणिताः स्वदेशजाश्चरदलविनाड्यः` → *159 divided by 16, 65 divided by 8, and 10 divided by 3, each multiplied by the equinoctial shadow, are the vināḍikās of the ascensional difference for your own place* — Verses D.61–66 were supplied by the 1902 editor (Sudhākara Dvivedin, Chicago copy p. 445, read from the page image) from Brahmagupta's Khaṇḍakhādyaka as his manuscript directed, while the 1966 manuscript gives only the first words of four verses there. Specifically, D.61, D.64, and D.65 are Khaṇḍakhādyaka 1.21–23 (= 3.1–3 in Pṛthūdaka), while D.62, D.63, and D.66 correspond to additional verses of Chapter 3 preserved by Bhaṭṭotpala (Sengupta 1941, pp. 156–157, vv. 3.2, 3.3, and 3.6a+3.7b, read from the page images). Bhūtasaṃkhyā: navatithayaḥ = 159 (with gloss figures printed in the line), aṣṭi (16-syllable meter) = 16, pañcarasāḥ = 65, vasu = 8. Caradala is literally half the full ascensional difference (the shift at one horizon).
+- **[term]** `नवतिथयो १५९ऽष्टि १६ विभक्ताः पञ्चरसा ६५ वसु ८ हृता दश १० त्रिहृताः । विषुवच्छायागुणिताः स्वदेशजाश्चरदलविनाड्यः` → *159 divided by 16, 65 divided by 8, and 10 divided by 3, each multiplied by the equinoctial shadow, are the vināḍikās of the ascensional difference for Aries, Taurus, and Gemini at your own place* — Verses D.61–66 were supplied by the 1902 editor (Sudhākara Dvivedin, Chicago copy p. 445, read from the page image) from Brahmagupta's Khaṇḍakhādyaka as his manuscript directed, while the 1966 manuscript gives only the first words of four verses there. Specifically, D.61, D.64, and D.65 are Khaṇḍakhādyaka 1.21–23 (= 3.1–3 in Pṛthūdaka), while D.62, D.63, and D.66 correspond to additional verses of Chapter 3 preserved by Bhaṭṭotpala (Sengupta 1941, pp. 156–157, vv. 3.2, 3.3, and 3.6a+3.7b, read from the page images). Bhaṭṭotpala calls D.62 a verse of his own (B.3 in our edition of the Khaṇḍakhādyaka). Bhūtasaṃkhyā: navatithayaḥ = 159 (with gloss figures printed in the line), aṣṭi (16-syllable meter) = 16, pañcarasāḥ = 65, vasu = 8. Caradala is literally half the full ascensional difference (the shift at one horizon).
 - **[math]** `नवतिथयो १५९ऽष्टि १६ विभक्ताः पञ्चरसा ६५ वसु ८ हृता दश १० त्रिहृताः` → *159 divided by 16, 65 divided by 8, and 10 divided by 3* — For obliquity 24° and equinoctial shadow s_0 = 12 tan φ, these three multipliers give the ascensional-difference parts for 0°–30°, 30°–60°, and 60°–90° in vināḍikās (matching spherical trigonometry at Ujjayinī's latitude to within 0.1 vināḍikā).
 
 ### D.62
 
 ज्याः केन्द्रं स्फुटभानुं कृत्वा ये राशयश्चरार्धानि । भुक्तानि भोग्यगुणिता- च्छेषात् खखधृतिहृतात् तु फलम् ॥ ६२ ॥
 
-Treating them as Sines, take the true Sun as the anomaly. As many signs as have elapsed give the elapsed parts of the ascensional difference. Multiply the remainder by the current part and divide by 1,800 to get the result.
+Treating them as Sines, take the true Sun as the anomaly. As many signs as have elapsed give the elapsed parts of the ascensional difference. Multiply the remainder, in minutes, by the current part and divide by 1,800 to get the result.
 
 - **[slip]** `ज्याः केन्द्रं` → *Treating them as Sines, take the true Sun as the anomaly* — Printed as jyāḥ kendram (with visarga), which Dvivedin (1902, Chicago copy p. 445, read from the page image) construes as accusative plural ("treating the ascensional-difference halves as Sines", with the true Sun as the anomaly). In Bhaṭṭotpala's Khaṇḍakhādyaka 3.2 (Sengupta 1941, p. 156, read from the page image) this reads the compound jyākendram ("taking the Sine-anomaly of the true Sun", reducing it to 0°–90° as for a Sine; cf. Pṛthūdaka on KK 1.21, p. 25).
 - **[term]** `खखधृतिहृतात्` → *divide by 1,800* — Bhūtasaṃkhyā: kha = 0, kha = 0, dhṛti = 18, giving 1,800 minutes (one sign = 30°).
@@ -545,7 +545,7 @@ Subtract a quarter of the daily motion for sunset and three quarters of the dail
 
 चरदलविनाडिकागति- कलावधात् खखरसाग्नि ३६०० लब्धकलाः । ऋणमुदयेऽस्तमये धन- मुत्तरगोलेऽन्यथा याम्ये ॥ ६४ ॥
 
-Multiply the vināḍikās of the ascensional difference by the minutes of daily motion and divide by 3,600. The resulting minutes are negative at sunrise and positive at sunset in the northern hemisphere, and the reverse in the southern hemisphere.
+Multiply the vināḍikās of the ascensional difference by the minutes of a planet's daily motion and divide by 3,600. Subtract the resulting minutes from the planet at sunrise and add them at sunset when the Sun is in the northern hemisphere of the sky. Do the reverse when it is in the southern hemisphere.
 
 - **[term]** `खखरसाग्नि` → *3,600* — Bhūtasaṃkhyā: kha = 0, kha = 0, rasa = 6, agni = 3, giving 3,600 (with gloss figures 3600 printed in the line; 1 day = 3,600 vināḍikās).
 
@@ -553,7 +553,7 @@ Multiply the vināḍikās of the ascensional difference by the minutes of daily
 
 पञ्चदश हीनयुक्ताश्चरार्धनाडीभिरुत्तरे गोले । याम्ये युक्तविहीना द्विसङ्गुणा रात्रिदिननाड्यः ॥ ६५ ॥
 
-In the northern hemisphere, subtract the nāḍikās of the ascensional difference from 15 and add them to 15. In the southern hemisphere, add them to 15 and subtract them from 15. Double both results to get the nāḍikās of the night and the day.
+When the Sun is in the northern hemisphere of the sky, subtract the nāḍikās of the ascensional difference from 15 and add them to 15. When it is in the southern hemisphere, add them to 15 and subtract them from 15. Double both results to get the nāḍikās of the night and the day.
 
 ### D.66
 
@@ -600,7 +600,7 @@ Multiply the midday hypotenuse by the Radius, divide by the hypotenuse, and take
 
 ज्याखण्डोने शेषे गुणिते नवभिः शतैरशुद्धहृते । क्षेप्याणि शुद्धखण्डैर्गुणितानि शतानि नव चापम् ॥ ७० ॥
 
-Subtract the Sine differences from the Sine, multiply the remainder by 900, and divide by the unsubtracted difference. Add 900 multiplied by the number of subtracted differences to get the arc.
+Subtract the Sine differences from the Sine in order, as many as will go. Multiply the remainder by 900 and divide by the first difference that could not be subtracted. Add 900 multiplied by the number of subtracted differences to get the arc.
 
 ### D.71
 

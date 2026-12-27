@@ -228,7 +228,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.29.** Multiply the Sun's slow correction by a planet's daily motion and divide by the minutes in a revolution to get the base-difference correction, applied with the same sign as the Sun's correction. The true daily motion on the current day is the difference between the planet's true positions for the elapsed day and the coming day.
 
-**2.30.** In the Sun's own daily motion, the corrections are negative, positive, negative, and positive east of midday, and the opposite west of midday. In the Moon's own daily motion, west of midday they are the same as for the Sun east of midday, and east of midday they are positive, negative, negative, and positive.
+**2.30.** In the Sun's own daily motion, the corrections are negative, positive, negative, and positive in the four quadrants of the anomaly while the Sun is in the eastern half of the sky, and the opposite in the western half. In the Moon's own daily motion, they are in the western half the same as for the Sun in the eastern half. In the eastern half they are positive, negative, negative, and positive.
 
 **2.31.** When you compute the true positions in this way with the mean Sun and Moon, their apogees, and their epicycles as taught by Brahmā, you get the true lunar day. With the values taught in other treatises, it falls far off.
 
@@ -262,7 +262,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.46.** At the start of the yuga, the true planets do not set out from the beginning of Aries in Āryabhaṭa, nor do Mars and the rest in Śrīṣeṇa, nor do the Sun and the rest in Viṣṇucandra.
 
-**2.47.** Because the true positions of Mars and the rest fall far off the mark in Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, learned scholars have no respect for them.
+**2.47.** Because the true positions of Mars and the rest fall far off the mark in Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, the learned have no respect for them.
 
 **2.48.** Mars and the rest begin retrograde motion when the degrees of their final fast anomaly reach 163, 145, 125, 165, and 113.
 
@@ -290,15 +290,15 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.60.** For the lengths of day and night in ghaṭikās, take 15, add and subtract the ghaṭikās of half the ascensional difference in the northern hemisphere, or subtract and add them in the southern hemisphere, and double the results.
 
-**2.61.** Divide a planet's minutes of longitude by 800, and the quotient is the asterisms beginning with Aśvinī. Divide the elapsed and remaining minutes by the daily motion to get days, or multiply them by 60 first to get ghaṭikās.
+**2.61.** Divide a planet's minutes of longitude by 800, and the quotient is the number of asterisms it has passed, counted from Aśvinī. Divide the elapsed and the remaining minutes of the current asterism by the daily motion to get days, or multiply them by 60 first to get ghaṭikās.
 
-**2.62.** Divide the minutes of the Moon minus the Sun by 720, and the quotient is the lunar days. Multiply the elapsed and remaining minutes by 60 and divide by the difference of their daily motions to get ghaṭikās.
+**2.62.** Divide the minutes of the Moon minus the Sun by 720, and the quotient is the number of lunar days that have passed. Multiply the elapsed and the remaining minutes of the current one by 60 and divide by the difference of their daily motions to get ghaṭikās.
 
-**2.63.** Divide the minutes of the sum of the Sun and Moon by 800, and the quotient is the yogas. Multiply the elapsed and remaining minutes by 60 and divide by the sum of their daily motions to get nāḍikās.
+**2.63.** Divide the minutes of the sum of the Sun and Moon by 800, and the quotient is the number of yogas that have passed. Multiply the elapsed and the remaining minutes of the current one by 60 and divide by the sum of their daily motions to get nāḍikās.
 
 **2.64.** At the end of a true month, the signs, degrees, minutes, and seconds of the Sun and Moon are equal. At the end of a half month, their degrees, minutes, and seconds are equal. At the end of a lunar day, their minutes and seconds are equal.
 
-**2.65.** Śakuni falls at the end of the 14th lunar day of the dark half month. Catuṣpada falls in the first half of the new-moon lunar day, and Nāga at its end. Kiṃstughna falls in the first half of the first lunar day.
+**2.65.** Of the fixed half lunar days, Śakuni falls at the end of the 14th lunar day of the dark half month. Catuṣpada falls in the first half of the new-moon lunar day, and Nāga in the last half. Kiṃstughna falls in the first half of the first lunar day.
 
 **2.66.** Divide the minutes of the Moon minus the Sun by 360, decrease the quotient by 1, and divide by 7. The remainder gives the movable half lunar days beginning with Bava. Find the rest just as for a lunar day.
 
@@ -396,9 +396,9 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **3.43.** elapsed and remaining of the day. Subtract that result from the end-Sine, and find the arc of the remainder from the Versed Sines. Those are the prāṇas of the hour angle in the eastern and western halves of the day.
 
-**3.44.** Multiply the end-Sine by the midday shadow hypotenuse and divide by the hypotenuse of the shadow. Subtract the result from the end-Sine. The arc of the remainder, taken as a Versed Sine, is the prāṇas of the hour angle from midday.
+**3.44.** Multiply the end-Sine by the midday shadow hypotenuse and divide by the hypotenuse of the shadow. Subtract the result from the end-Sine. The arc of the remainder, taken as a Versed Sine, is the hour angle from midday, in prāṇas.
 
-**3.45.** Diminish or increase that result by the Sine of the ascensional difference, and take its arc as a direct Sine. Add or subtract the ascensional difference, and you get the elapsed part of the day in the forenoon, or the remaining part in the afternoon.
+**3.45.** Take the result of that division once more. Diminish or increase it by the Sine of the ascensional difference, and take its arc as a direct Sine. Add or subtract the ascensional difference, and you get the elapsed part of the day in the forenoon, or the remaining part in the afternoon.
 
 **3.46.** The Versed Sine is the Radius plus the direct Sine of the excess, and the arc is 90 degrees plus the arc of the excess. When the subtraction is reversed, subtract the arc from the prāṇas of the ascensional difference, and do the rest as before.
 
@@ -554,7 +554,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **6.4.** Multiply the latitude by the equinoctial shadow and divide by 12. When the latitude is north, take the result as negative for the rising ascendant and positive for the descendant. When the latitude is south, take it as positive for the rising ascendant and negative for the descendant.
 
-**6.5.** For a planet's rising, if the first point is less than the ascendant, it takes place before, and if greater, after. For its setting, use the other point increased by six signs. Convert the interval into ghaṭikās by using the rising times of the signs to bring the lesser up to the greater.
+**6.5.** For a planet's rising, take the first point, its rising ascendant. Compare it with the Sun's place, which is the ascendant at sunrise. If it is less, the planet rises before the Sun, and if it is greater, after. For its setting, use the other point, the descendant, increased by 6 signs. Convert the interval into ghaṭikās by using the rising times of the signs to bring the lesser up to the greater.
 
 **6.6.** Multiply the intervening ghaṭikās by 6 to get the degrees of time. The Moon takes 12, and Venus, Jupiter, Mercury, Saturn, and Mars start at 9 and increase by 2 each.
 
@@ -660,7 +660,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **9.11.** When the two latitudes are in the same direction, their difference is the distance between the two planets. When they are in opposite directions, their sum is that distance. In Āryabhaṭa and the others, this is how the conjunction of two planets at equal minutes of longitude is found.
 
-**9.12.** Just as with Citrā and Svātī it is one way at rising and another way at setting, so too in a conjunction of two planets observation and calculation do not agree. So I now tell how to make them agree.
+**9.12.** Just as with Citrā and Svāti it is one way at rising and another way at setting, so too in a conjunction of two planets observation and calculation do not agree. So I now tell how to make them agree.
 
 **9.13.** For the two planets at equal minutes of longitude, find each planet's own rising ascendant and its setting descendant. With the rising times of the signs, advance each planet's own rising ascendant until it equals its own setting descendant plus six signs.
 
@@ -682,7 +682,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **9.22.** Multiply the greater day by the ghaṭikās risen of the planet with the smaller day, and divide by the smaller day. If the quotient is greater than the ghaṭikās risen of the planet with the greater day, the conjunction was earlier. If it is smaller, the conjunction is later.
 
-**9.23.** Their difference is the first difference. Choose an arbitrary number of ghaṭikās, decrease or increase the two planets by the results for those ghaṭikās, and find the difference again as the second difference. When both differences point earlier or both point later, divide the first difference by the difference of the two differences,
+**9.23.** The difference between the quotient and those ghaṭikās is the first difference. Choose an arbitrary number of ghaṭikās, decrease or increase the two planets by the results for those ghaṭikās, and find the difference again as the second difference. When both differences point earlier or both point later, divide the first difference by the difference of the two differences,
 
 **9.24.** and otherwise divide it by their sum, then multiply by the chosen ghaṭikās to get the result in nāḍikās. According to the first difference, the conjunction of the two planets happens earlier or later than the time of equal minutes of longitude by those nāḍikās.
 
@@ -694,15 +694,15 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **Conjunction of Stars and Planets** (*Bhagrahayuti*) — Polar longitudes and latitudes of the 28 junction stars and Agastya, conjunctions of planets with stars, and sighting planets with two gnomons. ([Sanskrit + notes for Chapter 10](chapters/ch10.md))
 
-**10.1.** In Aries, 8 and 20. In Taurus, the same minus 32 minutes. In Gemini, 3 and 7. In Cancer, 3, 16, and 18. In Leo, 9 and 27.
+**10.1.** In Aries, 8 and 20 degrees. In Taurus, the same, each minus 32 minutes. In Gemini, 3 and 7. In Cancer, 3, 16, and 18. In Leo, 9 and 27.
 
 **10.2.** In Virgo, 5 and 20. In Libra, 3 and 19. In Scorpio, 2, 14, and 19, each with 5 minutes added. In Sagittarius, 1, 14, 20, and 25.
 
-**10.3.** In Capricorn, 8 and 20. In Aquarius, 20 and 26. In Pisces, 7 and 30. These are, one by one, the degrees of polar longitude at the junction stars of Aśvinī and the rest.
+**10.3.** In Capricorn, 8 and 20. In Aquarius, 20 and 26. In Pisces, 7 and 30. These are, one by one, the degrees of polar longitude at which the junction stars of Aśvinī and the rest stand.
 
-**10.4.** When a planet is less than the polar longitude, its conjunction with the star is yet to come. When it is greater, the conjunction is past. For a retrograde planet, it is the reverse. Everything else is as in the conjunction of planets. The latitudes of the stars are measured from the declination of their polar longitude.
+**10.4.** When a planet's longitude is less than the polar longitude of the star, their conjunction is yet to come. When it is greater, the conjunction is past. For a retrograde planet, it is the reverse. Everything else is as in the conjunction of planets. The latitudes of the stars, measured from the declination of their polar longitude, are as follows.
 
-**10.5.** North: 10, 12, and 5. South: 5, 10, and 11. North: 6, then 0. South: 7, then 0. North: 12 and 13.
+**10.5.** North: 10, 12, and 5 degrees. South: 5, 10, and 11. North: 6, then 0. South: 7, then 0. North: 12 and 13.
 
 **10.6.** South: 11 and 2. North: 37 degrees. South: 1 1/2, 3, 4, 8 1/2, 5 1/3, and 5.
 
@@ -770,7 +770,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **10.38.** Do the same for the asterisms with 2 1/3 ghaṭikās. Any asterism whose rising Sun is less than its setting Sun is always visible.
 
-**10.39.** When the Sun lies between the rising Sun and the setting Sun, the asterism is visible. Otherwise it has set. Divide the minutes by which the Sun falls short of or exceeds them by the Sun's daily motion to get the days.
+**10.39.** When the Sun lies between the rising Sun and the setting Sun, the asterism is visible. Otherwise it has set. Take the minutes by which the Sun falls short of or exceeds them, and divide by the Sun's daily motion to get the days.
 
 **10.40.** Mṛgavyādha lies at the 26th degree of Gemini, with a southern latitude of 40 degrees from the declination of that degree. Treat the rest just like Agastya.
 
@@ -1276,19 +1276,19 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **14.35.** divide them by the sum of their daily motions to get days, and increase or decrease the Sun, the Moon, and the node by their own motions for those days. Find the arc of the Sine of the Sun's declination, and for the Moon increase or decrease that arc by its latitude.
 
-**14.36.** In the half beginning with Aries or Libra, as long as the Moon's declination at 3 or 9 signs is less than the Sun's declination, there is no occurrence for the Sun and Moon. Otherwise it occurs.
+**14.36.** Take the Sun in the half beginning with Aries or in the half beginning with Libra. As long as the Moon's declination at 3 or 9 signs is less than the Sun's declination, the Sun and the Moon do not come to equal declinations. Otherwise they do.
 
-**14.37.** Vyatipāta occurs when the two declinations have the same direction, and vaidhṛta when they have opposite directions. When the direction differs from that, take the Moon's declination as smaller even if it is greater.
+**14.37.** Vyatipāta occurs when the two declinations have the same direction, and vaidhṛta when they have opposite directions. When the Moon's latitude turns its declination to the other direction, take the Moon's declination as smaller than the Sun's even if it is greater.
 
-**14.38.** In the quadrants beginning with Aries or Libra, when the Moon's declination is less than the Sun's declination, it is yet to come, and when greater, it is past. In the quadrants beginning with Cancer or Capricorn, the opposite holds.
+**14.38.** When the Moon is in the quadrant beginning with Aries or Libra and its declination is less than the Sun's declination, the moment of equal declinations is yet to come, and when it is greater, the moment is past. In the quadrants beginning with Cancer or Capricorn, the opposite holds.
 
 **14.39.** For vyatipāta, take the sum of the two declinations when they have opposite directions, and their difference when they have the same direction. For vaidhṛta, take their sum when they have the same direction, and their difference when they have opposite directions. That is the first quantity.
 
-**14.40.** Find the second quantity in the same way, with the planets increased or decreased by their own motions for a chosen number of nāḍikās. If both quantities are yet to come or both are past, their difference
+**14.40.** Find the second quantity in the same way, with the planets increased or decreased by their own motions for a chosen number of nāḍikās. If both quantities show the moment as yet to come, or both show it as past, their difference
 
-**14.41.** is the divisor, and otherwise their sum is. Divide the product of the chosen ghaṭikās and the first quantity by this divisor. From the ghaṭikās you obtain, find the middle of both according to the first quantity.
+**14.41.** is the divisor, and otherwise their sum is. Divide the product of the chosen ghaṭikās and the first quantity by this divisor. The ghaṭikās you obtain lead to the middle of either one, vyatipāta or vaidhṛta, forward or back as the first quantity tells you.
 
-**14.42.** Repeat this with the instantaneous planets. Then decrease or increase those planets by their motions for the chosen ghaṭikās, and find the first quantity as before. That first quantity is the divisor of the minutes of half the sum of the diameters
+**14.42.** Repeat this with the planets for the moment you have found. Then decrease or increase those planets by their motions for the chosen ghaṭikās, and find the first quantity as before. That first quantity is the divisor of the minutes of half the sum of the diameters
 
 **14.43.** multiplied by the chosen ghaṭikās. Repeat this, and find the beginning and end from the nāḍikās you obtain. The calculation of vyatipāta and vaidhṛta is not found in treatises other than the Brāhma.
 
@@ -1298,17 +1298,17 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **14.46.** The calculation of the asterisms taught in the Pauliśa, Romaka, Vāsiṣṭha, Saura, and Paitāmaha is not what Āryabhaṭa taught. So I state it now.
 
-**14.47.** Six asterisms have a span of one and a half, six have a span of half, fifteen asterisms have an equal span, and one is the span of Abhijit.
+**14.47.** Six asterisms have a span of one and a half, six have a span of one half, fifteen have an equal span, and the span of Abhijit is one by itself.
 
-**14.48.** The first six are Rohiṇī, Punarvasu, Viśākhā, Uttara-Proṣṭhapadā, Uttara-Phalgunī, and Uttara-Āṣāḍhā. The next six are Jyeṣṭhā, Bharaṇī, Svātī, Ārdrā, Śatabhiṣaj, and Āśleṣā.
+**14.48.** The first six are Rohiṇī, Punarvasu, Viśākhā, Uttarabhadrapadā, Uttaraphalgunī, and Uttarāṣāḍhā. The next six are Jyeṣṭhā, Bharaṇī, Svāti, Ārdrā, Śatabhiṣaj, and Āśleṣā.
 
 **14.49.** Fifteen are not named here, and Abhijit is stated as one other asterism-span. Because of this, the asterisms are hard for dull minds to grasp.
 
-**14.50.** For the asterisms of one-and-a-half, half, and equal spans, multiply the minutes of the Moon's mean daily motion by 1 1/2, 1/2, and 1 to get their asterism-span minutes. Subtract their sum from
+**14.50.** For the asterisms of one-and-a-half, half, and equal spans, multiply the minutes of the Moon's mean daily motion by 1 1/2, 1/2, and 1 to get their asterism-span minutes. Subtract the sum of all these spans from
 
 **14.51.** the minutes of a circle, and the remainder is the span of Abhijit. Or multiply the Moon's revolutions by the cube of 3 and subtract them from the days of the kalpa. Whatever remains
 
-**14.52.** serves as revolutions whose daily motion is the span of Abhijit. Subtract the asterism-span minutes from the minutes traversed by a planet to get the asterisms, and divide the elapsed and remaining minutes by its daily motion to get the days.
+**14.52.** serves as revolutions whose daily motion is the span of Abhijit. Subtract the asterism-span minutes in order from the minutes traversed by a planet to get the asterisms it has passed, and divide the elapsed and remaining minutes by its daily motion to get the days.
 
 **14.53.** The authors of the collections teach the asterism-effect of Abhijit for auspicious rites and journeys. Mathematicians who do not state its span stand outside the collections.
 
@@ -1498,9 +1498,9 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **16.28.** Multiply the difference in ghaṭikās of the touch by the circumference of the Earth and divide by 60. Your place lies at the resulting number of yojanas to the east or west of Ujjayinī, just as before.
 
-**16.29.** Take the minutes by which the sum of the node and the Sun falls short of or exceeds half the circle of asterisms or a full circle, and divide by the sum of their daily motions. That many days away, at the nearby end of a month for the Sun
+**16.29.** Take the minutes by which the sum of the node and the Sun falls short of or exceeds half the circle of asterisms or a full circle, and divide them by the sum of their daily motions. That many days away lies the meeting of the Sun and the node. When this comes near the end of a month,
 
-**16.30.** and at the end of a half month for the Moon, the syzygy occurs. It falls earlier when the sum is greater, and later when the sum is smaller. If no eclipse occurs at that syzygy, take 5, 24, 27, 6 for the Sun,
+**16.30.** it is the syzygy for an eclipse of the Sun. When it comes near the end of a half month, it is the syzygy for an eclipse of the Moon. If the sum is greater, the meeting was earlier, and if it is smaller, the meeting is later. If no eclipse occurs at that syzygy, take 5, 24, 27, 6 for the Sun,
 
 **16.31.** 5, 22, 12, 53 for the Moon, 0, 19, 42, 56 for its slow apogee, and for the Moon's node
 
@@ -1544,7 +1544,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **17.2.** Reduce the upright, the base, and the hypotenuse by any single chosen quantity. Then draw them on the ground, facing east in the bright half month and west in the other half month.
 
-**17.3.** Take a point as the Sun. From it, lay off the base in its own direction. From the tip of the base, lay off the upright east or west, and draw the hypotenuse slantwise.
+**17.3.** Take a point as the Sun. From it, lay off the base in its own direction. From the tip of the base, lay off the upright east or west, and from there draw the hypotenuse slantwise to the Sun.
 
 **17.4.** Draw the Moon at the tip of the hypotenuse. Lay off the bright part inward along the hypotenuse into the Moon's disk. Then from the tip of the bright part, with a cord equal to the drawing radius,
 
@@ -2084,7 +2084,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **22.38.** Some have said that if you multiply the pointer by the Radius, divide by the staff, and take the arc, you get the distance between houses. They are fools, because the distance between sight-lines is not the Sine of the zenith distance.
 
-**22.39.** The gnomon is 2 digits wide at the base, pointed like a needle at the tip, and 12 digits high. Bore it through from base to tip. Hold it straight by a plumb line from the hole at the tip.
+**22.39.** The gnomon is 2 digits wide at the base, pointed like a needle at the tip, and 12 digits high. Bore a hole across it at the base and another at the tip. Hold it straight by a plumb line from the hole at the tip.
 
 **22.40.** Take the shadow as the Sine of the zenith distance, the hypotenuse of the shadow as the sight-line, and the gnomon as the plumb line. With that setup, apply to the gnomon instrument the rules for ghaṭikās and the rest that were taught for the staff.
 
@@ -2216,7 +2216,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **D.16.** For arcs of half a sign, the Sine differences are 39, 36, 31, 24, 15, and 5. The Sine is the sum of the traversed differences together with the result from the current difference.
 
-**D.17.** Take half the difference between the last traversed difference and the current tabular difference, multiply it by the residual arc, and divide by 900. Add this quotient to half their sum if half their sum is less than the current tabular difference, or subtract it if half their sum is greater. That gives the current difference.
+**D.17.** Take half the difference between the last traversed difference and the current tabular difference, multiply it by the residual arc, and divide by 900. Add this quotient to half their sum if half their sum is less than the current tabular difference, or subtract it if half their sum is greater. That gives the corrected current difference.
 
 **D.18.** The Sine minus its own eighth part is the Sun's correction in minutes, and double the Sine is the Moon's correction in minutes. Apply each planet's correction to its mean position as negative when the anomaly is less than half a circle, and positive when it is greater.
 
@@ -2226,11 +2226,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **D.21.** The corrections from the Moon's anomaly are 5, 5, 5, 4, 3, 2, and 1. In the same way, for the Sun minus its own slow apogee, they are 2, 2, 2, 2, 1, 1, and 1.
 
-**D.22.** Subtract the Sun from the Moon, take the minutes, and divide by 720. The quotient is the lunar days. Multiply the elapsed and remaining parts by 60 and divide by the difference of the daily motions. That gives the ghaṭikās.
+**D.22.** Divide the minutes of the Moon minus the Sun by 720, and the quotient is the number of lunar days that have passed. Multiply the elapsed and the remaining minutes of the current one by 60 and divide by the difference of their daily motions to get ghaṭikās.
 
-**D.23.** Divide a planet's minutes by 800. The quotient is the asterisms starting with Aśvinī. Divide the elapsed and remaining parts by the daily motion to get days, and multiply by 60 to get ghaṭikās.
+**D.23.** Divide a planet's minutes by 800. The quotient is the number of asterisms it has passed, counted from Aśvinī. Divide the elapsed and the remaining minutes of the current asterism by the daily motion to get days, and multiply by 60 to get ghaṭikās.
 
-**D.24.** Take the minutes of the sum of the Sun and the Moon and divide by 800. The quotient is the yoga. Multiply the elapsed and remaining parts by 60 and divide by the sum of their daily motions to get the ghaṭikās.
+**D.24.** Take the minutes of the sum of the Sun and the Moon and divide by 800. The quotient is the number of yogas that have passed. Multiply the elapsed and the remaining minutes of the current one by 60 and divide by the sum of their daily motions to get the ghaṭikās.
 
 **D.25.** Subtract the Sun from the Moon, take the minutes, divide by 360, and subtract 1 from the quotient. That gives the movable half lunar days starting with Bava. From the unelapsed part and the remainder, find the rest just as for a lunar day.
 
@@ -2306,15 +2306,15 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **D.60a.** For the daily motion too, apply the two halved corrections and the two full corrections just as for the planet. The slow correction is threefold, and for the retrograde apogee it is reversed in two ways.
 
-**D.61.** 159 divided by 16, 65 divided by 8, and 10 divided by 3, each multiplied by the equinoctial shadow, are the vināḍikās of the ascensional difference for your own place.
+**D.61.** 159 divided by 16, 65 divided by 8, and 10 divided by 3, each multiplied by the equinoctial shadow, are the vināḍikās of the ascensional difference for Aries, Taurus, and Gemini at your own place.
 
-**D.62.** Treating them as Sines, take the true Sun as the anomaly. As many signs as have elapsed give the elapsed parts of the ascensional difference. Multiply the remainder by the current part and divide by 1,800 to get the result.
+**D.62.** Treating them as Sines, take the true Sun as the anomaly. As many signs as have elapsed give the elapsed parts of the ascensional difference. Multiply the remainder, in minutes, by the current part and divide by 1,800 to get the result.
 
 **D.63.** Subtract a quarter of the daily motion for sunset and three quarters of the daily motion for sunrise. Then carry out the ascensional-difference correction for that computed planet and for any other planet.
 
-**D.64.** Multiply the vināḍikās of the ascensional difference by the minutes of daily motion and divide by 3,600. The resulting minutes are negative at sunrise and positive at sunset in the northern hemisphere, and the reverse in the southern hemisphere.
+**D.64.** Multiply the vināḍikās of the ascensional difference by the minutes of a planet's daily motion and divide by 3,600. Subtract the resulting minutes from the planet at sunrise and add them at sunset when the Sun is in the northern hemisphere of the sky. Do the reverse when it is in the southern hemisphere.
 
-**D.65.** In the northern hemisphere, subtract the nāḍikās of the ascensional difference from 15 and add them to 15. In the southern hemisphere, add them to 15 and subtract them from 15. Double both results to get the nāḍikās of the night and the day.
+**D.65.** When the Sun is in the northern hemisphere of the sky, subtract the nāḍikās of the ascensional difference from 15 and add them to 15. When it is in the southern hemisphere, add them to 15 and subtract them from 15. Double both results to get the nāḍikās of the night and the day.
 
 **D.66.** During the day and the first half of the night, multiply the daily motion by the difference between the combined time and the desired time, divide by 60, and subtract the quotient to get the planet for that moment.
 
@@ -2326,7 +2326,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **D.69.** Multiply the midday hypotenuse by the Radius, divide by the hypotenuse, and take the arc of the result. Multiply that arc by half the day and divide by 15 to get the elapsed or remaining prāṇas of the day, in that order.
 
-**D.70.** Subtract the Sine differences from the Sine, multiply the remainder by 900, and divide by the unsubtracted difference. Add 900 multiplied by the number of subtracted differences to get the arc.
+**D.70.** Subtract the Sine differences from the Sine in order, as many as will go. Multiply the remainder by 900 and divide by the first difference that could not be subtracted. Add 900 multiplied by the number of subtracted differences to get the arc.
 
 **D.71.** So Brahmagupta has condensed this into 72 āryā verses, exceedingly exact, for establishing the lunar day, the asterism, the day, the shadow, and the like.
 

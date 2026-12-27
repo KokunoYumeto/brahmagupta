@@ -31,7 +31,7 @@
 [BG_15.31] the ascendant's minutes. If the ascendant's minutes are smaller, add the minutes of a full circle first. In this way, without your local rising times of the signs, you get the exact prāṇas between the Sun and the ascendant.
 =====END=====
 =====NOTES=====
-BG_15.04	slip	। ३ ॥	is a mathematician. Anyone who looks at the equinoctial shadow	The 1902 print puts a single daṇḍa before verse number 3 (read from the page image; 1966 prints a double daṇḍa and separates verses 3 and 4), so verses 3 and 4 are merged under tag BG_15.04.
+BG_15.04	slip	। ३ ॥	is a mathematician. Anyone who looks at the equinoctial shadow	The 1902 print puts a single daṇḍa before verse number 3 (read from the page image; 1966 prints a double daṇḍa and separates verses 3 and 4), so verses 3 and 4 are merged under 15.4.
 BG_15.04	term	शङ्कुच्छायाभ्रमणे	the paths of the gnomon and of the shadow	Dual neuter compound distributing bhramaṇa over both śaṅku and chāyā; Sudhākara's commentary (read from the page image) glosses this as śaṅkubhramaṇa or chāyābhramaṇa, matching chapter 3 verse 6.
 BG_15.08	math	शङ्कुतलप्राच्यपरान्तरद्वयं ... एकं	two distances between the base of the gnomon and the east-west line ... one of them	Assumes the two observations are taken on the same day with known shadow hypotenuses (giving the equinoctial shadow from their cross-products, 3.57), and that the equinoctial shadow is known when finding the Sun from a single observation (3.60 and 3.61); Sudhākara's commentary (read from the page image) also notes that a single observation gives the equinoctial shadow when the Sun is known (3.58 and 3.59).
 BG_15.09	term	पातालशङ्कु	below-horizon gnomon	Literally underworld or nadir gnomon: the Sine of the Sun's depression below the horizon at night.
