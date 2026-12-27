@@ -2,7 +2,7 @@
 
 [Back to front page](../README.md) · [Read the Sanskrit original](sanskrit.md) · [Chapter 20 blind restoration](../ch20/COMPARISON.md)
 
-Complete working English translation of all 25 chapters (**1,099 verses**), translated in two independent passes from the restored Sanskrit text (`text/text.json`). Each chapter links to its bilingual page with the Sanskrit verses and full translator notes.
+Complete English translation of all 24 chapters and the appended *Dhyānagrahopadeśa* (**1,099 verses**), translated in two independent passes from the collated Sanskrit text (`text/text.json`). Each chapter links to its bilingual page with the Sanskrit verses and full translator notes.
 
 ## Chapters
 

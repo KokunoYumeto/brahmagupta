@@ -1,57 +1,62 @@
-# Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE)
+# ब्राह्मस्फुटसिद्धान्तः · Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE)
 
-**Read the book directly (PDF — all 25 chapters, 1,099 verses):**
+**जिष्णुसुतब्रह्मगुप्तविरचितः ब्राह्मस्फुटसिद्धान्तः (ध्यानग्रहोपदेशसहितः, शक ५५० / ६२८ ई॰)** — २४ अध्यायाः ध्यानग्रहोपदेशश्च (१,०९९ पद्यानि)।
 
-- **[Bilingual PDF — Sanskrit + English + 1,327 notes + Appendices](book/brahmagupta_sanskrit_english.pdf)** (218 pp., 2.0 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))
-- **[English-Only PDF — Clean Reading Text](book/brahmagupta_english.pdf)** (92 pp., 0.7 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))
-- **Hexagon deposit (`pdfLaTeX` source + bilingual PDF, submitted 25 Dec 2026):** [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900) *(held for revision)*
+**Read the book directly (PDF — 24 chapters and the appended *Dhyānagrahopadeśa*, 1,099 verses):**
+
+- **[Bilingual Three-Part PDF — Part I (English Translation) + Part II (Sanskrit, English & 1,327 Notes) + Part III (Appendices)](book/brahmagupta_sanskrit_english.pdf)** (293 pp., 3.1 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))
+- **[English Translation PDF](book/brahmagupta_english.pdf)** (89 pp., 0.7 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))
+- **[संस्कृतमूलपाठः · Sanskrit Text PDF (Devanāgarī)](book/brahmagupta_sanskrit.pdf)** (65 pp., 0.5 MB — [direct download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit.pdf))
+- **Hexagon deposit (`pdfLaTeX` source + three-part PDF):** [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900)
 
 **Or read directly in your browser (Markdown):**
 
-- **[Read the English translation](read/english.md)** · **[Read the Sanskrit original](read/sanskrit.md)**
+- **[Read the English translation](read/english.md)** · **[संस्कृतमूलपाठः · Read the Sanskrit text](read/sanskrit.md)**
 - **Chapter 20 blind restoration & 2024 Adyar comparison:** [Verse-by-verse comparison](ch20/COMPARISON.md) · [Frozen blind restoration](ch20/RESTORED.md) · [Chapter 20 appendix](ch20/APPENDIX.md)
 - **Transcription, collation & standalone workflow tools:** [Transcription, collation, and open doubts](method/APPENDIX.md) · [Step-by-step workflow](method/WORKFLOW.md) · [Python tools](tools/)
 
-*(Working edition; part of the [Modern LaTeX Manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts) collection.)*
+*(Part of the [Modern LaTeX Manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts) collection.)*
 
 ---
 
 ## Read by Chapter (Sanskrit + English + Notes Together)
 
-| Ch. | Title | Sanskrit title | What is in it | Read |
-| --- | --- | --- | --- | --- |
-| 1 | Mean Motions | *Madhyamagati* | Yuga and kalpa revolution counts, elapsed civil days, weekdays, mean longitudes | [Sanskrit & English](read/chapters/ch01.md) |
-| 2 | True Motions | *Sphuṭagati* | 24-entry Sine & Versed Sine tables, epicycles, daily motions, retrograde stations | [Sanskrit & English](read/chapters/ch02.md) |
-| 3 | The Three Questions | *Tripraśna* | Cardinal directions, latitude, gnomon shadows, ascensional differences, ascendant | [Sanskrit & English](read/chapters/ch03.md) |
-| 4 | Lunar Eclipses | *Candragrahaṇa* | Moon & Earth shadow diameters, lunar latitude, eclipse durations, totality, color | [Sanskrit & English](read/chapters/ch04.md) |
-| 5 | Solar Eclipses | *Arkagrahaṇa* | Parallax from the nonagesimal, corrected syzygy, solar eclipse duration & bite | [Sanskrit & English](read/chapters/ch05.md) |
-| 6 | Rising and Setting | *Udayāstamaya* | Visibility corrections and heliacal rising and setting of planets | [Sanskrit & English](read/chapters/ch06.md) |
-| 7 | Elevation of the Moon's Horn | *Śaśiśṛṅgonnati* | Bright part of the Moon, tilt and elevation of crescent horns, scale drawing | [Sanskrit & English](read/chapters/ch07.md) |
-| 8 | Shadow of the Moon | *Candracchāyā* | Daily lunar visibility, altitude, and gnomon shadow by night | [Sanskrit & English](read/chapters/ch08.md) |
-| 9 | Conjunction of Planets | *Grahamelana* | Planetary conjunctions in longitude, north–south separation, exact times | [Sanskrit & English](read/chapters/ch09.md) |
-| 10 | Conjunction of Stars and Planets | *Bhagrahayuti* | 28 junction stars and Agastya, planet–star conjunctions, two-gnomon sighting | [Sanskrit & English](read/chapters/ch10.md) |
-| 11 | Examination of Treatises | *Tantraparīkṣā* | Critique of Āryabhaṭa, Śrīṣeṇa, Viṣṇucandra, Pradyumna, Lāṭadeva, and earlier works | [Sanskrit & English](read/chapters/ch11.md) |
-| 12 | Mathematics | *Gaṇita* | Arithmetic, fractions, rules of three, series, cyclic quadrilaterals, excavations, shadows | [Sanskrit & English](read/chapters/ch12.md) |
-| 13 | Supplement on Mean Motions | *Madhyagatyuttara* | Extra rules on elapsed days, intercalary months, omitted lunar days, weekday & hour lords | [Sanskrit & English](read/chapters/ch13.md) |
-| 14 | Supplement on True Motions | *Sphuṭagatyuttara* | Eccentric orbits, rational Sine approximation, sign ingresses, vyatipāta, Abhijit | [Sanskrit & English](read/chapters/ch14.md) |
-| 15 | Supplement on the Three Questions | *Tripraśnottara* | Prime-vertical altitudes, shadows, ascendants, elapsed time, polar days and nights | [Sanskrit & English](read/chapters/ch15.md) |
-| 16 | Supplement on Eclipses | *Grahaṇottara* | Scale drawings of eclipses, deflection Sines, 177-day motions, eclipse corrections | [Sanskrit & English](read/chapters/ch16.md) |
-| 17 | Supplement on the Elevation of the Moon's Horn | *Śaśiśṛṅgonnatyuttara* | Scale constructions on a board for crescent and gibbous phases | [Sanskrit & English](read/chapters/ch17.md) |
-| 18 | The Grinding | *Kuṭṭākāra* | Indeterminate equations (grinder), positive/negative/zero, surds, equations, Pell (`vargaprakṛti`) | [Sanskrit & English](read/chapters/ch18.md) |
-| 19 | Observation | *Vedha* | Inverse rules from shadows, lamps, water reflections, wall heights, and eclipses | [Sanskrit & English](read/chapters/ch19.md) |
-| 20 | Supplement on the Stack of Meters | *Chandaścityuttara* | Combinatorial enumeration, indexing, lookup, and pyramidal tables for poetic meters | [Sanskrit & English](read/chapters/ch20.md) · [Blind test](ch20/COMPARISON.md) |
-| 21 | The Sphere | *Gola* | Spherical cosmology, Meru and the poles, orbits, Sine table & epicycles, armillary sphere | [Sanskrit & English](read/chapters/ch21.md) |
-| 22 | Instruments | *Yantra* | Dial plates, bows, staffs, plumb lines, water clocks, perpetual-motion wheels | [Sanskrit & English](read/chapters/ch22.md) |
-| 23 | Measures | *Māna* | Nine measures of time, six seasons, deriving Earth's shadow diameter | [Sanskrit & English](read/chapters/ch23.md) |
-| 24 | Names | *Saṃjñā* | Number-word conventions, four equatorial cities, chapter list, date (628 CE), closing rules | [Sanskrit & English](read/chapters/ch24.md) |
-| D | Mental Calculation of the Planets | *Dhyānagrahopadeśa* | Appended 72-verse manual for computing planets, calendar, day length, and shadows mentally | [Sanskrit & English](read/chapters/chD.md) |
+| Ch. | Title | संस्कृतनाम | Sanskrit title (IAST) | What is in it | Read |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Mean Motions | मध्यमगत्यध्यायः | *Madhyamagati* | Yuga and kalpa revolution counts, elapsed civil days, weekdays, mean longitudes | [Sanskrit & English](read/chapters/ch01.md) |
+| 2 | True Motions | स्फुटगत्यध्यायः | *Sphuṭagati* | 24-entry Sine & Versed Sine tables, epicycles, daily motions, retrograde stations | [Sanskrit & English](read/chapters/ch02.md) |
+| 3 | The Three Questions | त्रिप्रश्नाध्यायः | *Tripraśna* | Cardinal directions, latitude, gnomon shadows, ascensional differences, ascendant | [Sanskrit & English](read/chapters/ch03.md) |
+| 4 | Lunar Eclipses | चन्द्रग्रहणाध्यायः | *Candragrahaṇa* | Moon & Earth shadow diameters, lunar latitude, eclipse durations, totality, color | [Sanskrit & English](read/chapters/ch04.md) |
+| 5 | Solar Eclipses | अर्कग्रहणाध्यायः | *Arkagrahaṇa* | Parallax from the nonagesimal, corrected syzygy, solar eclipse duration & bite | [Sanskrit & English](read/chapters/ch05.md) |
+| 6 | Rising and Setting | उदयास्तमयाध्यायः | *Udayāstamaya* | Visibility corrections and heliacal rising and setting of planets | [Sanskrit & English](read/chapters/ch06.md) |
+| 7 | Elevation of the Moon's Horn | शशिशृङ्गोन्नत्यध्यायः | *Śaśiśṛṅgonnati* | Bright part of the Moon, tilt and elevation of crescent horns, scale drawing | [Sanskrit & English](read/chapters/ch07.md) |
+| 8 | Shadow of the Moon | चन्द्रच्छायाध्यायः | *Candracchāyā* | Daily lunar visibility, altitude, and gnomon shadow by night | [Sanskrit & English](read/chapters/ch08.md) |
+| 9 | Conjunction of Planets | ग्रहमेलाध्यायः | *Grahamelana* | Planetary conjunctions in longitude, north–south separation, exact times | [Sanskrit & English](read/chapters/ch09.md) |
+| 10 | Conjunction of Stars and Planets | भग्रहयुत्यध्यायः | *Bhagrahayuti* | 28 junction stars and Agastya, planet–star conjunctions, two-gnomon sighting | [Sanskrit & English](read/chapters/ch10.md) |
+| 11 | Examination of Treatises | तन्त्रपरीक्षाध्यायः | *Tantraparīkṣā* | Critique of Āryabhaṭa, Śrīṣeṇa, Viṣṇucandra, Pradyumna, Lāṭadeva, and earlier works | [Sanskrit & English](read/chapters/ch11.md) |
+| 12 | Mathematics | गणिताध्यायः | *Gaṇita* | Arithmetic, fractions, rules of three, series, cyclic quadrilaterals, excavations, shadows | [Sanskrit & English](read/chapters/ch12.md) |
+| 13 | Supplement on Mean Motions | मध्यगत्युत्तराध्यायः | *Madhyagatyuttara* | Extra rules on elapsed days, intercalary months, omitted lunar days, weekday & hour lords | [Sanskrit & English](read/chapters/ch13.md) |
+| 14 | Supplement on True Motions | स्फुटगत्युत्तराध्यायः | *Sphuṭagatyuttara* | Eccentric orbits, rational Sine approximation, sign ingresses, vyatipāta, Abhijit | [Sanskrit & English](read/chapters/ch14.md) |
+| 15 | Supplement on the Three Questions | त्रिप्रश्नोत्तराध्यायः | *Tripraśnottara* | Prime-vertical altitudes, shadows, ascendants, elapsed time, polar days and nights | [Sanskrit & English](read/chapters/ch15.md) |
+| 16 | Supplement on Eclipses | ग्रहणोत्तराध्यायः | *Grahaṇottara* | Scale drawings of eclipses, deflection Sines, 177-day motions, eclipse corrections | [Sanskrit & English](read/chapters/ch16.md) |
+| 17 | Supplement on the Elevation of the Moon's Horn | शशिशृङ्गोन्नत्युत्तराध्यायः | *Śaśiśṛṅgonnatyuttara* | Scale constructions on a board for crescent and gibbous phases | [Sanskrit & English](read/chapters/ch17.md) |
+| 18 | The Grinding | कुट्टाकाराध्यायः | *Kuṭṭākāra* | Indeterminate equations (grinder), positive/negative/zero, surds, equations, Pell (`vargaprakṛti`) | [Sanskrit & English](read/chapters/ch18.md) |
+| 19 | Observation | वेधाध्यायः | *Vedha* | Inverse rules from shadows, lamps, water reflections, wall heights, and eclipses | [Sanskrit & English](read/chapters/ch19.md) |
+| 20 | Supplement on the Stack of Meters | छन्दश्चित्युत्तराध्यायः | *Chandaścityuttara* | Combinatorial enumeration, indexing, lookup, and pyramidal tables for poetic meters | [Sanskrit & English](read/chapters/ch20.md) · [Blind test](ch20/COMPARISON.md) |
+| 21 | The Sphere | गोलाध्यायः | *Gola* | Spherical cosmology, Meru and the poles, orbits, Sine table & epicycles, armillary sphere | [Sanskrit & English](read/chapters/ch21.md) |
+| 22 | Instruments | यन्त्राध्यायः | *Yantra* | Dial plates, bows, staffs, plumb lines, water clocks, perpetual-motion wheels | [Sanskrit & English](read/chapters/ch22.md) |
+| 23 | Measures | मानाध्यायः | *Māna* | Nine measures of time, six seasons, deriving Earth's shadow diameter | [Sanskrit & English](read/chapters/ch23.md) |
+| 24 | Names | संज्ञाध्यायः | *Saṃjñā* | Number-word conventions, four equatorial cities, chapter list, date (628 CE), closing rules | [Sanskrit & English](read/chapters/ch24.md) |
+| D | Mental Calculation of the Planets | ध्यानग्रहोपदेशः | *Dhyānagrahopadeśa* | Appended 72-verse manual for computing planets, calendar, day length, and shadows mentally | [Sanskrit & English](read/chapters/chD.md) |
 
 ---
 
-## Summary of What Is Here
+## Summary of What Is Here · ग्रन्थसङ्ग्रहः
 
-1. **AI-transcribed and collated Sanskrit text (`text/`):** **1,099 verses** after Sudhākara Dvivedin's 1902 Benares print, collated against a 1497 CE Devanāgarī manuscript and the 1966 New Delhi edition (**1,090** in clean Sanskrit meter, **5** by classical prosodic licence, **4** out of meter where no better reading is attested), together with the complete reversible decision logs ([`text/edit.tsv`](text/edit.tsv), **401** word edits including the final fixes of 25 December in `12.16`, `16.31`, and all six Chapter 20 readings; [`text/recast.tsv`](text/recast.tsv), **30** whole-verse recasts; and [`text/ch20_proposals.tsv`](text/ch20_proposals.tsv), archiving the six applied Chapter 20 proposals).
-2. **Complete English translation and glossaries (`translation/`):** All **1,099 verses** in 39 raw parts ([`translation/parts/`](translation/parts/)), produced in two independent passes (translator + fresh second reader, Gemini 4 Neon at extra high effort) with **1,327** structured notes (**763** term, **517** math, **33** open doubts, **14** slips), a primary-Sanskrit glossary ([`old_readers.tsv`](translation/old_readers.tsv), 73 verbatim quotations from classical Sanskrit sources), aligned terminology ([`glossary.txt`](translation/glossary.txt), [`words.tsv`](translation/words.tsv)), and 8 verbatim excerpts from H. T. Colebrooke's 1817 translation ([`older_english.tsv`](translation/older_english.tsv)).
+**संस्कृतविवरणम् —** अस्मिन् कोषे जिष्णुसुतब्रह्मगुप्तविरचितस्य *ब्राह्मस्फुटसिद्धान्तस्य* (चतुर्विंशतिरध्यायाः ध्यानग्रहोपदेशश्च, १,०९९ पद्यानि) कृत्रिममेधया प्रतिलिखितः संपादितश्च संस्कृतमूलपाठः (`text/`, `read/sanskrit.md`, `book/brahmagupta_sanskrit.pdf`), संपूर्णः आङ्ग्लानुवादः (`translation/`, `read/english.md`, `book/brahmagupta_english.pdf`), सटीकं द्विभाषिकं पुस्तकं च (`book/brahmagupta_sanskrit_english.pdf`) समाविष्टानि सन्ति। संस्कृतपाठः सुधाकरद्विवेदिना संपादितात् काशीमुद्रणात् (१९०१–१९०२ ई॰) प्रतिलिपिं कृत्वा संवत् १५५४ (१४९७ ई॰) हस्तलेखेन १९६६ ई॰ मुद्रणेन च सह तुलयित्वा संपादितः। सर्वे ४०१ पदनिर्णयाः `text/edit.tsv` सञ्चिकायाम्, ३० पद्यनिर्णयाश्च `text/recast.tsv` सञ्चिकायाम् अङ्किताः सन्ति।
+
+1. **AI-transcribed and collated Sanskrit text (`text/`):** **1,099 verses** across all 24 chapters and the appended *Dhyānagrahopadeśa* after Sudhākara Dvivedin's 1902 Benares print, collated against a 1497 CE Devanāgarī manuscript and the 1966 New Delhi edition (**1,090** in clean Sanskrit meter, **5** by classical prosodic licence, **4** out of meter where no better reading is attested), together with the complete reversible decision logs ([`text/edit.tsv`](text/edit.tsv), **401** word edits including `12.16`, `16.31`, and all six Chapter 20 readings; [`text/recast.tsv`](text/recast.tsv), **30** whole-verse recasts; and [`text/ch20_proposals.tsv`](text/ch20_proposals.tsv), archiving the six applied Chapter 20 proposals).
+2. **Complete English translation and glossaries (`translation/`):** All **1,099 verses** in 39 raw parts ([`translation/parts/`](translation/parts/)), produced in two independent passes (translator + fresh second reader, Google Gemini 4 Neon at extra high effort) with **1,327** structured notes (**763** term, **517** math, **33** open doubts, **14** slips), a primary-Sanskrit glossary ([`old_readers.tsv`](translation/old_readers.tsv), 73 verbatim quotations from classical Sanskrit sources), aligned terminology ([`glossary.txt`](translation/glossary.txt), [`words.tsv`](translation/words.tsv)), and 8 verbatim excerpts from H. T. Colebrooke's 1817 translation ([`older_english.tsv`](translation/older_english.tsv)).
 3. **Chapter 20 blind restoration and comparison (`ch20/`):** A blind restoration of Chapter 20 (*Chandaścityuttarādhyāya*) hashed and frozen in our local log (`SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888`, 25 December 2026, 05:08:36 UTC) prior to opening Clemency Montelle's ICM 2026 paper ("Counting on the Past: The Birth of Combinatorics in Classical India", *Proc. ICM 2026*, Vol. 7, pp. 609–625, [doi:10.1137/25M180634X](https://doi.org/10.1137/25M180634X), CC BY 4.0) on the 2024 rediscovery of the Adyar Library Malayalam manuscript with two medieval commentaries (by Aditya Kolachana, Clemency Montelle, Kim Plofker, and K. Ramasubramanian, with B. Balaji and Abhijith Sreekumar), followed by a verse-by-verse comparison ([`ch20/COMPARISON.md`](ch20/COMPARISON.md)) and appendix ([`ch20/APPENDIX.md`](ch20/APPENDIX.md)).
 4. **Reproducible transcription/collation workflow and standalone Python tools (`method/`, `tools/`):** Python 3 standard-library-only tools (zero external dependencies, zero hard-coded paths) for multi-witness alignment, deterministic Sanskrit meter checking, trap-calibrated manuscript reading, and single-occurrence reversible edit application.
 
@@ -61,20 +66,21 @@
 
 ```text
 book/
-  brahmagupta_sanskrit_english.pdf  Bilingual reading PDF (218 pp.: Sanskrit, English, 1,327 notes, 6 appendices)
-  brahmagupta_english.pdf           Clean English reading PDF (92 pp.: English, cited glossary, Colebrooke comparison)
+  brahmagupta_sanskrit_english.pdf  Three-part PDF (293 pp.: Part I English, Part II Sanskrit+English+1,327 notes, Part III 6 appendices)
+  brahmagupta_english.pdf           English translation PDF (89 pp.: English, cited glossary, Colebrooke comparison)
+  brahmagupta_sanskrit.pdf          संस्कृतमूलपाठः · Devanāgarī Sanskrit reading PDF (65 pp.)
 
 read/
-  english.md          Complete English translation (all 25 chapters, 1,099 verses)
-  sanskrit.md         Complete AI-transcribed and collated Sanskrit text (all 25 chapters, 1,099 verses)
+  english.md          Complete English translation (24 chapters and the appended Dhyānagrahopadeśa, 1,099 verses)
+  sanskrit.md         संस्कृतमूलपाठः · Complete AI-transcribed and collated Devanāgarī Sanskrit text (1,099 verses)
   chapters/           25 bilingual chapter pages (ch01.md .. ch24.md, chD.md) with all 1,327 notes
 
 text/
   text.json           AI-transcribed and collated Sanskrit text (1,099 verses, with embedded provenance)
   edit.tsv            401 reversible word/phrase decisions (ch, no, old, new, whence, note)
   recast.tsv          30 whole-verse replacements and insertions
-  chapters.tsv        25-chapter index (number, Sanskrit name, English name, contents)
-  ch20_proposals.tsv  6 Chapter 20 improvements from the blind study (all 6 applied in edit.tsv on 25 Dec)
+  chapters.tsv        Chapter index (24 chapters and D: number, Sanskrit name, English name, contents)
+  ch20_proposals.tsv  6 Chapter 20 improvements from the blind study (all 6 applied in edit.tsv)
 
 translation/
   parts/              39 translated parts (bg_01_ch1p1.txt .. bg_39_chDp2.txt, 1,099 verses + 1,327 notes)
@@ -128,16 +134,17 @@ sha256sum ch20/RESTORED.md
 
 ---
 
-## Witnesses, Rights, and Provenance
+## Witnesses, Rights, and Provenance · साक्षिणः अधिकारसूचना च
 
-- **Base text:** Sudhākara Dvivedin's Benares edition (*The Pandit*, 1901–1902; public domain, editor died 1910).
+- **Base text:** Sudhākara Dvivedin's Benares edition (*The Pandit*, 1901–1902; public domain in the European Union and the United States, editor died 1910). Brahmagupta's original Sanskrit treatise (628 CE) is in the public domain worldwide.
 - **Control witnesses (readings only):**
   - The 1966 critical edition (New Delhi): consulted only for individual control readings (`whence = 66` or `ms66`); neither its full text nor its page images are included.
   - A Devanāgarī manuscript dated *saṃvat* 1554 (1497 CE, Bhṛgupura on the Revā; Bhau Daji Memorial, Mumbai): consulted only for textual readings (`whence = ms` or `ms66`); no photographs or crops of the manuscript are included.
 - **Texts typed by others:** Takao Hayashi typed chapters 12, 18, 19, 20 and part of 21 (1993, revised 2002; CC BY-NC-SA). We compared our text with his, and some notes in `text/edit.tsv` say "so Hayashi". His text is not reproduced here. Mantha Srinivasu published chapters 12 and 18 in 2026; those files are restricted, and we have not seen them.
-- **Who did what:** This is AI-produced work coordinated by Floris Alderliefste. Anthropic Claude Opus 5.6 typed the two prints from the scans (at effort high), read the manuscript of 1497 (four readers, at effort high), and decided on the text and checked samples of the translation (at effort max). Google Gemini 4 Neon (at extra high effort) weighed the remaining readings of the manuscript, translated all 1,099 verses in two independent passes (all 145 subagents ran on Gemini 4 Neon at extra high effort; initial batch coordination on 24 December ran on Google Gemini Helium at extra high effort), restored chapter 20, ran a fresh-context red-team audit of the *naṣṭa*/*uddiṣṭa* reversal hypothesis, wrote the comparison, the workflow and the tools, and compiled both the `LuaLaTeX` GitHub reading PDFs and the `pdfLaTeX` Hexagon deposit (`hexagon:2612.07900`). Cultural and religious terminology choices (such as *sura* and *asura*) were decided by Floris Alderliefste.
-- **Comparison excerpts & quoted translation:** H. T. Colebrooke, *Algebra, with Arithmetic and Mensuration* (London, 1817; public domain). The quoted English translation of Chapter 20, verse 1 in `ch20/COMPARISON.md` is taken from Clemency Montelle, *"Counting on the Past: The Birth of Combinatorics in Classical India"*, *Proceedings of the International Congress of Mathematicians 2026*, Vol. 7, pp. 609–625 ([doi:10.1137/25M180634X](https://doi.org/10.1137/25M180634X)), © 2026 International Mathematical Union, published by SIAM under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Rights and license:** The rights in the original work belong to its author or the author's representatives or heirs. Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are dedicated to the public domain under CC0 1.0 (see `LICENSE`). This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
+- **Who did what:** This is AI-produced work coordinated by Floris Alderliefste. Anthropic Claude Opus 5.6 typed the two prints from the scans (at effort high), read the manuscript of 1497 (four readers, at effort high), and decided on the text and checked samples of the translation (at effort max). Google Gemini 4 Neon (at extra high effort) weighed the remaining readings of the manuscript, translated all 1,099 verses in two independent passes (all 145 subagents ran on Gemini 4 Neon at extra high effort; initial batch coordination on 24 December ran on Google Gemini Helium at extra high effort), restored chapter 20, ran a fresh-context red-team audit of the *naṣṭa*/*uddiṣṭa* reversal hypothesis, wrote the comparison, the workflow and the tools, and compiled the initial `LuaLaTeX` GitHub reading PDFs and `pdfLaTeX` Hexagon deposit (`hexagon:2612.07900`). Google Gemini 4 Carbon (at high effort) verified and built the second-edition three-part layout, pure-Devanāgarī Sanskrit readers, and cross-reference checks. Cultural and religious terminology choices (such as *sura* and *asura*) were decided by Floris Alderliefste.
+- **Comparison excerpts & quoted translation:** H. T. Colebrooke, *Algebra, with Arithmetic and Mensuration* (London, 1817; public domain in the European Union and the United States). The quoted English translation of Chapter 20, verse 1 in `ch20/COMPARISON.md` is taken from Clemency Montelle, *"Counting on the Past: The Birth of Combinatorics in Classical India"*, *Proceedings of the International Congress of Mathematicians 2026*, Vol. 7, pp. 609–625 ([doi:10.1137/25M180634X](https://doi.org/10.1137/25M180634X)), © 2026 International Mathematical Union, published by SIAM under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **अधिकारसूचना (संस्कृतम्) —** मूलग्रन्थस्य अधिकाराः तस्य कर्तुः अथवा कर्तुः प्रतिनिधीनां उत्तराधिकारिणां वा सन्ति। ब्रह्मगुप्तस्य मूलसंस्कृतग्रन्थः (६२८ ई॰) सुधाकरद्विवेदिनः काशीमुद्रणं च (१९०१–१९०२ ई॰, संपादकनिधनं १९१० ई॰) यूरोपीयसंघे संयुक्तराज्ये च सार्वजनिकक्षेत्रे स्तः। यत्र कृत्रिममेधानिर्मिते प्रतिलिपिकरणे, अनुवादे, पाठसंशोधने, अक्षरविन्यासे च अस्माकमधिकाराः सन्ति, ते सर्वे CC0 1.0 इत्यनेन सार्वजनिकक्षेत्राय समर्पिताः सन्ति (`LICENSE` दृश्यताम्)। इदं संस्करणं शैक्षणिकाय अवाणिज्यिकाय च प्रयोजनाय प्रकाशितमस्ति, वयं च कमप्यविद्यमानमधिकारं न याचामहे। यदि अस्मिन् ग्रन्थे भवतामधिकाराः सन्ति अत्र प्रकाशने च भवतामापत्तिरस्ति, तर्हि कृपया GitHub-समस्यां (GitHub issue) उद्घाटयन्तु, वयं च तत् अपसारयिष्यामः।
+- **Rights and license (English) —** The rights in the original work belong to its author or the author's representatives or heirs. Both Brahmagupta's original treatise (628 CE) and Sudhākara Dvivedin's Benares edition (1901–1902; editor died 1910) are in the public domain in the European Union and the United States. Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are dedicated to the public domain under CC0 1.0 (see `LICENSE`). This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
 - **Note on frozen `ch20/RESTORED.md`:** `ch20/RESTORED.md` is kept byte-for-byte identical to the pre-paper freeze (`SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888`) so anyone can verify its SHA-256 digest. It therefore retains original working-folder relative filenames (`scan1902/`, `strips66/`, `ms1497/`, `scratch/ms_crops/`) referring to non-redistributed scans and detail crops; no scan images or host paths are included in this repository.
 
 ---
