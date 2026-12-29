@@ -19,7 +19,7 @@ Subtract 550 from the Śaka year. Set the result down in three places, and multi
 Add 45 to the bottom number and divide by 60. Add the quotient and 46 to the middle quantity, and divide by 131. That gives the intercalary months.
 
 - **[term]** `पञ्चाब्धि, रसवेद, शशिविश्व` → *45 ... 46 ... 131* — bhūtasaṃkhyā: pañca (5) and abdhi (4 oceans) = 45; rasa (6 tastes) and veda (4 Vedas) = 46; śaśin (1 moon) and viśva (13 Viśvedevas) = 131.
-- **[math]** `मध्यमराशिः शशिविश्वभाजितोऽभ्यधिकमासाः` → *divide by 131. That gives the intercalary months* — This gives (48 + 19/60)/131 = 0.368830 intercalary months per solar year, matching the ratio in a day of Brahmā, 1,593,300,000 / 4,320,000,000 = 0.368819 (and Āryabhaṭīya/Sūryasiddhānta 1,593,336 / 4,320,000 = 0.368828). Restored to 131 from the edition of 1966 and Dvivedin's footnote (p. 410; the main text of 1902 has 13). At Śaka 550 (3,729 Kali years), the epoch remainder 46 45/60 out of 131 is close to Āryabhaṭīya/Sūryasiddhānta 47.00/131, whereas Ch. 1 gives 42.93/131 (Dvivedin, p. 450).
+- **[math]** `मध्यमराशिः शशिविश्वभाजितोऽभ्यधिकमासाः` → *divide by 131. That gives the intercalary months* — This gives $`(48 + 19/60)/131 = 0.368830`$ intercalary months per solar year, matching the ratio in a day of Brahmā, $`1{,}593{,}300{,}000 / 4{,}320{,}000{,}000 = 0.368819`$ (and Āryabhaṭīya/Sūryasiddhānta $`1{,}593{,}336 / 4{,}320{,}000 = 0.368828`$). Restored to 131 from the edition of 1966 and Dvivedin's footnote (p. 410; the main text of 1902 has 13). At Śaka 550 (3,729 Kali years), the epoch remainder 46 45/60 out of 131 is close to Āryabhaṭīya/Sūryasiddhānta 47.00/131, whereas Ch. 1 gives 42.93/131 (Dvivedin, p. 450).
 
 ### D.3
 
@@ -36,7 +36,7 @@ Add those intercalary months to the top number to get the count of months. Subtr
 Multiply the count of months by 1, 31, and 50, and add 6, 4, and 18. That gives the days, ghaṭikās, and vināḍikās.
 
 - **[term]** `रूपेण रूपरामैः खसायकैः ... वेदैर्धृत्या` → *1, 31, and 50 ... 4, and 18* — bhūtasaṃkhyā: rūpa = 1; rūpa (1) and rāma (3 Rāmas) = 31; kha (0, sky) and sāyaka (5 arrows) = 50; veda = 4; dhṛti (18 syllables of the Dhṛti meter) = 18. vighaṭikā is another name of the vināḍikā.
-- **[math]** `रूपेण रूपरामैः खसायकैस्ताडितो` → *Multiply ... by 1, 31, and 50* — One synodic month is 29.530582 civil days = 29 days, 31 ghaṭikās, 50.10 vināḍikās, and 29 mod 7 = 1. Days are reduced modulo 7, and 60 vināḍikās = 1 ghaṭikā, 60 ghaṭikās = 1 day. At Śaka 550, 6 days, 4 ghaṭikās, 18 vināḍikās is Friday (counting Sunday = 1), March 11, 628 CE (Ch. 1 gives 6 days, 2 ghaṭikās, 10 vināḍikās, 2 ghaṭikās 8 vināḍikās less, as Dvivedin notes on p. 452).
+- **[math]** `रूपेण रूपरामैः खसायकैस्ताडितो` → *Multiply ... by 1, 31, and 50* — One synodic month is 29.530582 civil days = 29 days, 31 ghaṭikās, 50.10 vināḍikās, and $`29 \bmod 7 = 1`$. Days are reduced modulo 7, and 60 vināḍikās = 1 ghaṭikā, 60 ghaṭikās = 1 day. At Śaka 550, 6 days, 4 ghaṭikās, 18 vināḍikās is Friday (counting Sunday = 1), March 11, 628 CE (Ch. 1 gives 6 days, 2 ghaṭikās, 10 vināḍikās, 2 ghaṭikās 8 vināḍikās less, as Dvivedin notes on p. 452).
 
 ### D.5
 
@@ -45,7 +45,7 @@ Multiply the count of months by 1, 31, and 50, and add 6, 4, and 18. That gives 
 Divide the count of months by 600 and add the quotient to the ghaṭikās. These are the lunar-day constants, starting with Sunday. At that rising, at the start of Caitra, you have both the Sun and the Moon.
 
 - **[term]** `खखरसलब्धं च गणाद्घटिकासु नियोजयेत्` → *Divide the count of months by 600 and add the quotient to the ghaṭikās* — bhūtasaṃkhyā: kha (0), kha (0), rasa (6) = 600. Adding 1/600 ghaṭikā (= 0.1 vināḍikā) per month brings the lunar month to 29 days, 31 ghaṭikās, 50.10 vināḍikās.
-- **[term]** `तिथिध्रुवकाः` → *lunar-day constants* — The print of 1902 (p. 411) printed an unclear b/v in the verse (tithidhrubakāḥ), whereas Dvivedin's commentary on the same page clearly prints tithidhruvakāḥ (Chapter D is absent from the manuscript of 1497, and the edition of 1966 truncates the word to tithidhra).
+- **[term]** `तिथिध्रुवकाः` → *lunar-day constants* — The print of 1902 (p. 411) printed an unclear $`b/v`$ in the verse (tithidhrubakāḥ), whereas Dvivedin's commentary on the same page clearly prints tithidhruvakāḥ (Chapter D is absent from the manuscript of 1497, and the edition of 1966 truncates the word to tithidhra).
 - **[math]** `रव्यादिकस्तदुदये चैत्रादावर्कचन्द्रौ च` → *starting with Sunday. At that rising, at the start of Caitra, you have both the Sun and the Moon.* — Weekdays count from Sunday = 1 (so 6 = Friday). The lunar-day constant gives the time after sunrise on that weekday when the Caitra new moon ends (the start of Caitra), at which instant both mean Sun and mean Moon stand at the longitude found in verse 3 (Dvivedin, p. 411, explains tadudaye caitrādau as darśānte caitrādau, at the end of new moon, at the start of Caitra, not sunrise itself).
 
 ### D.6
@@ -55,7 +55,7 @@ Divide the count of months by 600 and add the quotient to the ghaṭikās. These
 Multiply the count of months by 2. Set that result down separately, divide it by 251, and add the quotient back to it. Add 8 1/2 and divide by 28. The remainder is the Moon's anomaly.
 
 - **[term]** `यम, कुतत्त्व, वसुयम` → *2, 251, and 28* — bhūtasaṃkhyā: yama (twins) = 2; ku (1 earth) and tattva (25 principles) = 251; vasu (8) and yama (2) = 28.
-- **[math]** `मासगणो यमगुणितः पृथक् कुतत्त्वोद्धृतः` → *Multiply the count of months by 2. Set that result down separately, divide it by 251* — The Moon's anomaly is measured in 28ths of an anomalistic revolution. In 1 synodic month it advances by 1.071714 revolutions, or 2.00798 out of 28; (2 + 2/251) = 2.00797 matches to five digits, so it is the doubled count of months that is divided by 251. At Śaka 550, Ch. 1 gives 8.334 (8 1/3) vs text 8 1/2 (Dvivedin, p. 454).
+- **[math]** `मासगणो यमगुणितः पृथक् कुतत्त्वोद्धृतः` → *Multiply the count of months by 2. Set that result down separately, divide it by 251* — The Moon's anomaly is measured in 28ths of an anomalistic revolution. In 1 synodic month it advances by 1.071714 revolutions, or 2.00798 out of 28; $`(2 + 2/251) = 2.00797`$ matches to five digits, so it is the doubled count of months that is divided by 251. At Śaka 550, Ch. 1 gives 8.334 (8 1/3) vs text 8 1/2 (Dvivedin, p. 454).
 
 ### D.7
 
@@ -72,7 +72,7 @@ Take 2 asterisms plus 11 ghaṭikās minus 1 1/2 vināḍikās, multiply by the 
 Add 2 asterisms plus half a nāḍikā to the Moon's anomaly. Add 1, 31, and 50 in order to the lunar-day constant.
 
 - **[term]** `रूपं रूपहुताशाः खशराः` → *1, 31, and 50* — bhūtasaṃkhyā: rūpa = 1; rūpa (1) and hutāśa (3 fires) = 31; kha (0) and śara (5 arrows) = 50.
-- **[math]** `भद्वितयं ... रूपं रूपहुताशाः खशराश्च` → *2 asterisms ... 1, 31, and 50* — Each increment here is likewise multiplied by the elapsed months from Caitra (carried over from verse 7). For the anomaly, 2 + 0.5/60 = 2.00833 out of 28 per month (exact 2.00798).
+- **[math]** `भद्वितयं ... रूपं रूपहुताशाः खशराश्च` → *2 asterisms ... 1, 31, and 50* — Each increment here is likewise multiplied by the elapsed months from Caitra (carried over from verse 7). For the anomaly, $`2 + 0.5/60 = 2.00833`$ out of 28 per month (exact 2.00798).
 
 ### D.9
 
@@ -81,7 +81,7 @@ Add 2 asterisms plus half a nāḍikā to the Moon's anomaly. Add 1, 31, and 50 
 For each lunar day, add 1 to the weekday and subtract 1 nāḍikā minus 4 vināḍikās. Add 1 asterism to the anomaly, along with the quotient when 4 ghaṭikās are divided by 2 asterisms.
 
 - **[term]** `अब्धिपलोनां` → *minus 4 vināḍikās* — bhūtasaṃkhyā: abdhi (4 oceans) = 4. One mean lunar day is 0.984353 civil day = 1 day minus 56.33 vināḍikās, approximated as 1 day minus (1 nāḍikā − 4 vināḍikās) = 1 day minus 56 vināḍikās.
-- **[doubt]** `भद्वितयफलं घटीचतुष्कमिते` → *along with the quotient when 4 ghaṭikās are divided by 2 asterisms* — Three problems here: (1) this second half-verse has 30 morae (gīti) instead of the 27 morae (āryā) of the other 36 verses in this part; (2) Dvivedin (pp. 413–414) notes that some, who read bhadvitayaphalaṃ ghaṭīcatuṣkamite where the verse is printed with -mitaṃ, explain it as adding 4/120 ghaṭikā per lunar day to the Moon's anomaly (dividing 4 ghaṭikās by 2 asterisms = 120 ghaṭikās), while Dvivedin emends to bhūtattvaphalaṃ ghaṭīcatuṣkamitam (4/251 ghaṭikā, matching (28 + 2 + 2/251)/30 = 1 + 4/251 ghaṭikā); (3) the edition of 1966 (p. 700) reads sadviyamalaṃ ghaṭīcatuṣkramitau, which points to sadviyamapalaṃ ghaṭīcatuṣkam ine ("add 4 ghaṭikās plus 22 vināḍikās to the Sun"): 4 ghaṭikās 22 vināḍikās (4.3667 ghaṭikās) matches the exact solar motion per lunar day (130.975/30 = 4.3658 ghaṭikās = 4 ghaṭikās 21.95 vināḍikās), which is otherwise missing between verses 7 and 11.
+- **[doubt]** `भद्वितयफलं घटीचतुष्कमिते` → *along with the quotient when 4 ghaṭikās are divided by 2 asterisms* — Three problems here: (1) this second half-verse has 30 morae (gīti) instead of the 27 morae (āryā) of the other 36 verses in this part; (2) Dvivedin (pp. 413–414) notes that some, who read bhadvitayaphalaṃ ghaṭīcatuṣkamite where the verse is printed with -mitaṃ, explain it as adding 4/120 ghaṭikā per lunar day to the Moon's anomaly (dividing 4 ghaṭikās by 2 asterisms = 120 ghaṭikās), while Dvivedin emends to bhūtattvaphalaṃ ghaṭīcatuṣkamitam (4/251 ghaṭikā, matching $`(28 + 2 + 2/251)/30 = 1 + 4/251`$ ghaṭikā); (3) the edition of 1966 (p. 700) reads sadviyamalaṃ ghaṭīcatuṣkramitau, which points to sadviyamapalaṃ ghaṭīcatuṣkam ine ("add 4 ghaṭikās plus 22 vināḍikās to the Sun"): 4 ghaṭikās 22 vināḍikās (4.3667 ghaṭikās) matches the exact solar motion per lunar day ($`130.975/30 = 4.3658`$ ghaṭikās = 4 ghaṭikās 21.95 vināḍikās), which is otherwise missing between verses 7 and 11.
 
 ### D.10
 
@@ -98,7 +98,7 @@ East of the prime meridian of Ujjayinī, 1 nāḍikā for every 60 yojanas is po
 
 Subtract a tenth part from the lunar days and add the Sun's asterisms. That gives the mean Moon. Increase the nāḍikās from sunrise to the end of the lunar day by their sixtieth part and subtract them from the anomaly.
 
-- **[math]** `तिथयो दशभागोना रविधिष्ण्यसमन्विताः` → *Subtract a tenth part from the lunar days and add the Sun's asterisms* — Since 30 lunar days equal 27 asterisms of elongation, 1 lunar day equals 0.9 asterism (t − t/10). The nāḍikās of the lunar day's span (tithibhogajanāḍikāḥ) are the time after sunrise until the lunar day ends; subtracting (1 + 1/60) = 1.01667 times those nāḍikās reduces the Moon's anomaly back to sunrise (exact daily rate 28/27.55455 = 1.01617 = 1 + 1/61.86 units per day, as Dvivedin derives on p. 416). In the restored text, ravidhiṣṇyasamanvitāḥ comes from the edition of 1966, and ṣaṣṭyaṃśāḍhyāḥ (60th part) is Dvivedin's correction of tithyaṃśāḍhyāḥ (15th part) in the print of 1902. He moves this line to the end of verse 12 (p. 416) and puts here a rule for the Sun: subtract 2/27 of these nāḍikās from it (p. 415).
+- **[math]** `तिथयो दशभागोना रविधिष्ण्यसमन्विताः` → *Subtract a tenth part from the lunar days and add the Sun's asterisms* — Since 30 lunar days equal 27 asterisms of elongation, 1 lunar day equals 0.9 asterism $`(t - t/10)`$. The nāḍikās of the lunar day's span (tithibhogajanāḍikāḥ) are the time after sunrise until the lunar day ends; subtracting $`(1 + 1/60) = 1.01667`$ times those nāḍikās reduces the Moon's anomaly back to sunrise (exact daily rate $`28/27.55455 = 1.01617 = 1 + 1/61.86`$ units per day, as Dvivedin derives on p. 416). In the restored text, ravidhiṣṇyasamanvitāḥ comes from the edition of 1966, and ṣaṣṭyaṃśāḍhyāḥ (60th part) is Dvivedin's correction of tithyaṃśāḍhyāḥ (15th part) in the print of 1902. He moves this line to the end of verse 12 (p. 416) and puts here a rule for the Sun: subtract 2/27 of these nāḍikās from it (p. 415).
 
 ### D.12
 
@@ -106,7 +106,7 @@ Subtract a tenth part from the lunar days and add the Sun's asterisms. That give
 
 Double the nāḍikās from sunrise to the end of the lunar day, divide by the cube of 3, and subtract the result from the Sun. Subtract the same nāḍikās, minus their 85th part, from the Moon.
 
-- **[math]** `द्विगुणास्त्रिघनोद्धृता रवेः शोध्याः` → *Double ... divide by the cube of 3, and subtract the result from the Sun* — The cube of 3 is 27; in 1 nāḍikā (1/60 day) the Sun moves 0.07392 sixtieth of an asterism (approximated by 2/27 = 0.07407) and the Moon moves 0.98823 (approximated by 84/85 = 0.98824). Subtracting these motions reduces the Sun and Moon from the end of the lunar day back to sunrise. Verses D.12 to D.34 stand on a misplaced leaf in the manuscript of the edition of 1966 (pp. 693–696 there, before D.1 on p. 699). Here trighanoddhṛtā raveḥ is an editorial conjecture correcting rasaguṇoddhṛtāḥ (36) of the print of 1902 and the corrupt triguṇā khe of the edition of 1966, while pañcāśītyaṃśonāḥ comes from the edition of 1966 (the print of 1902 has pañcāśītyadhikonāḥ). Dvivedin (p. 415) had already restored the 27, with other words: dviguṇoḍuddhṛtāḥ, "doubled and divided by the asterisms."
+- **[math]** `द्विगुणास्त्रिघनोद्धृता रवेः शोध्याः` → *Double ... divide by the cube of 3, and subtract the result from the Sun* — The cube of 3 is 27; in 1 nāḍikā (1/60 day) the Sun moves 0.07392 sixtieth of an asterism (approximated by $`2/27 = 0.07407`$) and the Moon moves 0.98823 (approximated by $`84/85 = 0.98824`$). Subtracting these motions reduces the Sun and Moon from the end of the lunar day back to sunrise. Verses D.12 to D.34 stand on a misplaced leaf in the manuscript of the edition of 1966 (pp. 693–696 there, before D.1 on p. 699). Here trighanoddhṛtā raveḥ is an editorial conjecture correcting rasaguṇoddhṛtāḥ (36) of the print of 1902 and the corrupt triguṇā khe of the edition of 1966, while pañcāśītyaṃśonāḥ comes from the edition of 1966 (the print of 1902 has pañcāśītyadhikonāḥ). Dvivedin (p. 415) had already restored the 27, with other words: dviguṇoḍuddhṛtāḥ, "doubled and divided by the asterisms."
 
 ### D.13
 
@@ -115,7 +115,7 @@ Double the nāḍikās from sunrise to the end of the lunar day, divide by the c
 Multiply the Sun and the Moon by 4 and divide by 9 to get signs and the rest. Multiply the anomaly by 3 and divide by 7. The Sun's slow apogee is 78 degrees.
 
 - **[term]** `वेद, गजाद्रयः` → *4, 78* — bhūtasaṃkhyā: veda = 4; gaja (8 elephants) and adri (7 mountains) = 78.
-- **[math]** `वेदहतौ नवभक्तौ राश्यादौ दिनकरोडुपौ` → *Multiply the Sun and the Moon by 4 and divide by 9 to get signs and the rest* — Converts 27 asterisms into 12 signs (27 × 4/9 = 12) and 28 anomaly units into 12 signs (28 × 3/7 = 12). The Sun's slow apogee 78° rounds the Ch. 1 Śaka 550 value 77° 55'. The print of 1902 lost the first half-verse (repeating half of v. 14) and printed nagādrayaḥ (77°; p. 417); the restored text keeps the first half and gajādrayaḥ (78°) from the edition of 1966.
+- **[math]** `वेदहतौ नवभक्तौ राश्यादौ दिनकरोडुपौ` → *Multiply the Sun and the Moon by 4 and divide by 9 to get signs and the rest* — Converts 27 asterisms into 12 signs $`(27 \times 4/9 = 12)`$ and 28 anomaly units into 12 signs $`(28 \times 3/7 = 12)`$. The Sun's slow apogee 78° rounds the Ch. 1 Śaka 550 value 77° 55'. The print of 1902 lost the first half-verse (repeating half of v. 14) and printed nagādrayaḥ (77°; p. 417); the restored text keeps the first half and gajādrayaḥ (78°) from the edition of 1966.
 
 ### D.14
 
@@ -138,7 +138,7 @@ Subtract its own slow apogee to get the anomaly. From that, take the Sines at in
 For arcs of half a sign, the Sine differences are 39, 36, 31, 24, 15, and 5. The Sine is the sum of the traversed differences together with the result from the current difference.
 
 - **[term]** `त्रिंशत्सनवरसेन्दुर्जिनतिथिविषयाः, अर्धज्याखण्डानि` → *39, 36, 31, 24, 15, and 5; Sine differences* — bhūtasaṃkhyā: 30 joined with nava (9), rasa (6), and indu (1) gives 39, 36, 31; jina (24 Jinas) = 24, tithi (15 lunar days) = 15, viṣaya (5 senses) = 5. ardhajyā is literally "half-chord" (Sine).
-- **[math]** `अर्धज्याखण्डानि` → *Sine differences* — The cumulative Sines for 15°, 30°, 45°, 60°, 75°, and 90° are 39, 75, 106, 130, 145, and 150 (Radius = 150).
+- **[math]** `अर्धज्याखण्डानि` → *Sine differences* — The cumulative Sines for 15°, 30°, 45°, 60°, 75°, and 90° are 39, 75, 106, 130, 145, and 150 $`(\text{Radius} = 150)`$.
 
 ### D.17
 
@@ -147,7 +147,7 @@ For arcs of half a sign, the Sine differences are 39, 36, 31, 24, 15, and 5. The
 Take half the difference between the last traversed difference and the current tabular difference, multiply it by the residual arc, and divide by 900. Add this quotient to half their sum if half their sum is less than the current tabular difference, or subtract it if half their sum is greater. That gives the corrected current difference.
 
 - **[term]** `विकल` → *residual arc* — Here vikala means the incomplete or residual arc in minutes within a 900-minute interval (distinct from vikalā, seconds of arc).
-- **[math]** `गतभोग्यखण्डकान्तरदलविकलवधात्` → *Take half the difference between the last traversed difference and the current tabular difference, multiply it by the residual arc* — Brahmagupta's second-order (quadratic) interpolation formula: with residual fraction t = v/900, the adjusted current difference is (D_g + D_b)/2 + t(D_b − D_g)/2, which is multiplied by t and added to the sum of traversed differences.
+- **[math]** `गतभोग्यखण्डकान्तरदलविकलवधात्` → *Take half the difference between the last traversed difference and the current tabular difference, multiply it by the residual arc* — Brahmagupta's second-order (quadratic) interpolation formula: with residual fraction $`t = v/900`$, the adjusted current difference is $`(D_{g} + D_{b})/2 + t(D_{b} - D_{g})/2`$, which is multiplied by $`t`$ and added to the sum of traversed differences.
 
 ### D.18
 
@@ -156,7 +156,7 @@ Take half the difference between the last traversed difference and the current t
 The Sine minus its own eighth part is the Sun's correction in minutes, and double the Sine is the Moon's correction in minutes. Apply each planet's correction to its mean position as negative when the anomaly is less than half a circle, and positive when it is greater.
 
 - **[term]** `ऋणम्` → *negative* — ṛṇa (literally "debt") = negative.
-- **[math]** `स्वाष्टांशोना सवितुर्द्विगुणा ज्या शीतगोः` → *The Sine minus its own eighth part is the Sun's correction ... double the Sine is the Moon's* — With Radius = 150, maximum corrections are 150 × 7/8 = 131.25' (2° 11' 15") for the Sun and 150 × 2 = 300' (5° 0') for the Moon. Since anomaly is mean minus apogee, the correction is negative from 0° to 180° and positive from 180° to 360°.
+- **[math]** `स्वाष्टांशोना सवितुर्द्विगुणा ज्या शीतगोः` → *The Sine minus its own eighth part is the Sun's correction ... double the Sine is the Moon's* — With $`\text{Radius} = 150`$, maximum corrections are $`150 \times 7/8 = 131.25'`$ (2° 11' 15") for the Sun and $`150 \times 2 = 300'`$ (5° 0') for the Moon. Since anomaly is mean minus apogee, the correction is negative from 0° to 180° and positive from 180° to 360°.
 
 ### D.19
 
@@ -165,7 +165,7 @@ The Sine minus its own eighth part is the Sun's correction in minutes, and doubl
 Divide the Sun's current difference by 17. Take the Moon's current difference, subtract an eighth part, and double it. These are the daily motion corrections, positive when the anomaly begins with Cancer and negative when it begins with Capricorn.
 
 - **[term]** `नगभूहृत्, विवसुलवं, स्वमृणम्` → *by 17, subtract an eighth part, positive ... negative* — bhūtasaṃkhyā: naga (7 mountains) and bhū (1 earth) = 17; vasu (8 Vasus) and lava (part) = 1/8. sva (literally "own") = positive; ṛṇa (literally "debt") = negative.
-- **[math]** `नगभूहृद्रविभोग्यं ... चान्द्रं विवसुलवं द्विगुणम्` → *Divide the Sun's current difference by 17. Take the Moon's current difference, subtract an eighth part, and double it.* — Daily change in equation of center: for the Sun, (7/8)(59.14/900)D_b = D_b/17.39 ≈ D_b/17; for the Moon, 2(783.90/900)D_b = 1.742 D_b ≈ (7/4)D_b. Cancer-beginning means 90° to 270° (around perigee, faster); Capricorn-beginning means 270° to 90° (around apogee, slower).
+- **[math]** `नगभूहृद्रविभोग्यं ... चान्द्रं विवसुलवं द्विगुणम्` → *Divide the Sun's current difference by 17. Take the Moon's current difference, subtract an eighth part, and double it.* — Daily change in equation of center: for the Sun, $`(7/8)(59.14/900)D_{b} = D_{b}/17.39 \approx D_{b}/17`$; for the Moon, $`2(783.90/900)D_{b} = 1.742 D_{b} \approx (7/4)D_{b}`$. Cancer-beginning means 90° to 270° (around perigee, faster); Capricorn-beginning means 270° to 90° (around apogee, slower).
 
 ### D.20
 
@@ -174,7 +174,7 @@ Divide the Sun's current difference by 17. Take the Moon's current difference, s
 Apply a 27th part of the Sun's correction to the Moon, and also when its own slow apogee has been subtracted, just as to the Sun. Divide the Sun's correction by 12 and apply it to the lunar day with the same sign as for the Sun. Divide the Moon's correction by 12 and apply it with the opposite sign. That gives the true lunar day.
 
 - **[term]** `भांशः, अर्काप्तम्` → *a 27th part, divide ... by 12* — bhūtasaṃkhyā: bha (27 asterisms) = 27; arka (12 suns) = 12.
-- **[math]** `भांशोऽर्कफलस्येन्दौ रविवद्दद्याद्विशोधिते स्वोच्चे` → *Apply a 27th part of the Sun's correction to the Moon, and also when its own slow apogee has been subtracted, just as to the Sun* — The 1/27 of the Sun's correction is the bhujāntara (equation of time from solar eccentricity: 790.58/21,600 ≈ 1/27), reducing both the mean Moon and its anomaly (formed when its own slow apogee is subtracted) from mean to true sunrise, as Dvivedin explains (p. 421). For the true lunar day, the Moon's synodic speed is (790.58 − 59.14)/60 = 12.19' ≈ 12' per ghaṭikā, so the ending time shifts by (E_S − E_M)/12 ghaṭikās (1966 reads cāndravyastaḥ for the locative cāndre vyastaṃ; Dvivedin, pp. 421–422, construes cāndre as applying the Sun's correction in reverse to the Moon's correction). He thus has the opposite signs, the Sun's correction reversed and the Moon's as it is. That is right for the part of the lunar day that has elapsed at a given moment; ours is right for the time at which the lunar day ends.
+- **[math]** `भांशोऽर्कफलस्येन्दौ रविवद्दद्याद्विशोधिते स्वोच्चे` → *Apply a 27th part of the Sun's correction to the Moon, and also when its own slow apogee has been subtracted, just as to the Sun* — The 1/27 of the Sun's correction is the bhujāntara (equation of time from solar eccentricity: 790.58/21,600 ≈ 1/27), reducing both the mean Moon and its anomaly (formed when its own slow apogee is subtracted) from mean to true sunrise, as Dvivedin explains (p. 421). For the true lunar day, the Moon's synodic speed is $`(790.58 - 59.14)/60 = 12.19' \approx 12'`$ per ghaṭikā, so the ending time shifts by $`(E_{S} - E_{M})/12`$ ghaṭikās (1966 reads cāndravyastaḥ for the locative cāndre vyastaṃ; Dvivedin, pp. 421–422, construes cāndre as applying the Sun's correction in reverse to the Moon's correction). He thus has the opposite signs, the Sun's correction reversed and the Moon's as it is. That is right for the part of the lunar day that has elapsed at a given moment; ours is right for the time at which the lunar day ends.
 
 ### D.21
 
@@ -183,7 +183,7 @@ Apply a 27th part of the Sun's correction to the Moon, and also when its own slo
 The corrections from the Moon's anomaly are 5, 5, 5, 4, 3, 2, and 1. In the same way, for the Sun minus its own slow apogee, they are 2, 2, 2, 2, 1, 1, and 1.
 
 - **[term]** `पञ्चेषुपञ्चयुगगुणयमचन्द्राः, द्विद्विद्विद्विकुकुभुवः` → *5, 5, 5, 4, 3, 2, and 1; 2, 2, 2, 2, 1, 1, and 1* — bhūtasaṃkhyā: pañca (5), iṣu (5 arrows), pañca (5), yuga (4, the four ages), guṇa (3 qualities), yama (2 twins), candra (1 moon); dvi (2) four times, ku (1 earth) twice, bhū (1 earth).
-- **[math]** `चन्द्रकेन्द्रजफलानि` → *corrections from the Moon's anomaly* — Direct ghaṭikā-difference tables for the true lunar day without converting to degrees: both the Moon's anomaly and the Sun's anomaly (minus its own slow apogee) are divided into 28 units (7 steps of 90°/7 ≈ 12° 51' per quadrant, as Dvivedin explains on pp. 422–423). The Moon's 7 differences sum to 25 ghaṭikās (= 300'/12), and the Sun's 7 differences sum to 11 ghaṭikās (exact 131.25'/12 = 10.94). The print of 1902 has a lacuna in the second half which Dvivedin filled with 2, 2, 2, 2, 1, 1, 0 (sum 10); the restored text keeps 2, 2, 2, 2, 1, 1, 1 from the edition of 1966.
+- **[math]** `चन्द्रकेन्द्रजफलानि` → *corrections from the Moon's anomaly* — Direct ghaṭikā-difference tables for the true lunar day without converting to degrees: both the Moon's anomaly and the Sun's anomaly (minus its own slow apogee) are divided into 28 units (7 steps of $`90^\circ /7 \approx 12^\circ 51'`$ per quadrant, as Dvivedin explains on pp. 422–423). The Moon's 7 differences sum to 25 ghaṭikās $`(= 300'/12)`$, and the Sun's 7 differences sum to 11 ghaṭikās (exact $`131.25'/12 = 10.94`$). The print of 1902 has a lacuna in the second half which Dvivedin filled with 2, 2, 2, 2, 1, 1, 0 (sum 10); the restored text keeps 2, 2, 2, 2, 1, 1, 1 from the edition of 1966.
 
 ### D.22
 
@@ -287,7 +287,7 @@ Carry all the places upward in order, each by its own divisor. In this way they 
 Set the Sun down separately, multiply it by 10, and divide by 158. Add the quotient to the Sun, halve the sum, and add it to Mars's constant. That gives mean Mars.
 
 - **[term]** `वसुशरचन्द्रैः` → *158* — bhūtasaṃkhyā: vasu (8), śara (5), candra (1) = 158.
-- **[math]** `दशगुणितो वसुशरचन्द्रैर्हृतः फलेन युतः दलितः` → *multiply it by 10, and divide by 158. Add the quotient to the Sun, halve the sum* — Gives (1 + 10/158)/2 = 0.531646 times the mean Sun, matching Mars's revolutions per solar year (0.531673) to within 0.6' over an entire year.
+- **[math]** `दशगुणितो वसुशरचन्द्रैर्हृतः फलेन युतः दलितः` → *multiply it by 10, and divide by 158. Add the quotient to the Sun, halve the sum* — Gives $`(1 + 10/158)/2 = 0.531646`$ times the mean Sun, matching Mars's revolutions per solar year (0.531673) to within 0.6' over an entire year.
 
 ### D.34
 
@@ -296,7 +296,7 @@ Set the Sun down separately, multiply it by 10, and divide by 158. Add the quoti
 Multiply the Sun by 4. Separately multiply the Sun by 4, multiply by 7, and divide by 184. Combine the first product with this quotient and add the sum to Mercury's fast constant. That gives Mercury's fast apogee.
 
 - **[term]** `अब्धिगुणितः ... अब्धिधृतिभक्तः` → *multiply the Sun by 4 ... divide by 184* — bhūtasaṃkhyā: abdhi = 4; abdhi (4) and dhṛti (18) = 184.
-- **[math]** `चतुराहतोऽब्धिगुणितः पृथक् च सप्ताहतोऽब्धिधृतिभक्तः` → *Multiply the Sun by 4. Separately multiply the Sun by 4, multiply by 7, and divide by 184.* — The two multiplications by 4 belong to the two separate terms 4S and (4S × 7)/184, not 16S: together they give (4 + 28/184)S = 4.152174 S, matching Mercury's fast-apogee rate 4.152091 (verse 27) within 1.8' over a year. The edition of 1966 reads caturāhato vivasvān ("the Sun multiplied by 4") instead of caturāhato 'bdhiguṇitaḥ, confirming the same formula 4S + (7 × 4S)/184 (also derived by Dvivedin on p. 430).
+- **[math]** `चतुराहतोऽब्धिगुणितः पृथक् च सप्ताहतोऽब्धिधृतिभक्तः` → *Multiply the Sun by 4. Separately multiply the Sun by 4, multiply by 7, and divide by 184.* — The two multiplications by 4 belong to the two separate terms $`4S`$ and $`(4S \times 7)/184`$, not $`16S`$: together they give $`(4 + 28/184)S = 4.152174 S`$, matching Mercury's fast-apogee rate 4.152091 (verse 27) within 1.8' over a year. The edition of 1966 reads caturāhato vivasvān ("the Sun multiplied by 4") instead of caturāhato 'bdhiguṇitaḥ, confirming the same formula $`4S + (7 \times 4S)/184`$ (also derived by Dvivedin on p. 430).
 
 ### D.35
 
@@ -305,7 +305,7 @@ Multiply the Sun by 4. Separately multiply the Sun by 4, multiply by 7, and divi
 Multiply the Sun by 7 and divide by 83 for Jupiter. Double the Sun and divide by 59 for Saturn. Convert the Sun to minutes, multiply by 10, and divide by 186, and add the result to Rāhu's minutes.
 
 - **[term]** `त्रिवसु, नवेषु, दिक्, रसधृति` → *83, 59, 10, 186* — bhūtasaṃkhyā: tri (3) and vasu (8) = 83; nava (9) and iṣu (5) = 59; dik (10 directions) = 10; rasa (6) and dhṛti (18) = 186.
-- **[math]** `सप्तहतस्त्रिवसुहृतो ... द्विगुणितो नवेषुहृतः ... दिग्गुणितो रसधृतिहृत्` → *Multiply the Sun by 7 and divide by 83 ... Double the Sun and divide by 59 ... multiply by 10, and divide by 186* — Each result is added to its planet's year-end constant (verses 28, 30, 31): 7/83 = 0.08434 (Jupiter exact 0.08431), 2/59 = 0.03390 (Saturn exact 0.03393), and 10/186 = 0.05376 (Rāhu exact 0.05378, giving 12 signs minus Rāhu).
+- **[math]** `सप्तहतस्त्रिवसुहृतो ... द्विगुणितो नवेषुहृतः ... दिग्गुणितो रसधृतिहृत्` → *Multiply the Sun by 7 and divide by 83 ... Double the Sun and divide by 59 ... multiply by 10, and divide by 186* — Each result is added to its planet's year-end constant (verses 28, 30, 31): $`7/83 = 0.08434`$ (Jupiter exact 0.08431), $`2/59 = 0.03390`$ (Saturn exact 0.03393), and $`10/186 = 0.05376`$ (Rāhu exact 0.05378, giving 12 signs minus Rāhu).
 
 ### D.36
 
@@ -313,7 +313,7 @@ Multiply the Sun by 7 and divide by 83 for Jupiter. Double the Sun and divide by
 
 Multiply the Sun by 3, halve it, add a twelfth part of that result, and add the sum to Venus's fast constant. That gives the fast apogee for the given time. For the other planets, the Sun is the fast apogee, and the Sun stands for mean Mercury and Venus.
 
-- **[math]** `त्रिगुणो दलितः स्वद्वादशांशयुक्` → *Multiply the Sun by 3, halve it, add a twelfth part of that result* — Gives (3/2)(1 + 1/12) = 13/8 = 1.625 times the Sun (Venus's fast-apogee exact rate is 1.62555). For Mars, Jupiter, and Saturn the mean Sun is their fast apogee; for Mercury and Venus the mean Sun is their mean longitude.
+- **[math]** `त्रिगुणो दलितः स्वद्वादशांशयुक्` → *Multiply the Sun by 3, halve it, add a twelfth part of that result* — Gives $`(3/2)(1 + 1/12) = 13/8 = 1.625`$ times the Sun (Venus's fast-apogee exact rate is 1.62555). For Mars, Jupiter, and Saturn the mean Sun is their fast apogee; for Mercury and Venus the mean Sun is their mean longitude.
 
 ### D.37
 
@@ -339,7 +339,7 @@ Multiply that Sine by 32 and divide by 7 to get the correction for Mars, and mul
 
 Subtract a thirtieth of that Sine from itself and multiply by 3 for Saturn. These are the minutes of the slow correction. Decrease or increase the mean planet by half the slow correction, and subtract that from the fast apogee.
 
-- **[math]** `स्वत्रिंशद्भागोना त्रिगुणा` → *Subtract a thirtieth of that Sine from itself and multiply by 3* — Both (S − S/30) × 3 and 3S − (3S)/30 equal 2.9 × S, giving a maximum slow correction of 435' (7°15') at Radius 150 (D.16), corresponding to an epicycle of about 45.4° (between the 30° of BSS 2.36 and the 60° of the Khaṇḍakhādyaka). The print of 1902 had "multiplied by 3 and divided by 30" (with Dvivedin's footnote proposing "plus a sixth", p. 433); our text restores the reading from the edition of 1966. Nor does the print of 1902 have a word for "half": Dvivedin (pp. 433-434) applies the whole slow correction at this step. The two halved corrections of D.60a speak for the half.
+- **[math]** `स्वत्रिंशद्भागोना त्रिगुणा` → *Subtract a thirtieth of that Sine from itself and multiply by 3* — Both $`(S - S/30) \times 3`$ and $`3S - (3S)/30`$ equal $`2.9 \times S`$, giving a maximum slow correction of 435' (7°15') at Radius 150 (D.16), corresponding to an epicycle of about 45.4° (between the 30° of BSS 2.36 and the 60° of the Khaṇḍakhādyaka). The print of 1902 had "multiplied by 3 and divided by 30" (with Dvivedin's footnote proposing "plus a sixth", p. 433); our text restores the reading from the edition of 1966. Nor does the print of 1902 have a word for "half": Dvivedin (pp. 433-434) applies the whole slow correction at this step. The two halved corrections of D.60a speak for the half.
 
 ### D.40
 
@@ -359,7 +359,7 @@ Set that planet aside separately as well, and subtract it from the fast apogee. 
 
 Convert the fast anomaly to degrees, multiply by 3, and divide by 40. The quotient is the number of the last entry passed. If the fast anomaly exceeds 6 signs, subtract it from a full circle and find the entry from the remainder.
 
-- **[term]** `खाब्ध्युद्धृते फलं पिण्डः` → *divide by 40. The quotient is the number of the last entry passed* — Bhūtasaṃkhyā: kha (sky) = 0, abdhi (oceans) = 4, giving 40 (restored from Dvivedin's commentary, p. 434; the 1902 text printed khāgni = 30). Piṇḍa (literally lump or total) denotes each tabulated cumulative value of the fast correction at steps of 40/3° = 13°20', stored as 9 times the degrees.
+- **[term]** `खाब्ध्युद्धृते फलं पिण्डः` → *divide by 40. The quotient is the number of the last entry passed* — Bhūtasaṃkhyā: kha (sky) = 0, abdhi (oceans) = 4, giving 40 (restored from Dvivedin's commentary, p. 434; the 1902 text printed khāgni = 30). Piṇḍa (literally lump or total) denotes each tabulated cumulative value of the fast correction at steps of $`40/3^\circ = 13^\circ 20'`$, stored as 9 times the degrees.
 
 ### D.43
 
@@ -383,7 +383,7 @@ When there is no elapsed entry, multiply the leftover part by the first entry. T
 At the 14th entry, multiply the leftover part by the 13th entry and divide by 20. Subtract the quotient from the 13th entry, and the remainder is the result.
 
 - **[term]** `विश्वपिण्डगुणितान्नखोद्धृताद्विकलात्` → *multiply the leftover part by the 13th entry and divide by 20* — Bhūtasaṃkhyā: viśva (the Viśvedevas) = 13, nakha (nails) = 20.
-- **[math]** `पिण्डे चतुर्दशे विश्वपिण्डगुणितान्नखोद्धृताद्विकलात्` → *At the 14th entry, multiply the leftover part by the 13th entry and divide by 20* — 13 full intervals of 13°20' reach 173°20', leaving a half-interval of 6°40' to 180° where the 14th entry is 0, so 3 × 6°40' = 20 is the divisor and the correction decreases linearly from the 13th entry to 0.
+- **[math]** `पिण्डे चतुर्दशे विश्वपिण्डगुणितान्नखोद्धृताद्विकलात्` → *At the 14th entry, multiply the leftover part by the 13th entry and divide by 20* — 13 full intervals of 13°20' reach 173°20', leaving a half-interval of 6°40' to 180° where the 14th entry is 0, so $`3 \times 6^\circ 40' = 20`$ is the divisor and the correction decreases linearly from the 13th entry to 0.
 
 ### D.46
 
@@ -489,7 +489,7 @@ A ninth part of the entry result is the correction in degrees and smaller parts.
 
 Multiply the daily motion by the true slow tabular difference and divide by 900 to get the motion-Sine. Find its correction by the same rule as for the planet, and apply it to the daily motion as positive or negative according to the slow anomaly.
 
-- **[math]** `मन्दस्फुटखण्डगुणा भुक्तिः खखनवहृता गतिज्या स्यात् । ग्रहवत्तत्फलविधिना मृदुकेन्द्रवशाद्गतौ स्वमृणम्` → *Multiply the daily motion by the true slow tabular difference and divide by 900 to get the motion-Sine. Find its correction by the same rule as for the planet, and apply it to the daily motion as positive or negative according to the slow anomaly* — Mandasphuṭakhaṇḍa is the corrected (true) Sine-table difference from D.17 at the slow anomaly; khakhanava = 900 minutes (15°, one Sine-table step). Multiplying daily motion by this Sine difference and dividing by 900 gives the daily change in the Sine; its correction (by D.38–39) is subtracted when the slow anomaly is in Capricorn–Gemini (Cos > 0) and added in Cancer–Sagittarius (Cos < 0).
+- **[math]** `मन्दस्फुटखण्डगुणा भुक्तिः खखनवहृता गतिज्या स्यात् । ग्रहवत्तत्फलविधिना मृदुकेन्द्रवशाद्गतौ स्वमृणम्` → *Multiply the daily motion by the true slow tabular difference and divide by 900 to get the motion-Sine. Find its correction by the same rule as for the planet, and apply it to the daily motion as positive or negative according to the slow anomaly* — Mandasphuṭakhaṇḍa is the corrected (true) Sine-table difference from D.17 at the slow anomaly; khakhanava = 900 minutes (15°, one Sine-table step). Multiplying daily motion by this Sine difference and dividing by 900 gives the daily change in the Sine; its correction (by D.38–39) is subtracted when the slow anomaly is in Capricorn–Gemini $`(\operatorname{Cos} > 0)`$ and added in Cancer–Sagittarius $`(\operatorname{Cos} < 0)`$.
 
 ### D.59
 
@@ -497,7 +497,7 @@ Multiply the daily motion by the true slow tabular difference and divide by 900 
 
 Subtract the daily motion corrected in this way from the daily motion of the fast apogee, multiply by the current fast tabular difference, and divide by 120. The resulting minutes are the fast correction of the daily motion for Mars and the others.
 
-- **[math]** `खार्कैर्विभजेल्लिप्ता` → *divide by 120. The resulting minutes* — Khārka (kha = 0, arka = 12 Suns) = 120. Each fast-table step is 13°20' = 800' and each entry unit is 1/9° = 20/3', so Δs = (v_s − v_m) × ΔP × (20/3) / 800 = (v_s − v_m) × ΔP / 120 arcminutes.
+- **[math]** `खार्कैर्विभजेल्लिप्ता` → *divide by 120. The resulting minutes* — Khārka (kha = 0, arka = 12 Suns) = 120. Each fast-table step is $`13^\circ 20' = 800'`$ and each entry unit is $`1/9^\circ = 20/3'`$, so $`\Delta s = (v_{s} - v_{m}) \times \Delta P \times (20/3) / 800 = (v_{s} - v_{m}) \times \Delta P / 120`$ arcminutes.
 
 ### D.60
 
@@ -505,7 +505,7 @@ Subtract the daily motion corrected in this way from the daily motion of the fas
 
 Apply it as positive or negative in direct or reverse order. At the 14th entry, the 13th entry is the multiplier and 60 is the divisor. When the negative correction is larger, subtract the daily motion itself from it to get the retrograde motion.
 
-- **[math]** `चतुर्दशे विश्वपिण्डको गुणकः । हारः खरसा` → *At the 14th entry, the 13th entry is the multiplier and 60 is the divisor* — Kharasa (kha = 0, rasa = 6) = 60. The 14th interval is half as wide (6°40' = 400'), where the entry drops from P_13 to 0, so (20/3) / 400 = 1/60.
+- **[math]** `चतुर्दशे विश्वपिण्डको गुणकः । हारः खरसा` → *At the 14th entry, the 13th entry is the multiplier and 60 is the divisor* — Kharasa (kha = 0, rasa = 6) = 60. The 14th interval is half as wide $`(6^\circ 40' = 400')`$, where the entry drops from $`P_{13}`$ to 0, so $`(20/3) / 400 = 1/60`$.
 
 ### D.60a
 
@@ -522,7 +522,7 @@ For the daily motion too, apply the two halved corrections and the two full corr
 159 divided by 16, 65 divided by 8, and 10 divided by 3, each multiplied by the equinoctial shadow, are the vināḍikās of the ascensional difference for Aries, Taurus, and Gemini at your own place.
 
 - **[term]** `नवतिथयो १५९ऽष्टि १६ विभक्ताः पञ्चरसा ६५ वसु ८ हृता दश १० त्रिहृताः । विषुवच्छायागुणिताः स्वदेशजाश्चरदलविनाड्यः` → *159 divided by 16, 65 divided by 8, and 10 divided by 3, each multiplied by the equinoctial shadow, are the vināḍikās of the ascensional difference for Aries, Taurus, and Gemini at your own place* — Verses D.61–66 were supplied by the 1902 editor (Dvivedin, p. 445) from Brahmagupta's Khaṇḍakhādyaka as his manuscript directed, while the edition of 1966 gives only the first words of four verses there. Specifically, D.61, D.64, and D.65 are Khaṇḍakhādyaka 1.21–23 (= 3.1–3 in Pṛthūdaka), while D.62, D.63, and D.66 correspond to additional verses of Chapter 3 preserved by Bhaṭṭotpala (Sengupta 1941, pp. 156–157, vv. 3.2, 3.3, and 3.6a+3.7b). Bhaṭṭotpala calls D.62 a verse of his own (B.3 in our edition of the Khaṇḍakhādyaka). Bhūtasaṃkhyā: navatithayaḥ = 159 (the figures are printed in the line), aṣṭi (16-syllable meter) = 16, pañcarasāḥ = 65, vasu = 8. Caradala is literally "half of the cara": the ascensional difference, the shift at one horizon.
-- **[math]** `नवतिथयो १५९ऽष्टि १६ विभक्ताः पञ्चरसा ६५ वसु ८ हृता दश १० त्रिहृताः` → *159 divided by 16, 65 divided by 8, and 10 divided by 3* — For obliquity 24° and equinoctial shadow s_0 = 12 tan φ, these three multipliers give the ascensional-difference parts for 0°–30°, 30°–60°, and 60°–90° in vināḍikās (matching spherical trigonometry at Ujjayinī's latitude to within 0.1 vināḍikā).
+- **[math]** `नवतिथयो १५९ऽष्टि १६ विभक्ताः पञ्चरसा ६५ वसु ८ हृता दश १० त्रिहृताः` → *159 divided by 16, 65 divided by 8, and 10 divided by 3* — For obliquity 24° and equinoctial shadow $`s_{0} = 12 \tan \varphi`$, these three multipliers give the ascensional-difference parts for 0°–30°, 30°–60°, and 60°–90° in vināḍikās (matching spherical trigonometry at Ujjayinī's latitude to within 0.1 vināḍikā).
 
 ### D.62
 
@@ -578,8 +578,8 @@ Multiply the Radius by the equinoctial shadow, divide by its hypotenuse, and tak
 
 From the sum or difference of the declination and the geographical latitude, subtracted from a quarter circle, comes the shadow at midday. Add 144 to the square of the shadow and subtract 144 from the square of the hypotenuse. Their square roots give the two in reverse order.
 
-- **[math]** `क्रान्त्यक्षयुतिवियोगाच्चक्रपदाच्छोधिते दिनदले भा` → *From the sum or difference of the declination and the geographical latitude, subtracted from a quarter circle, comes the shadow at midday* — The sum (same direction) or difference (opposite) is the midday zenith distance z_0, and 90° − z_0 is the midday altitude a_0; Brahmagupta leaves unstated the standard proportion s_0 = 12 × Sin(z_0) / Sin(a_0) linking them to the shadow (Dvivedin, p. 447).
-- **[term]** `कृतमनु` → *144* — Bhūtasaṃkhyā: kṛta = 4, manu = 14, giving 144 = 12², the square of the gnomon of 12 fingerbreadths, so √(s² + 144) = h and √(h² − 144) = s.
+- **[math]** `क्रान्त्यक्षयुतिवियोगाच्चक्रपदाच्छोधिते दिनदले भा` → *From the sum or difference of the declination and the geographical latitude, subtracted from a quarter circle, comes the shadow at midday* — The sum (same direction) or difference (opposite) is the midday zenith distance $`z_{0}`$, and $`90^\circ - z_{0}`$ is the midday altitude $`a_{0}`$; Brahmagupta leaves unstated the standard proportion $`s_{0} = 12 \times \operatorname{Sin}(z_{0}) / \operatorname{Sin}(a_{0})`$ linking them to the shadow (Dvivedin, p. 447).
+- **[term]** `कृतमनु` → *144* — Bhūtasaṃkhyā: kṛta = 4, manu = 14, giving $`144 = 12^{2}`$, the square of the gnomon of 12 fingerbreadths, so $`\sqrt{s^{2} + 144} = h`$ and $`\sqrt{h^{2} - 144} = s`$.
 
 ### D.68
 
@@ -587,7 +587,7 @@ From the sum or difference of the declination and the geographical latitude, sub
 
 Multiply the elapsed or remaining nāḍikās by 6 and divide by half the day to find the Sine. Multiply the Radius by the midday hypotenuse and divide by that Sine. The result is the hypotenuse.
 
-- **[math]** `षड्गुणिता गतशेषा नाड्यो दिवसार्धभाजिता ज्या स्यात्` → *Multiply the elapsed or remaining nāḍikās by 6 and divide by half the day to find the Sine* — 6 × t / (D/2) expresses the fraction of the half-day in 15° (900') Sine-table steps (6 steps = 90° at midday). The resulting formula h = R × h_0 / Sin(90° × t / (D/2)) is exact at the equinox and a convenient approximation at other declinations.
+- **[math]** `षड्गुणिता गतशेषा नाड्यो दिवसार्धभाजिता ज्या स्यात्` → *Multiply the elapsed or remaining nāḍikās by 6 and divide by half the day to find the Sine* — $`6 \times t / (D/2)`$ expresses the fraction of the half-day in 15° (900') Sine-table steps (6 steps = 90° at midday). The resulting formula $`h = R \times h_{0} / \operatorname{Sin}(90^\circ \times t / (D/2))`$ is exact at the equinox and a convenient approximation at other declinations.
 
 ### D.69
 
@@ -595,7 +595,7 @@ Multiply the elapsed or remaining nāḍikās by 6 and divide by half the day to
 
 Multiply the midday hypotenuse by the Radius, divide by the hypotenuse, and take the arc of the result. Multiply that arc by half the day and divide by 15 to get the elapsed or remaining breaths of the day, in that order.
 
-- **[math]** `द्युदलगुणं तिथिभक्तं दिनगतशेषासवः` → *Multiply that arc by half the day and divide by 15 to get the elapsed or remaining breaths of the day* — tithi, the lunar days of a half month, stands for 15. The arc is in minutes, up to 5,400 at 90 degrees, and is found by the rule in D.70. Half the day is in nāḍikās. So the result is in breaths: at noon 5,400 * h / 15 = 360 * h for half a day of h nāḍikās, and a nāḍikā has 360 breaths.
+- **[math]** `द्युदलगुणं तिथिभक्तं दिनगतशेषासवः` → *Multiply that arc by half the day and divide by 15 to get the elapsed or remaining breaths of the day* — tithi, the lunar days of a half month, stands for 15. The arc is in minutes, up to 5,400 at 90 degrees, and is found by the rule in D.70. Half the day is in nāḍikās. So the result is in breaths: at noon $`5{,}400 \cdot h / 15 = 360 \cdot h`$ for half a day of $`h`$ nāḍikās, and a nāḍikā has 360 breaths.
 
 ### D.70
 
