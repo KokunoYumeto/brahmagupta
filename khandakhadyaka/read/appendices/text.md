@@ -2,6 +2,18 @@
 
 [Front page](../../README.md) · [English](../english.md) · [Sanskrit](../sanskrit.md)
 
+## Earlier translations and studies
+
+This handbook has been translated into English before. Whoever wants to know what others have made of it finds their work here, and with it how this edition relates to it.
+
+- **P. C. Sengupta,** *The Khaṇḍakhādyaka, an Astronomical Treatise of Brahmagupta, Translated into English with an Introduction, Notes, Illustrations and Appendices*, University of Calcutta, 1934. The first English translation, of the handbook and of what was then known of the supplement.
+- **Bina Chatterjee,** *The Khaṇḍakhādyaka (an Astronomical Treatise) of Brahmagupta with the Commentary of Bhaṭṭotpala*, volume I, *Introduction, Translation and Mathematical Notes*, New Delhi, 1970. The handbook and the supplement as Bhaṭṭotpala has them.
+- **Peng Lü,** *The Khaṇḍakhādyaka with the Commentary of Utpala: Study, Translation, Mathematical Notes and Critical Text*, doctoral dissertation, Kyoto University, 2017, [doi:10.14989/doctor.k20597](https://doi.org/10.14989/doctor.k20597). Utpala is Bhaṭṭotpala.
+
+Ours was made without them. When it was finished, all 113 verses of the handbook and the 69 of the supplement were compared with Sengupta and Chatterjee, verse by verse (29 December 2026). The rules and the numbers agree. In three places we understand a verse or read a number differently, and the notes say so: [7.4](../../read/chapters/ch07.md#74), [S3.2](../../read/chapters/s3.md#s32), [S4.22](../../read/chapters/s4.md#s422).
+
+Of Peng Lü's dissertation we learned only from the moderators of Hexagon. Its summary and the report of its examiners, both in Japanese, are public; the dissertation itself is not. By them it gives the whole commentary of Utpala in English, a critical text of it with the beginning that David Pingree had found and with many corrections to the print of 1970, a proof of every formula, and a comparison of the constants, of the two halves of the book with each other and of the handbook with the *Dhyānagrahopadeśa*, the last chapter of our first book. Our edition does something else. It gives the verses of Brahmagupta, and those that stand in the commentary, in Sanskrit and in English for a reader of today; of the commentaries it has only single sentences, in the notes. Nothing in it comes from Lü's work. For Utpala's commentary in English, his is the one to read.
+
 ## The prints
 
 - **1941.** *Khaṇḍakhādyakam* with the commentary (*Vivaraṇa*) of Caturveda Pṛthūdakasvāmin (864), edited by Prabodh Chandra Sengupta, University of Calcutta. Chapters 1 to 8 and P.1 to P.3 follow this print.
@@ -9,7 +21,7 @@
 - **1925.** Edited by Babua Misra, with the commentary (*Vāsanābhāṣya*) of Āmarāja (about 1180), University of Calcutta. It was compared throughout chapters 1 to 8.
 - **The first book.** Where a verse stands in the *Brāhmasphuṭasiddhānta* too, the text of our edition of that book was compared.
 
-We use the old Sanskrit of these prints, and from the print of 1970 also single readings of manuscripts, named as such. The introductions, translations and explanations of the modern editors are not used.
+We use the old Sanskrit of these prints, and from the print of 1970 also single readings of manuscripts, named as such. The choice of readings, the English, and the notes are our own. Where a note names Sengupta or Chatterjee, it tells how they understand the place.
 
 ## How the text was made
 
@@ -41,4 +53,4 @@ These concern the commentaries, not the verses. We looked them up on the pages w
 
 ## Open places
 
-Eight notes are marked DOUBT: [1.10](../../read/chapters/ch01.md#110), [4.7](../../read/chapters/ch04.md#47), [5.6](../../read/chapters/ch05.md#56), [S3.3](../../read/chapters/s3.md#s33), [S4.1](../../read/chapters/s4.md#s41), [B.31](../../read/chapters/commentary.md#b31), [B.46](../../read/chapters/commentary.md#b46), [B.66](../../read/chapters/commentary.md#b66). Three readings are our own conjectures: *māna* in [B.43](../../read/chapters/commentary.md#b43), *kṣepa* in [B.61](../../read/chapters/commentary.md#b61), and the division of the words in [B.12](../../read/chapters/commentary.md#b12). The older English translations by P. C. Sengupta (1934) and B. Chatterjee (1970) were not consulted, so that this one stands on its own. A reader who compares them will find places where we differ, and we would like to hear of them.
+Eight notes are marked DOUBT: [1.10](../../read/chapters/ch01.md#110), [4.7](../../read/chapters/ch04.md#47), [5.6](../../read/chapters/ch05.md#56), [S3.3](../../read/chapters/s3.md#s33), [S4.1](../../read/chapters/s4.md#s41), [B.31](../../read/chapters/commentary.md#b31), [B.46](../../read/chapters/commentary.md#b46), [B.66](../../read/chapters/commentary.md#b66). Three readings are our own conjectures: *māna* in [B.43](../../read/chapters/commentary.md#b43), *kṣepa* in [B.61](../../read/chapters/commentary.md#b61), and the division of the words in [B.12](../../read/chapters/commentary.md#b12). A reader who finds other places where the older translations understand more than we do is asked to tell us.

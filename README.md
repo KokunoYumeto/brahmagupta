@@ -2,15 +2,17 @@
 
 Brahmagupta, the son of Jiṣṇu, wrote the *Brāhmasphuṭasiddhānta* in 628, when he was thirty. It sets out his own astronomy and his mathematics in full, with the rules for zero and negative numbers, cyclic quadrilaterals and indeterminate equations. The *Khaṇḍakhādyaka*, 37 years later, is a handbook of short rules for daily use. Here are both, with a new English translation, notes, and all data and programs.
 
+**Earlier translations.** Others translated parts of the first book before us: H. T. Colebrooke chapters 12 and 18 (1817), Setsuro Ikeyama chapter 21 with the commentary of Pṛthūdaka (2003), V. D. Heroor and D. K. Rana chapter 12 (2014), and others. The second book was translated whole by P. C. Sengupta (1934), Bina Chatterjee (1970), and Peng Lü (2017, with the commentary of Bhaṭṭotpala). On 29 December 2026 this edition was compared, verse by verse, with those of them that we could read, and the first book also with the Sanskrit commentary of Sudhākara Dvivedin (1902). Where they had understood a verse better, ours was changed. What each of them did, what we could not reach, and what we changed: [first book](method/APPENDIX.md#4-what-went-wrong-plainly) and its [Appendix 6](book/brahmagupta_sanskrit_english.pdf), [second book](khandakhadyaka/read/appendices/text.md), [all changes](translation/changes_20261229.tsv). On the same day 13 fresh readers (Claude Opus 5.6 at effort high) compared all 1,099 verses with the Sanskrit commentary of Dvivedin and found all 52 mistakes that had been put into their copies; what they reported, and the comparison with Colebrooke, Ikeyama, and Sarma, was decided by Claude Opus 5.6 (at effort max).
+
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub) (EPUB, 0.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
 | | PDF | In the browser |
 | --- | --- | --- |
-| **Both books in one volume** | [Sanskrit and English](book/brahmagupta_two_books.pdf) (383 pp., 4.4 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_two_books.pdf)) | |
-| **First book · ब्राह्मस्फुटसिद्धान्तः** *Brāhmasphuṭasiddhānta*, 628 CE. 24 chapters and the appended *Dhyānagrahopadeśa*, 1,099 verses | [Sanskrit and English, with 1,341 notes and appendices](book/brahmagupta_sanskrit_english.pdf) (298 pp., 3.3 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))<br>[English](book/brahmagupta_english.pdf) (90 pp., 0.7 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))<br>[संस्कृतमूलपाठः](book/brahmagupta_sanskrit.pdf) (65 pp., 0.6 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit.pdf)) | [English](read/english.md)<br>[संस्कृतमूलपाठः](read/sanskrit.md)<br>[Chapter by chapter, with notes](#read-by-chapter-sanskrit--english--notes-together) |
-| **Second book · खण्डखाद्यकम्** *Khaṇḍakhādyaka*, 665 CE. Handbook, supplement, and the verses in Bhaṭṭotpala's commentary, 248 verses | [Sanskrit and English, with 375 notes and appendices](book/khandakhadyaka_sanskrit_english.pdf) (84 pp., 1.1 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/khandakhadyaka_sanskrit_english.pdf)) | [Front page](khandakhadyaka/README.md)<br>[English](khandakhadyaka/read/english.md)<br>[संस्कृतमूलपाठः](khandakhadyaka/read/sanskrit.md) |
+| **Both books in one volume** | [Sanskrit and English](book/brahmagupta_two_books.pdf) (391 pp., 4.5 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_two_books.pdf)) | |
+| **First book · ब्राह्मस्फुटसिद्धान्तः** *Brāhmasphuṭasiddhānta*, 628 CE. 24 chapters and the appended *Dhyānagrahopadeśa*, 1,099 verses | [Sanskrit and English, with 1,390 notes and appendices](book/brahmagupta_sanskrit_english.pdf) (305 pp., 3.4 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))<br>[English](book/brahmagupta_english.pdf) (92 pp., 0.8 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))<br>[संस्कृतमूलपाठः](book/brahmagupta_sanskrit.pdf) (65 pp., 0.6 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit.pdf)) | [English](read/english.md)<br>[संस्कृतमूलपाठः](read/sanskrit.md)<br>[Chapter by chapter, with notes](#read-by-chapter-sanskrit--english--notes-together) |
+| **Second book · खण्डखाद्यकम्** *Khaṇḍakhādyaka*, 665 CE. Handbook, supplement, and the verses in Bhaṭṭotpala's commentary, 248 verses | [Sanskrit and English, with 376 notes and appendices](book/khandakhadyaka_sanskrit_english.pdf) (85 pp., 1.1 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/khandakhadyaka_sanskrit_english.pdf)) | [Front page](khandakhadyaka/README.md)<br>[English](khandakhadyaka/read/english.md)<br>[संस्कृतमूलपाठः](khandakhadyaka/read/sanskrit.md) |
 
-The first book is also on Hexagon: [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900). A version with both books in one volume is under review there since 29 December 2026; some words and notes here are newer. The rest of this page is about the first book. The second has [a page of its own](khandakhadyaka/README.md).
+The first book is also on Hexagon: [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900). A version with both books in one volume is in preparation there; the text here is the newer one. The rest of this page is about the first book. The second has [a page of its own](khandakhadyaka/README.md).
 
 ---
 
@@ -61,8 +63,8 @@ The first book is also on Hexagon: [`hexagon:2612.07900`](https://hexagonmath.or
 
 **संस्कृतविवरणम् —** अस्मिन् कोषे जिष्णुसुतब्रह्मगुप्तविरचितस्य *ब्राह्मस्फुटसिद्धान्तस्य* (चतुर्विंशतिरध्यायाः ध्यानग्रहोपदेशश्च, १,०९९ पद्यानि) कृत्रिममेधया प्रतिलिखितः संपादितश्च संस्कृतमूलपाठः (`text/`, `read/sanskrit.md`, `book/brahmagupta_sanskrit.pdf`), संपूर्णः आङ्ग्लानुवादः (`translation/`, `read/english.md`, `book/brahmagupta_english.pdf`), सटीकं द्विभाषिकं पुस्तकं च (`book/brahmagupta_sanskrit_english.pdf`) समाविष्टानि सन्ति। संस्कृतपाठः सुधाकरद्विवेदिना संपादितात् काशीमुद्रणात् (१९०१–१९०२ ई॰) प्रतिलिपिं कृत्वा संवत् १५५४ (१४९७ ई॰) हस्तलेखेन १९६६ ई॰ मुद्रणेन च सह तुलयित्वा संपादितः। सर्वे ४०१ पदनिर्णयाः `text/edit.tsv` सञ्चिकायाम्, ३० पद्यनिर्णयाश्च `text/recast.tsv` सञ्चिकायाम् अङ्किताः सन्ति।
 
-1. **AI-transcribed and collated Sanskrit text (`text/`):** **1,099 verses** across all 24 chapters and the appended *Dhyānagrahopadeśa* after Sudhākara Dvivedin's 1902 Benares print, collated against a 1497 CE Devanāgarī manuscript and the 1966 New Delhi edition (**1,090** in clean Sanskrit meter, **5** by classical prosodic licence, **4** out of meter where no better reading is attested), together with the complete reversible decision logs ([`text/edit.tsv`](text/edit.tsv), **401** word edits including `12.16`, `16.31`, and all six Chapter 20 readings; [`text/recast.tsv`](text/recast.tsv), **30** whole-verse recasts; and [`text/ch20_proposals.tsv`](text/ch20_proposals.tsv), archiving the six applied Chapter 20 proposals).
-2. **Complete English translation and glossaries (`translation/`):** All **1,099 verses** in 39 raw parts ([`translation/parts/`](translation/parts/)), produced in two independent passes (translator + fresh second reader, Google Gemini 4 Neon at extra high effort) with **1,341** structured notes (**777** term, **517** math, **33** open doubts, **14** slips), the words of his world with their witnesses ([`old_readers.tsv`](translation/old_readers.tsv), 118 quotations from Brahmagupta, his commentators, and old Sanskrit books, each with its English), aligned terminology ([`glossary.txt`](translation/glossary.txt), [`words.tsv`](translation/words.tsv)), and 8 verbatim excerpts from H. T. Colebrooke's 1817 translation ([`older_english.tsv`](translation/older_english.tsv)).
+1. **AI-transcribed and collated Sanskrit text (`text/`):** **1,099 verses** across all 24 chapters and the appended *Dhyānagrahopadeśa* after Sudhākara Dvivedin's 1902 Benares print, collated against a 1497 CE Devanāgarī manuscript and the 1966 New Delhi edition (**1,091** in clean Sanskrit meter, **4** by classical prosodic license, **4** out of meter where no better reading is attested), together with the complete reversible decision logs ([`text/edit.tsv`](text/edit.tsv), **408** word edits including `12.16`, `16.31`, and all six Chapter 20 readings; [`text/recast.tsv`](text/recast.tsv), **30** whole-verse recasts; and [`text/ch20_proposals.tsv`](text/ch20_proposals.tsv), archiving the six applied Chapter 20 proposals).
+2. **Complete English translation and glossaries (`translation/`):** All **1,099 verses** in 39 raw parts ([`translation/parts/`](translation/parts/)), produced in two independent passes (translator + fresh second reader, Google Gemini 4 Neon at extra high effort) with **1,390** structured notes (**804** term, **540** math, **32** open doubts, **14** slips), the words of his world with their witnesses ([`old_readers.tsv`](translation/old_readers.tsv), 118 quotations from Brahmagupta, his commentators, and old Sanskrit books, each with its English), aligned terminology ([`glossary.txt`](translation/glossary.txt), [`words.tsv`](translation/words.tsv)), and 8 verbatim excerpts from H. T. Colebrooke's 1817 translation ([`older_english.tsv`](translation/older_english.tsv)).
 3. **Chapter 20 blind restoration and comparison (`ch20/`):** A blind restoration of Chapter 20 (*Chandaścityuttarādhyāya*) hashed and frozen in our local log (`SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888`, 25 December 2026, 05:08:36 UTC) prior to opening Clemency Montelle's ICM 2026 paper ("Counting on the Past: The Birth of Combinatorics in Classical India", *Proc. ICM 2026*, Vol. 7, pp. 609–625, [doi:10.1137/25M180634X](https://doi.org/10.1137/25M180634X), CC BY 4.0) on the 2024 rediscovery of the Adyar Library Malayalam manuscript with two medieval commentaries (by Aditya Kolachana, Clemency Montelle, Kim Plofker, and K. Ramasubramanian, with B. Balaji and Abhijith Sreekumar), followed by a verse-by-verse comparison ([`ch20/COMPARISON.md`](ch20/COMPARISON.md)) and appendix ([`ch20/APPENDIX.md`](ch20/APPENDIX.md)).
 4. **Reproducible transcription/collation workflow and standalone Python tools (`method/`, `tools/`):** Python 3 standard-library-only tools (zero external dependencies, zero hard-coded paths) for multi-witness alignment, deterministic Sanskrit meter checking, trap-calibrated manuscript reading, and single-occurrence reversible edit application.
 
@@ -72,33 +74,34 @@ The first book is also on Hexagon: [`hexagon:2612.07900`](https://hexagonmath.or
 
 ```text
 book/
-  brahmagupta_two_books.pdf         Both books in one volume (383 pp.)
-  brahmagupta_sanskrit_english.pdf  Three-part PDF (298 pp.: Part I English, Part II Sanskrit+English+1,341 notes, Part III 6 appendices)
-  brahmagupta_english.pdf           English translation PDF (90 pp.: English, cited glossary, Colebrooke comparison)
+  brahmagupta_two_books.pdf         Both books in one volume (391 pp.)
+  brahmagupta_sanskrit_english.pdf  Three-part PDF (305 pp.: Part I English, Part II Sanskrit+English+1,390 notes, Part III 6 appendices)
+  brahmagupta_english.pdf           English translation PDF (92 pp.: English, cited glossary, Colebrooke comparison)
   brahmagupta_sanskrit.pdf          संस्कृतमूलपाठः · Devanāgarī Sanskrit reading PDF (65 pp.)
-  khandakhadyaka_sanskrit_english.pdf  The second book (84 pp.)
+  khandakhadyaka_sanskrit_english.pdf  The second book (85 pp.)
 
 khandakhadyaka/       The second book: reading pages, text, translation, notes, method and programs (own README)
 
 read/
   english.md          Complete English translation (24 chapters and the appended Dhyānagrahopadeśa, 1,099 verses)
   sanskrit.md         संस्कृतमूलपाठः · Complete AI-transcribed and collated Devanāgarī Sanskrit text (1,099 verses)
-  chapters/           25 bilingual chapter pages (ch01.md .. ch24.md, chD.md) with all 1,341 notes
+  chapters/           25 bilingual chapter pages (ch01.md .. ch24.md, chD.md) with all 1,390 notes
 
 text/
   text.json           AI-transcribed and collated Sanskrit text (1,099 verses, with embedded provenance)
-  edit.tsv            401 reversible word/phrase decisions (ch, no, old, new, whence, note; page numbers there are the pictures of the scan)
+  edit.tsv            408 reversible word/phrase decisions (ch, no, old, new, whence, note; page numbers there are the pictures of the scan)
   recast.tsv          30 whole-verse replacements and insertions
   chapters.tsv        Chapter index (24 chapters and D: number, Sanskrit name, English name, contents)
   ch20_proposals.tsv  6 Chapter 20 improvements from the blind study (all 6 applied in edit.tsv)
 
 translation/
-  parts/              39 translated parts (bg_01_ch1p1.txt .. bg_39_chDp2.txt, 1,099 verses + 1,341 notes)
+  parts/              39 translated parts (bg_01_ch1p1.txt .. bg_39_chDp2.txt, 1,099 verses + 1,390 notes)
   glossary.txt        Aligned Sanskrit-to-English technical vocabulary
-  glossary_cited.tsv  Glossary with its sources (80 rows, each with its places in the book)
+  glossary_cited.tsv  Glossary with its sources (87 rows, each with its places in the book)
   old_readers.tsv     The words of his world: 118 Sanskrit quotations with their English, in 33 groups
   older_english.tsv   8 verbatim comparison excerpts from H. T. Colebrooke (1817)
-  words.tsv           78 term groups and how often each stands in the verses
+  changes_20261229.tsv  every change made after the reading beside Dvivedin, Colebrooke, Ikeyama, and Sarma: place, what, old, new
+  words.tsv           85 term groups and how often each stands in the verses
 
 ch20/
   RESTORED.md         Frozen blind restoration of Chapter 20 (unchanged since 05:08:36 UTC)
@@ -110,6 +113,7 @@ ch20/
 method/
   APPENDIX.md         "Transcription, Collation, and Open Doubts" (for general readers)
   WORKFLOW.md         Step-by-step manual & prompt templates for restoring another text
+  reading-beside-dvivedin/  How the whole book was compared with the commentary of 1902: request to the 13 readers, the 52 planted mistakes, what they reported
 
 tools/
   check_metre.py      Deterministic Devanāgarī -> IAST converter and āryā-family meter checker
@@ -130,7 +134,7 @@ All programs use Python 3's standard library only:
 python tools/test_tools.py
 
 # 2. Check Sanskrit meter across all 1,099 verses of text/text.json
-#    (expects 1,090 clean, 5 classical licence, 4 out of metre: 8.4, D.31, D.60a, D.71;
+#    (expects 1,091 clean, 4 classical license, 4 out of metre: 8.4, D.31, D.60a, D.71;
 #     exits with status code 1 because those 4 known verses remain out of metre)
 python tools/check_metre.py text/text.json
 

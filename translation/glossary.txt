@@ -74,7 +74,7 @@ akṣa, pala; lamba, avalambaka, lambaka; akṣajyā; lambajyā -> geographical 
 viṣuvat, viṣuva; viṣuvacchāyā, palabhā -> equinox; equinoctial shadow   (the noon shadow of the gnomon at the equinox)
 ayana; ayanānta -> half of the year, solstice; solstice
 svāhorātra, dyujyā; kṣitijyā; cara, caradala -> day circle, day radius; Earth Sine; ascensional difference
-unmaṇḍala; kṣitija; samamaṇḍala; yāmyottara; khamadhya -> six o'clock circle; horizon; prime vertical; meridian; zenith
+unmaṇḍala; kṣitija; samamaṇḍala; yāmyottara; khamadhya -> six o'clock circle; horizon; prime vertical; meridian; the middle of the sky   (on the meridian, at midday)
 laṅkā; ujjayinī, avantī; deśāntara; rekhā -> Laṅkā; Ujjayinī; difference of longitude; prime meridian
 udaya; asta, astamaya; lagna, vilagna; asta-lagna -> rising; setting; ascendant   (the point of the ecliptic that is rising); descendant
 rāśyudaya; carakhaṇḍa -> rising time of a sign; part of the ascensional difference
@@ -103,3 +103,11 @@ praśna; uttara; uddeśaka; upapatti, vāsanā; karaṇasūtra -> problem, quest
 dūṣaṇa; mithyājñāna; asat; doṣa -> fault; false knowledge; wrong; mistake
 āryā; adhyāya, adhikāra -> āryā verse; chapter
 Āryabhaṭa; Romaka; Paulika, Pauliśa; Vāsiṣṭha; Sūryasiddhānta; Śrīṣeṇa; Viṣṇucandra; Lāṭa; Vijayanandin; Pradyumna; Varāhamihira; Vyāghramukha; Jiṣṇu; Bhillamāla; Brahmā; Mahādeva; Rāhu; Svarbhānu; Meru -> names as they stand
+# --- settled on 29 December 2026, from the reading beside Dvivedin's commentary and Colebrooke
+bheda (of an eclipse) -> feature   (Dvivedin (pp. 72-73) understands points in which the two eclipses differ)
+tatkrānti; svakrāntijyā -> that declination; its own Sine of the declination   (without the latitude; with it)
+dṛgnatijīvā; in Āryabhaṭa dṛggatijīvā -> Sine of the sight-depression   (in Brahmagupta's own chapters dṛggati is something else (5.4))
+sūcī; pāṭa, pāta (in figures) -> needle; intersection   (the triangle made by the prolonged flanks; where a prolonged flank meets a perpendicular)
+mukhatalatulyabhujaikya; ekāgra; samarajju -> product of the length of a part and its depth; whole length; even rope, the mean depth   (Bhāskara II divides the sum of several measurements by their number)
+sakala; vikala; vikalavarga -> whole number; fraction in sixtieths; square of the fraction
+cīrī; guṭaka, guḍaka, guṭikā -> strip of cloth; bead   (Sarma: knots tied in the strip)

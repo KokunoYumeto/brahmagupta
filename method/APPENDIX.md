@@ -55,7 +55,7 @@ Both scan cleanly. Brahmagupta's own Sine table (`2.2`–`2.5`, $R = 3270$) give
 | 1966 print | `शीघ्रफलं भोग्यजीवागुणिता माघजीवया विभजेत्` | Preserves feminine `jīvā` and `guṇitām` (with slip `māgha` for `ādya`). |
 | Restored (from 1497 MS; MS ends `भजेत्`) | `शीघ्रफलभोग्यजीवासङ्गुणितामाद्यजीवया विभजेत्` | Feminine `saṅguṇitām` agrees with daily motion (`bhukti`, `2.42`), matches Dvivedin's commentary (p. 40), and gives the exact derivative. |
 
-The translator's objection on `2.43` triggered the check that uncovered 462 unweighed manuscript readings.
+The translator's objection on `2.43` triggered the check that uncovered 462 unweighed manuscript readings. Setsuro Ikeyama had restored the same text long before, in 2003, from five manuscripts with Pṛthūdaka's commentary (*SCIAMVS* 4, pp. 233–252); we learned of his article on 29 December 2026.
 
 ### 3. A typing slip caught against the page scan (`5.3`)
 
@@ -96,17 +96,19 @@ The translator's objection on `2.43` triggered the check that uncovered 462 unwe
 5. **Terminology alignment flattened a metaphor:** unifying English terms across 39 parts accidentally turned *jyotiścakra*, *bhacakra*, and *uḍucakra* ("wheel of lights", "wheel of the stars") into "circle". Sample review by Claude Opus 5.6 (at effort max) caught the drift and restored "wheel" everywhere the wheel image was meant.
 6. **Four verses still break meter:** `8.4` (`29 + 27` in all three witnesses) and `D.31`, `D.60a` (`30 + 26`), `D.71` (Chapter D lacks the 1497 manuscript). We did not invent conjectures to force them.
 7. **Blind-test errors in Chapter 20:** against Montelle's 2026 summary of the Adyar commentaries, our blind restoration missed `20.9` (*uddiṣṭa*, grouped with *naṣṭa*) and mis-grouped `20.7` under *naṣṭa* in the summary section of `RESTORED.md`.
+8. **Dvivedin's commentary was not read from beginning to end until 29 December 2026.** Thirteen fresh readers (Claude Opus 5.6 at effort high) then compared every verse with it; 52 planted mistakes were all found. In a number of verses he, or Pṛthūdaka whom he quotes, had understood what we had not, among them `3.47`, `7.1`, `11.27`, `11.57`, `12.32`, `12.44`, `12.62`, `15.29`, `17.9`, `18.16`, `18.17`, `18.56`, and `18.75`. The English of 75 verses was changed, 187 notes were added or changed, and 7 readings of the text.
+9. **Earlier translations and studies were looked for too late.** Colebrooke (1817) had been used only for eight passages, and Ikeyama (2003), Sarma (1987), and Peng Lü (2017) were not known to us. They were read or named only after the moderators of Hexagon had pointed to Lü's dissertation; Appendix 6 lists them.
 
 ---
 
 ## 5. What Stays Open
 
-Across all 1,099 translated verses, **33** places remain marked as open `doubt` notes in the 39 translation files:
+Across all 1,099 translated verses, **32** places remain marked as open `doubt` notes in the 39 translation files:
 
 - **Missing witnesses or corruption across all witnesses (7):** `6.9`, `6.10` (absent in 1497 MS), `10.45`, `16.12`, `18.18` (1902 only), `D.9` (*gīti* meter and uncertain constant, no MS), `D.60a` (corrupt 26-mora second half in 1966, absent in 1902 and MS).
 - **Chapter 20 prosody rules lacking published commentary (6):** `20.1`, `20.3`, `20.6`, `20.7`, `20.10`, `20.11` (see the Chapter 20 appendix).
-- **Rare or unexplained ancient technical terms (4):** `12.32` (*sapāṭā*), `12.49` (*avidāru*), `16.34` and `16.42` (*trapuvarta*).
+- **Rare or unexplained ancient technical terms (4):** `12.32` (*sapāṭā*), `12.49` (*vidāru*), `16.34` and `16.42` (*trapuvarta*).
 - **Compressed syntax or omitted words (10):** `1.60` (unstated *bīja* sign), `10.16`, `10.27`, `16.7` (*parilikhyāikyam*), `22.12`, `22.13`, `22.14`, `22.42`, `24.9`, `24.11`.
-- **Anomalous grammar, meter, or wording in all witnesses (6):** `9.8` (*upagīti*), `18.8b` (neuter *ghātam*), `18.16`, `22.18` (*upagīti* vs. rubbed MS line), `22.38` (*gṛhāntarakam*), `22.47` (unclear referent of *anyaḥ*).
+- **Anomalous grammar, meter, or wording in all witnesses (5):** `9.8` (the last words), `18.8b` (neuter *ghātam*), `22.18` (*upagīti* vs. rubbed MS line), `22.38` (*gṛhāntarakam*), `22.47` (unclear referent of *anyaḥ*).
 
 Every open verse stays marked rather than smoothed over. Readers who know Sanskrit, Indian astronomy, or prosody—especially anyone with access to other manuscripts or commentaries—are invited to inspect the edit logs and submit corrections on GitHub.

@@ -61,6 +61,6 @@ BG_15.56	math	तन्मध्यान्तरलिप्ता	the minutes
 BG_15.57	term	नृतलम्	foot of the gnomon	literally "base of the man" (nṛ = nara = gnomon), meaning the physical foot of the gnomon on the ground relative to the east-west line drawn through the shadow tip
 BG_15.57	math	कोणच्छायाकृतिदलपदविषुवच्छाययोः ... अन्तरं	square root of half the square of the shadow in an intermediate direction ... difference	at 45° azimuth the shadow's north-south component is s_k / sqrt(2) = sqrt(s_k^2 / 2); combining it with s_0 gives a_c = agrā K / R (15.50), and multiplying by (R cos φ) / K in 15.58 yields R sin δ
 BG_15.58	term	अवलम्बकेन	Sine of the colatitude	metrically shortened from avalambakajyayā
-BG_15.59	term	ब्रह्मोक्तज्ञानतन्त्रज्ञः	who knows the treatise of knowledge spoken by Brahmā	echoes 1.2 (brahmoktaṃ grahagaṇitam); Brahmā is retained as a name
+BG_15.59	term	ब्रह्मोक्तज्ञानतन्त्रज्ञः	who knows the treatise of knowledge spoken by Brahmā	echoes 1.2 (brahmoktaṃ grahagaṇitam); Brahmā is retained as a name. The print of 1902 has another second line, sa bhavaty ācāryo vai brahmoktān yo 'nyatantrajñaḥ: whoever knows other treatises and understands these subjects as Brahmā told them surely becomes a master (Dvivedin, p. 274).
 BG_15.60	term	उत्प्रेक्ष्य	should reason out	elliptic gerund (utprekṣya, metrically required for the light sixth gaṇa of the āryā second half) with understood jñeyam ("should be understood"), as Dvivedin explains
 =====END NOTES=====
