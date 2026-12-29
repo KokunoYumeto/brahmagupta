@@ -8,7 +8,7 @@ Brahmagupta, the son of Jiṣṇu, wrote the *Brāhmasphuṭasiddhānta* in 628,
 | **First book · ब्राह्मस्फुटसिद्धान्तः** *Brāhmasphuṭasiddhānta*, 628 CE. 24 chapters and the appended *Dhyānagrahopadeśa*, 1,099 verses | [Sanskrit and English, with 1,327 notes and appendices](book/brahmagupta_sanskrit_english.pdf) (294 pp., 3.3 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit_english.pdf))<br>[English](book/brahmagupta_english.pdf) (89 pp., 0.7 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_english.pdf))<br>[संस्कृतमूलपाठः](book/brahmagupta_sanskrit.pdf) (65 pp., 0.6 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_sanskrit.pdf)) | [English](read/english.md)<br>[संस्कृतमूलपाठः](read/sanskrit.md)<br>[Chapter by chapter, with notes](#read-by-chapter-sanskrit--english--notes-together) |
 | **Second book · खण्डखाद्यकम्** *Khaṇḍakhādyaka*, 665 CE. Handbook, supplement, and the verses in Bhaṭṭotpala's commentary, 248 verses | [Sanskrit and English, with 375 notes and appendices](book/khandakhadyaka_sanskrit_english.pdf) (84 pp., 1.1 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/khandakhadyaka_sanskrit_english.pdf)) | [Front page](khandakhadyaka/README.md)<br>[English](khandakhadyaka/read/english.md)<br>[संस्कृतमूलपाठः](khandakhadyaka/read/sanskrit.md) |
 
-The first book is also on Hexagon: [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900). The rest of this page is about the first book. The second has [a page of its own](khandakhadyaka/README.md).
+The first book is also on Hexagon: [`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900). A version with both books in one volume is under review there since 29 December 2026. The rest of this page is about the first book. The second has [a page of its own](khandakhadyaka/README.md).
 
 ---
 
@@ -156,6 +156,12 @@ sha256sum ch20/RESTORED.md
 - **Note on frozen `ch20/RESTORED.md`:** `ch20/RESTORED.md` is kept byte-for-byte identical to the pre-paper freeze (`SHA-256 e38f3b2e926687d20d8a471ae47e76a716dbda55b4cafed6c4b7323c26d89888`) so anyone can verify its SHA-256 digest. It therefore retains original working-folder relative filenames (`scan1902/`, `strips66/`, `ms1497/`, `scratch/ms_crops/`) referring to non-redistributed scans and detail crops; no scan images or host paths are included in this repository.
 
 ---
+
+## The word list, and an invitation to check it
+
+Each of the two books was translated with a list of its technical words: [the first](translation/glossary_cited.tsv), [the second](khandakhadyaka/read/appendices/words.md). It does not stand alone: [the Sanskrit words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/sanskrit.md) shows where the same word occurs in several of them, what each has for it, and why, where they differ. The old sentences on which the choices rest are in [`translation/old_readers.tsv`](translation/old_readers.tsv).
+
+Nobody behind these editions is an expert on the language. They were made by a person who checks whether things make sense, and by AI models that know something about the language and about the mathematics. If you know better, please tell us in an [issue](https://github.com/KokunoYumeto/brahmagupta/issues): a word that is wrong or should be chosen differently, a mistake, a better way to do this. One line is enough.
 
 ## What the Blind Test Does Not Show
 
