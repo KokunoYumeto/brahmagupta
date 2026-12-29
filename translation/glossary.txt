@@ -8,9 +8,9 @@
 # and Sudhākara Dvivedin (1902), from the commentators of the Āryabhaṭīya and the Sūryasiddhānta, and from the old word lists; where two of them explain a word
 # differently, the English contradicts neither, or the note tells both. A word stays in its original sound only when it is a name.
 # Until 28 December this edition said "the shining ones" and "the elder ones" for gods and asuras, after the origin of the words and not after their use,
-# used church words (merit, sacrifice, rites of expiation, supreme, sacred), and left yuga, kalpa, prāṇa, siddhānta, śuddhi, horā, and pāda standing in Sanskrit.
+# used words with a Christian coloring (merit, sacrifice, rites of expiation, supreme, sacred), and left yuga, kalpa, prāṇa, siddhānta, śuddhi, horā, and pāda standing in Sanskrit.
 # - sura, deva, amara: gods; they live on Meru, at the north pole (21.3). As a number word sura is 33.
-# - asura, daitya: asuras, the rivals of the gods; they live at the south pole (21.3). The word stays: English has none for them, and "demon" is a church word.
+# - asura, daitya: asuras, the rivals of the gods; they live at the south pole (21.3). The word stays: English has none for them.
 # - sura-guru: Jupiter; surāri-guru: Venus.
 # - Brahmā, ka, kamalaja: Brahmā (name). paraṃ brahma (10.64): the highest brahman, the root out of which the world comes, not the god Brahmā.
 # - Mahādeva, Meru, Mandara, Rāhu, Svarbhānu, Agastya: names. muni, where it is the star: the sage Agastya.
