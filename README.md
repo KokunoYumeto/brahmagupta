@@ -2,6 +2,8 @@
 
 Brahmagupta, the son of Jiṣṇu, wrote the *Brāhmasphuṭasiddhānta* in 628, when he was thirty. It sets out his own astronomy and his mathematics in full, with the rules for zero and negative numbers, cyclic quadrilaterals and indeterminate equations. The *Khaṇḍakhādyaka*, 37 years later, is a handbook of short rules for daily use. Here are both, with a new English translation, notes, and all data and programs.
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub) (EPUB, 0.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 | | PDF | In the browser |
 | --- | --- | --- |
 | **Both books in one volume** | [Sanskrit and English](book/brahmagupta_two_books.pdf) (383 pp., 4.4 MB, [download](https://raw.githubusercontent.com/KokunoYumeto/brahmagupta/main/book/brahmagupta_two_books.pdf)) | |
