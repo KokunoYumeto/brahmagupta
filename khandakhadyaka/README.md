@@ -8,7 +8,7 @@ Brahmagupta's second book, a handbook of astronomy, in Sanskrit and in English. 
 
 | | |
 | --- | --- |
-| **PDF** | [Sanskrit and English, with notes and appendices](../book/khandakhadyaka_sanskrit_english.pdf) (84 pp.) · [both books of Brahmagupta in one volume](../book/brahmagupta_two_books.pdf) (383 pp.) |
+| **PDF** | [Sanskrit and English, with notes and appendices](../book/khandakhadyaka_sanskrit_english.pdf) (88 pp.) · [both books of Brahmagupta in one volume](../book/brahmagupta_two_books.pdf) (411 pp.) |
 | **In the browser** | [Introduction](read/appendices/introduction.md) · [English translation](read/english.md) · [संस्कृतमूलपाठः (Sanskrit text)](read/sanskrit.md) |
 
 | | Title | संस्कृतनाम | What is in it | Verses |

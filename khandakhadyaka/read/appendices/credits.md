@@ -2,18 +2,18 @@
 
 [Front page](../../README.md) · [English](../english.md) · [Sanskrit](../sanskrit.md)
 
-This is an AI-made edition and translation. It was made on 27 December 2026. On 29 December some words of the English were chosen anew, together with those of the first book, after the old commentators (Claude Opus 5.6, effort max): gods for *deva*, day of Brahmā for *kalpa*, breath for *prāṇa*, ruler for *adhipa*, new or full moon for *parvan*, fingerbreadth for *aṅgula*, and some others.
+This is an AI-made edition and translation of December 2026. The words for the things of his world follow the old commentators, as in the first book (Claude Opus 5.6, effort max): gods for *deva*, day of Brahmā for *kalpa*, breath for *prāṇa*, ruler for *adhipa*, new or full moon for *parvan*, fingerbreadth for *aṅgula*.
 
 - **Typing of the prints of 1941 and 1925:** five readers, Google Gemini 4 Neon (extra high effort). Comparison of the two and first corrections: Google Gemini 4 Carbon (high effort).
 - **Typing of the verses in the print of 1970:** four readers, Claude Opus 5.6 (effort high).
 - **Translation in two passes, in twelve parts:** Claude Opus 5.6 (effort high). The translators had the Sanskrit, the page images with the old commentary, and the commentators' own explanations of the words. They calculated the rules with the examples of the commentaries. They did not see any other translation.
-- **Comparison with the earlier English translations** of P. C. Sengupta (1934) and Bina Chatterjee (1970), verse by verse, after ours was finished (29 December 2026): Claude Opus 5.6 (effort max).
+- **Comparison with the earlier English translations** of P. C. Sengupta (1934) and Bina Chatterjee (1970), verse by verse, after ours was finished: Claude Opus 5.6 (effort max).
 - **Second reading:** six readers, Claude Opus 5.6 (effort medium), who compared every verse with the Sanskrit. To see how closely they read, 47 mistakes had been put into the English. They found all 47.
 - **Final text, decisions about readings, corrections, introduction, appendices, calculations and typesetting:** Claude Opus 5.6 (effort max).
 - **First survey of the sources:** OpenAI gpt-6.3-astra (effort ultra), in Codex.
 - Generated under the coordination of Floris Alderliefste.
 
-The ancient text is in the public domain. Our text, translation, notes and programs are free for any use (CC0 1.0). Text, translation, notes, readings and programs stand at [github.com/KokunoYumeto/brahmagupta](https://github.com/KokunoYumeto/brahmagupta/tree/main/khandakhadyaka). Corrections are welcome there.
+The ancient text is in the public domain. Text, translation, notes, readings and programs stand at [github.com/KokunoYumeto/brahmagupta](https://github.com/KokunoYumeto/brahmagupta/tree/main/khandakhadyaka). Corrections are welcome there.
 
 ## What the translators were told
 

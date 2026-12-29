@@ -5,7 +5,7 @@
 [BG_8.04] In the east, make the rising ascendant equal to the ascendant, and in the west, make the ascendant equal to the setting descendant plus 6 signs. You get the elapsed and remaining ghaṭikās from the local rising times.
 [BG_8.05] When the elapsed or remaining ghaṭikās equal its own half-day, the Moon is at its midpoint, on the meridian. From the elapsed or remaining nāḍikās, or from the nāḍikās of the hour angle, find the Sine of the altitude just as you do for the Sun.
 [BG_8.06] Increase the arc of the Sine of the altitude by the minutes of half the true diameter, and take its Sine. Subtract from it the Sine of 1/15 of the minutes of the mean daily motion of the Sun or the Moon. That is the divisor.
-[BG_8.07] Multiply the Sine of the zenith distance by 12 and divide by that divisor. The quotient, in fingerbreadths and smaller parts, is the exact shadow of the Moon at the touch. Otherwise it is approximate.
+[BG_8.07] Multiply the Sine of the zenith distance by 12 and divide by that divisor. The quotient, in fingerbreadths and smaller parts, is the exact shadow of the Moon at the touch. Otherwise it is close to it.
 [BG_8.08] Find the meridian shadow of the Moon from the degrees of its true declination, just as you do for the Sun. For Mars and the other planets, work just as you do for the Moon. For the stars, do the same from their own polar longitudes.
 [BG_8.09] Whatever has not been stated here for the elapsed and remaining nāḍikās and the rest, do just as you do for the Sun. This is the eighth chapter, the Shadow of the Moon, in 9 āryā verses.
 =====END=====

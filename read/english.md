@@ -224,7 +224,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.27.** Find the true lunar day with the midday epicycles. Multiply the Sine of the hour angle at its end by the Sine of the anomaly. Multiply that product by 191 for the Sun and by 499 for the Moon, and divide by the square of the Radius.
 
-**2.28.** Or use those resulting seconds of arc iteratively. For the Sun, subtract them when its hour angle is east of midday and add them when it is west. For the Moon, do the opposite when the anomaly result is negative, and subtract them when it is positive. Then the Sun and Moon are true.
+**2.28.** Or use those resulting seconds of arc repeatedly. For the Sun, subtract them when its hour angle is east of midday and add them when it is west. For the Moon, do the opposite when the anomaly result is negative, and subtract them when it is positive. Then the Sun and Moon are true.
 
 **2.29.** Multiply the Sun's slow correction by a planet's daily motion and divide by the minutes in a revolution to get the base-difference correction, applied with the same sign as the Sun's correction. The true daily motion on the current day is the difference between the planet's true positions for the elapsed day and the coming day.
 
@@ -558,9 +558,9 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **6.6.** Multiply the intervening ghaṭikās by 6 to get the degrees of time. The Moon takes 12, and Venus, Jupiter, Mercury, Saturn, and Mars start at 9 and increase by 2 each.
 
-**6.7.** They become visible and invisible with those. As in a conjunction, divide the deficient or excess minutes by the difference or sum of the daily motions of the planet and the Sun to find the days, and iterate with instantaneous values as before.
+**6.7.** They become visible and invisible with those. As in a conjunction, divide the deficient or excess minutes by the difference or sum of the daily motions of the planet and the Sun to find the days, and do this repeatedly with the values for the moment, as before.
 
-**6.8.** Find daily rising and setting by iteration using the instantaneous planet and ascendants. For the Moon at the end of the full-moon day, use those at sunset and sunrise.
+**6.8.** Find daily rising and setting by repeated calculation, with the planet and the ascendants for the moment. For the Moon at the end of the full-moon day, use those at sunset and sunrise.
 
 **6.9.** Compute the rising and setting of the Moon with 12 degrees of time. If there is deficiency or excess, find the time for their difference as for a conjunction.
 
@@ -630,7 +630,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **8.6.** Increase the arc of the Sine of the altitude by the minutes of half the true diameter, and take its Sine. Subtract from it the Sine of 1/15 of the minutes of the mean daily motion of the Sun or the Moon. That is the divisor.
 
-**8.7.** Multiply the Sine of the zenith distance by 12 and divide by that divisor. The quotient, in fingerbreadths and smaller parts, is the exact shadow of the Moon at the touch. Otherwise it is approximate.
+**8.7.** Multiply the Sine of the zenith distance by 12 and divide by that divisor. The quotient, in fingerbreadths and smaller parts, is the exact shadow of the Moon at the touch. Otherwise it is close to it.
 
 **8.8.** Find the meridian shadow of the Moon from the degrees of its true declination, just as you do for the Sun. For Mars and the other planets, work just as you do for the Moon. For the stars, do the same from their own polar longitudes.
 
@@ -656,7 +656,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **9.9.** Or else the latitude of the Moon, Mars, Jupiter, and Saturn comes from their positions corrected by the slow correction. For Mercury and Venus, it comes from their fast apogees corrected by the reversed slow correction.
 
-**9.10.** Add each planet's own node to its corrected-mean position at equal minutes of longitude, or to the fast apogee for Mercury and Venus. Take the Sine of that sum, multiply it by the latitude, and divide by the last hypotenuse. That gives the latitude.
+**9.10.** Add each planet's own node to its true mean position at equal minutes of longitude, or to the fast apogee for Mercury and Venus. Take the Sine of that sum, multiply it by the latitude, and divide by the last hypotenuse. That gives the latitude.
 
 **9.11.** When the two latitudes are in the same direction, their difference is the distance between the two planets. When they are in opposite directions, their sum is that distance. In Āryabhaṭa and the others, this is how the conjunction of two planets at equal minutes of longitude is found.
 
@@ -676,7 +676,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **9.19.** In this way, when the distance between centers is greater than half the sum of the diameters, there is a conjunction of the two planets. When it is less, find half the duration and half the totality. Do the same in a conjunction of star-planets and stars.
 
-**9.20.** Compute the parallax in longitude iteratively just as in a solar eclipse. Correct the two instantaneous latitudes by each planet's own minutes of parallax in latitude. Take their difference when they are in the same direction, or their sum when they are in opposite directions.
+**9.20.** Compute the parallax in longitude repeatedly, just as in a solar eclipse. Correct the two instantaneous latitudes by each planet's own minutes of parallax in latitude. Take their difference when they are in the same direction, or their sum when they are in opposite directions.
 
 **9.21.** That latitude is the distance between centers, and the lower planet is the one that covers the upper one. When the distance between centers is greater than half the sum of the diameters, this conjunction is not very exact. So I now state the exact rule.
 
@@ -974,9 +974,9 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **12.3.** For two or more quantities, multiply the units by the denominator and add the numerator. The product is the product of the numerators divided by the product of the denominators.
 
-**12.4.** Once both quantities are reduced to single fractions, swap the denominator and numerator of the divisor. Multiply the dividend's denominator by the new denominator, and multiply the dividend's numerator by the new numerator. That gives the division.
+**12.4.** Once both quantities are brought to one kind, as single fractions, swap the denominator and numerator of the divisor. Multiply the dividend's denominator by the new denominator, and multiply the dividend's numerator by the new numerator. That gives the division.
 
-**12.5.** Reduce a quantity to a single fraction. Divide the square of its numerator by the square of its denominator to get the square. Divide the square root of its numerator by the square root of its denominator to get the square root.
+**12.5.** Bring a quantity to one kind, as a single fraction. Divide the square of its numerator by the square of its denominator to get the square. Divide the square root of its numerator by the square root of its denominator to get the square root.
 
 **12.6.** Set down the cube of the last digit. Starting one place after it, set down the square of the last digit multiplied by three times the next digit. Then set down the square of the next digit multiplied by the last digit and by three, and finally the cube of the next digit. Together they give the cube.
 
@@ -1000,7 +1000,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **12.16.** Divide the total gain by the sum of the investments, and multiply each investment by that quotient to get the profits. When the profits are diminished or increased by given differences, increase the total gain by them in the first case or decrease it by them in the second, and compute each result as before. Then decrease each result by its own difference in the first case, or increase it by its own difference in the second.
 
-**12.17.** Subtract 1 from the number of terms, multiply by the common difference, and add the first term to get the last term. Half the sum of the first term and the last term is the mean term. Multiply that by the number of terms to get the sum.
+**12.17.** Subtract 1 from the number of terms, multiply by the common difference, and add the first term to get the last term. Half the sum of the first term and the last term is the middle term. Multiply that by the number of terms to get the sum.
 
 **12.18.** Subtract the common difference from twice the first term, square the remainder, and add it to eight times the product of the sum and the common difference. Take the square root, subtract that same remainder, and divide by twice the common difference to get the number of terms.
 
@@ -1072,7 +1072,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **12.52.** Divide half the day by the shadow measured in gnomons plus 1. In the east that gives the elapsed part of the day, and in the west the remaining part. Divide half the day by the elapsed or remaining part of the day, and subtract 1 to get the shadow measured in gnomons.
 
-**12.53.** Multiply the distance between the foot of a lamp and the foot of a gnomon by a gnomon of chosen height. Subtract the gnomon from the height of the lamp flame, and divide that product by the remainder to get the shadow.
+**12.53.** Multiply the distance between the foot of a lamp and the foot of a gnomon by a gnomon of any chosen measure. Subtract the gnomon from the height of the lamp flame, and divide that product by the remainder to get the shadow.
 
 **12.54.** Multiply a shadow by the distance between the tips of the two shadows, and divide by the difference of the shadows to get the base. Multiply that base by the gnomon and divide by the shadow to get the height of the lamp flame.
 
@@ -1652,7 +1652,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **18.42.** The product of two like unknowns is a square, and the product of three or more is that power. A product of different kinds, the product of one color with another, is a product of unknowns. The rest is as before.
 
-**18.43.** In an equation, divide the difference of the absolute numbers, taken in reverse order, by the difference of the unknowns. That gives the unknown. From whichever side you subtract the squares and unknowns, subtract the absolute numbers from the side below it.
+**18.43.** When two sides are equal, divide the difference of the absolute numbers, taken in reverse order, by the difference of the unknowns. That gives the unknown. From whichever side you subtract the squares and unknowns, subtract the absolute numbers from the side below it.
 
 **18.44.** Multiply the absolute number by 4 times the coefficient of the square, add the square of the middle term's coefficient, take the square root, subtract the middle term's coefficient, and divide by twice the coefficient of the square. That is the middle unknown.
 
@@ -1668,7 +1668,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **18.50.** Subtract 3 from one-quarter of the remainder of intercalary months and square the result. When does that equal the remainder of intercalary months, or when does the same done to the remainder of omitted lunar days equal the remainder of omitted lunar days?
 
-**18.51.** Subtract the colors other than the first from the other side, and divide what is left there by the coefficient of the first color to get the value of the first color. Bring two such values to a common denominator crosswise, and repeat. When many colors remain, use the grinding.
+**18.51.** Subtract the colors other than the first from the other side, and divide what is left there by the coefficient of the first color to get the value of the first color. Make the denominators of two such values equal, crosswise, and repeat. When many colors remain, use the grinding.
 
 **18.52.** Whoever tells the number of days elapsed from the elapsed days plus the elapsed revolutions, or from the elapsed days plus the revolution remainder, or from the elapsed days plus the sum of those two, or from the sum of the elapsed revolutions and their remainder, knows the grinding.
 

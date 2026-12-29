@@ -11,8 +11,8 @@ The words of the text with our English, the verses where to look, and what three
 > खण्डेन मिश्रं खाद्यकं खण्डखाद्यकं भक्ष्यविशेषं भुञ्जानस्य सुखं भवति । तथेदमपि करणं गणयितुः स्वल्पेनैव गणितेन ग्रहगतिं सम्पादयतः सुखं भवति ।  
 > Food mixed with candied sugar is a khaṇḍakhādyaka, a special treat that pleases the one who eats it. In the same way this handbook pleases the calculator, who gets the motion of the planets with very little calculation. *(Pṛthūdakasvāmin, 864, on 1.1; 1941, pp. 1 and 2)*
 
-**karaṇa; siddhānta; tantra** · handbook; system of astronomy; treatise  
-A handbook starts from a recent date and gives short rules. A system starts from the beginning of a day of Brahmā (kalpa), a treatise from that of a cycle (yuga), and they give the full theory.
+**karaṇa; siddhānta; tantra** · handbook; system of astronomy; treatise · [1.1](../../read/chapters/ch01.md#11), [S1.1](../../read/chapters/s1.md#s11)  
+Pṛthūdakasvāmin calls this book a karaṇa and Bhaṭṭotpala the first book Brahmagupta’s own tantra; both sentences stand here, under khaṇḍakhādyaka and uttara. A handbook starts from a recent date and gives short rules. A system starts from the beginning of a day of Brahmā (kalpa), a treatise from that of a cycle (yuga), and they give the full theory.
 
 **uttara** · supplement · [S1.1](../../read/chapters/s1.md#s11), [S3.1](../../read/chapters/s3.md#s31)
 

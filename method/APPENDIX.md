@@ -87,17 +87,17 @@ The translator's objection on `2.43` triggered the check that uncovered 462 unwe
 
 ---
 
-## 4. What Went Wrong, Plainly
+## 4. How the Text and the English Were Tested
 
-1. **462 manuscript readings sat unweighed** until the translator's question on `2.43` brought them to light; weighing them later yielded 41 improvements (`11.50`, `18.70`, etc.).
-2. **A reading was once quoted from memory:** during sample review of `1.2`, Claude Opus 5.6 (at effort max) cited `khilībhūtam` (the 1966 variant) from memory while our actual file `text.json` read `ślathībhūtam` (1902). Catching it reinforced a strict rule: always read the text file, never quote from memory.
-3. **Typing and editorial slips passed early checks:** our typing of 1902 slipped in `5.3` (`śaṅka` for `śaṅku`), `14.10` (`sve` for `khe`), and `18.47` (`tryūnam` for `dvyūnam`), and the print corruptions of `20.19` stayed in `text.json` until the 33-verse sample check by Claude Opus 5.6 (at effort max) exposed them.
-4. **An inline numeral in `16.31` originally contradicted the verse's own words:** 1902 printed `5 | 12 | 12 | 53` where the Sanskrit words state `5 | 22 | 12 | 53` (Moon's motion in 177 days, verified by calculation); flagged during audit and corrected in `edit.tsv` and `text.json`.
-5. **Terminology alignment flattened a metaphor:** unifying English terms across 39 parts accidentally turned *jyotiścakra*, *bhacakra*, and *uḍucakra* ("wheel of lights", "wheel of the stars") into "circle". Sample review by Claude Opus 5.6 (at effort max) caught the drift and restored "wheel" everywhere the wheel image was meant.
-6. **Four verses still break meter:** `8.4` (`29 + 27` in all three witnesses) and `D.31`, `D.60a` (`30 + 26`), `D.71` (Chapter D lacks the 1497 manuscript). We did not invent conjectures to force them.
-7. **Blind-test errors in Chapter 20:** against Montelle's 2026 summary of the Adyar commentaries, our blind restoration missed `20.9` (*uddiṣṭa*, grouped with *naṣṭa*) and mis-grouped `20.7` under *naṣṭa* in the summary section of `RESTORED.md`.
-8. **Dvivedin's commentary was not read from beginning to end until 29 December 2026.** Thirteen fresh readers (Claude Opus 5.6 at effort high) then compared every verse with it; 52 planted mistakes were all found. In a number of verses he, or Pṛthūdaka whom he quotes, had understood what we had not, among them `3.47`, `7.1`, `11.27`, `11.57`, `12.32`, `12.44`, `12.62`, `15.29`, `17.9`, `18.16`, `18.17`, `18.56`, and `18.75`. The English of 75 verses was changed, 187 notes were added or changed, and 7 readings of the text.
-9. **Earlier translations and studies were looked for too late.** Colebrooke (1817) had been used only for eight passages, and Ikeyama (2003), Sarma (1987), and Peng Lü (2017) were not known to us. They were read or named only after the moderators of Hexagon had pointed to Lü's dissertation; Appendix 6 lists them.
+1. **Meter:** 1,091 of the 1,099 verses scan, 4 by the usual licenses. Four do not: `8.4` (`29 + 27` in all three witnesses), `D.31` and `D.60a` (`30 + 26`), and `D.71` (Chapter D is not in the manuscript of 1497). No conjecture was made to force them.
+2. **Readings:** 462 readings of the manuscript and of the edition of 1966 were weighed one by one. 408 words and 30 verses differ from the print of 1902, each with its source in `text/edit.tsv` and `text/recast.tsv`. Numerals printed beside the words were calculated: in `16.31` the print has `5 | 12 | 12 | 53`, the words say `5 | 22 | 12 | 53`, and the Moon's motion in 177 days bears out the words.
+3. **The manuscript:** four readers compared the text with the photographs. 40 words had been changed in their copies beforehand to test them; they found all 39 that the manuscript contains.
+4. **The English beside the Sanskrit commentary:** thirteen readers compared all 1,099 verses with Dvivedin's commentary of 1902. 52 mistakes had been put into their copies; they found all 52. Where he, or Pṛthūdaka whom he quotes, explains more than the words of the verse alone, this edition follows them, for example in `3.47`, `7.1`, `11.27`, `11.57`, `12.32`, `12.44`, `12.62`, `15.29`, `17.9`, `18.16`, `18.17`, `18.56`, and `18.75`.
+5. **Chapter 20 without a commentary:** its rules on meter were restored from the witnesses alone, before C. Montelle's report of 2026 on the commentaries of the Adyar manuscript was opened. 16 rules agree with that report and 3 in part. One was missed, `20.9` (*uddiṣṭa*, which had been taken together with *naṣṭa*), and in the summary `20.7` stood under *naṣṭa* too. The Chapter 20 appendix tells it in full.
+6. **Images:** *jyotiścakra*, *bhacakra*, and *uḍucakra* are the wheel of lights and the wheel of the stars. They are kept apart from the circles of the calculation.
+7. **Earlier translations:** the last appendix lists those that were compared verse by verse, and those that were out of reach.
+
+What went wrong on the way, and when each part was done, stands in `method/HISTORY.md` in the repository.
 
 ---
 
