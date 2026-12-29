@@ -90,7 +90,7 @@ For each lunar day, add 1 to the weekday and subtract 1 nāḍikā minus 4 vinā
 East of the prime meridian of Ujjayinī, 1 nāḍikā for every 60 yojanas is positive, and west of it negative. The ascensional difference is also positive in the north and negative in the south.
 
 - **[term]** `धनं, क्षयः` → *positive, negative* — dhana (literally "wealth") = positive; kṣaya (literally "loss") = negative.
-- **[math]** `योजनषष्ट्या नाडी चरदलमपि सौम्यदक्षिणयोः` → *at 1 nāḍikā for every 60 yojanas. The ascensional difference is positive in the north and negative in the south as well.* — Both corrections apply to the lunar-day constant to refer it to local sunrise: 60 yojanas per nāḍikā corresponds to a 3,600-yojana parallel of latitude (a simplified handbook constant), and "north" and "south" refer to the Sun's northern and southern hemispheres of declination.
+- **[math]** `योजनषष्ट्या नाडी चरदलमपि सौम्यदक्षिणयोः` → *1 nāḍikā for every 60 yojanas ... The ascensional difference is also positive in the north and negative in the south.* — Both corrections apply to the lunar-day constant to refer it to local sunrise: 60 yojanas per nāḍikā corresponds to a 3,600-yojana parallel of latitude (a simplified handbook constant), and "north" and "south" refer to the Sun's northern and southern hemispheres of declination.
 
 ### D.11
 
@@ -616,7 +616,7 @@ So Brahmagupta has condensed this into 72 āryā verses, exceedingly exact, for 
 
 दुर्जनकृतघ्नशत्रुप्रतिकञ्चुककारिणे न दातव्यः । ध्यानग्रहाधिकारो जिष्णुसुतब्रह्मगुप्तकृतः ॥ ७२ ॥
 
-This chapter on the mental calculation of the planets, composed by Brahmagupta, son of Jiṣṇu, must not be given to a wicked person, an ungrateful person, an enemy, or someone who makes a travesty of it.
+This chapter on the mental calculation of the planets, composed by Brahmagupta, son of Jiṣṇu, must not be given to a bad person, an ungrateful person, an enemy, or someone who makes a travesty of it.
 
 - **[term]** `प्रतिकञ्चुककारिणे` → *someone who makes a travesty of it* — On the word see 10.67. Dvivedin (p. 449) explains pratikañcukakārin as piśuna, "slanderer," as he does in 10.67 and 16.2. The edition of 1966 (v. 73) reads śatruprabhṛtīnām ("enemies and the like") instead.
 - **[term]** `ध्यानग्रहाधिकारो` → *chapter on the mental calculation of the planets* — Dhyānagrahādhikāra is the chapter on calculating the planets in thought (dhyāna), without writing down full tables.

@@ -12,7 +12,7 @@
 # - sura, deva, amara: gods; they live on Meru, at the north pole (21.3). As a number word sura is 33.
 # - asura, daitya: asuras, the rivals of the gods; they live at the south pole (21.3). The word stays: English has none for them, and "demon" is a church word.
 # - sura-guru: Jupiter; surāri-guru: Venus.
-# - Brahmā, ka, kamalaja: Brahmā (name). paraṃ brahma (10.64): the highest brahman, the root cause of the world, not the god Brahmā.
+# - Brahmā, ka, kamalaja: Brahmā (name). paraṃ brahma (10.64): the highest brahman, the root out of which the world comes, not the god Brahmā.
 # - Mahādeva, Meru, Mandara, Rāhu, Svarbhānu, Agastya: names. muni, where it is the star: the sage Agastya.
 # - sṛj, sṛṣṭi: to bring forth, the world is first brought forth; pralaya: everything dissolves, sinks back. Never "create": the world is not made out of nothing by somebody apart from it.
 # - yuga: cycle, the four ages together ("by the word yuga the four together are meant," Pṛthūdaka on 1.8); one of the four: age, and Kṛta, Tretā, Dvāpara, Kali are names.
@@ -25,11 +25,11 @@
 # - adhipa, pati, īśa of a day, a month, a year, an hour: ruler.
 # - prāṇa, asu: breath, 4 seconds.
 # - śuddhi (1.40 to 1.58): deduction, what is to be taken off. horā (13.45): half sign; of time: hour.
-# - karman: deed, what one has done (21.2); in calculation: operation. sukṛta: the good one has done; puṇya: what does good; puṇyakāla: the time that is good for rites; dharma (14.30): what is right to do.
+# - karman: deed, what one has done (21.2); in calculation: operation. sukṛta: the good one has done; puṇya: what does good; puṇyakāla: the time that is good for rites; dharma (14.30): what does good.
 # - yajña: offering; savana: soma-pressing; homa: offering into the fire; japa: recitation; snāna: bathing; dāna: giving; sūtaka: the days of impurity after a birth or a death;
 #   prāyaścitta: a rite that puts things right; parvakriyā: rite at new and full moon; maṅgala: rite of good promise.
 # - pratikañcuka (10.67, 16.2, D.72): travesty; "a mirror image" (Someśvara), "putting it down by finding faults in it" (Parameśvara), "blame" (Dvivedin).
-# - kośa (11.45): the ordeal water. daivavid: astronomer, literally one who knows what fate brings. muni: sage.
+# - kośa (11.45): the ordeal water. daivavid: astronomer, literally one who knows what is to come, good or bad. muni: sage.
 # - pradakṣiṇa, savya: clockwise; apasavya: counterclockwise. tamas: darkness, also the Earth's shadow.
 # - gaṇaka: mathematician (12.1). kuṭṭākāra, kuṭṭaka, kuṭṭa: the grinding (the method); as a number, the multiplier that it finds (18.11 to 18.19): the grinder. aṅgula: fingerbreadth. parvan: new or full moon. śūnya, kha, ākāśa, viyat: zero. dhana, sva; ṛṇa: positive; negative. hṛdaya: heart, the radius of the circle around a figure.
 # - Note kinds: term, math (Brahmagupta's own view or an unstated condition), slip (an error of the print or the manuscript), doubt (unsettled meaning).
@@ -38,7 +38,7 @@
 siddhānta; tantra; karaṇa -> system (of astronomy); treatise; handbook
 gaṇita; graha-gaṇita -> mathematics, calculation; the calculation of the planets
 gaṇaka; gola-vid; tantra-vid -> mathematician; one who knows the sphere; one who knows the treatises
-ācārya; daivavid, sāṃvatsara -> master; astronomer   (daivavid: literally one who knows what fate brings)
+ācārya; daivavid, sāṃvatsara -> master; astronomer   (daivavid: literally one who knows what is to come, good or bad)
 sura, amara, deva; asura, daitya -> gods; asuras
 pitṛ -> ancestors   (they are on the Moon)
 muni; smṛti; śruti; saṃhitā -> sage; the remembered teachings; the Veda; collection   (original in NOTES; śruti in geometry/astronomy: hypotenuse)

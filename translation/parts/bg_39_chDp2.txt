@@ -35,7 +35,7 @@
 [BG_D.69] Multiply the midday hypotenuse by the Radius, divide by the hypotenuse, and take the arc of the result. Multiply that arc by half the day and divide by 15 to get the elapsed or remaining breaths of the day, in that order.
 [BG_D.70] Subtract the Sine differences from the Sine in order, as many as will go. Multiply the remainder by 900 and divide by the first difference that could not be subtracted. Add 900 multiplied by the number of subtracted differences to get the arc.
 [BG_D.71] So Brahmagupta has condensed this into 72 āryā verses, exceedingly exact, for establishing the lunar day, the asterism, the day, the shadow, and the like.
-[BG_D.72] This chapter on the mental calculation of the planets, composed by Brahmagupta, son of Jiṣṇu, must not be given to a wicked person, an ungrateful person, an enemy, or someone who makes a travesty of it.
+[BG_D.72] This chapter on the mental calculation of the planets, composed by Brahmagupta, son of Jiṣṇu, must not be given to a bad person, an ungrateful person, an enemy, or someone who makes a travesty of it.
 =====END=====
 =====NOTES=====
 BG_D.38	term	रदगुणिता सप्तहृता कुजस्य सौम्यस्य नगगुणा त्रिहृता	Multiply that Sine by 32 and divide by 7 to get the correction for Mars, and multiply it by 7 and divide by 3 for Mercury	Bhūtasaṃkhyā numbers: rada (teeth) = 32, naga (mountains) = 7.

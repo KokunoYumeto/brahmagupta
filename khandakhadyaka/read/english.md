@@ -32,7 +32,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 [Contents](#contents) · [Sanskrit and notes](chapters/ch01.md)
 
-**[1.1](chapters/ch01.md#11).** I bow to the ground before Mahādeva, the cause that makes the world arise, last, and dissolve. I will set out the Khaṇḍakhādyaka, which gives the same results as master Āryabhaṭa.
+**[1.1](chapters/ch01.md#11).** I bow to the ground before Mahādeva, the cause that makes the world arise, last, and sink back. I will set out the Khaṇḍakhādyaka, which gives the same results as master Āryabhaṭa.
 
 **[1.2](chapters/ch01.md#12).** For weddings, births and the like, it is mostly impossible to do the everyday work with Āryabhaṭa's treatise day after day. That is why I give this shorter account, with results equal to his.
 

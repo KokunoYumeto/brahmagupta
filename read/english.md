@@ -38,11 +38,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **Mean Motions** (*Madhyamagati*) — The revolutions in a cycle and in a day of Brahmā, the civil days elapsed, weekdays, and the mean longitudes of the Sun, Moon, and five star-planets. ([Sanskrit + notes for Chapter 1](chapters/ch01.md))
 
-**1.1.** Victory to Mahādeva, who makes the world arise, last, and dissolve. His feet shimmer in the light of the jewels on the crowns of the gods and the asuras, bowing before him.
+**1.1.** Victory to Mahādeva, who makes the world arise, last, and sink back. His feet shimmer in the light of the jewels on the crowns of the gods and the asuras, bowing before him.
 
 **1.2.** The calculation of the planets spoken by Brahmā has grown loose over a long time. Brahmagupta, the son of Jiṣṇu, states it in exact form.
 
-**1.3.** In the beginning, Brahmā brought forth the wheel of lights, fastened to the pole stars and moving clockwise, together with the planets placed at the boundary between Revatī and Aśvinī.
+**1.3.** At the start, Brahmā brought forth the wheel of lights, fastened to the pole stars and moving clockwise, together with the planets placed at the boundary between Revatī and Aśvinī.
 
 **1.4.** When the world was first brought forth, the day, month, year, cycle, and day of Brahmā began together at Laṅkā, at sunrise on Sunday, the first day of the bright half of Caitra.
 
@@ -90,7 +90,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **1.26.** In the second half of Brahmā's days, 6 Manus of the present day have elapsed, along with 27 cycles of the four ages, the 3 ages from Kṛta onward, and 3,179 years of the Kali age at the end of the Śaka.
 
-**1.26a.** Because the planets and asterisms arise at the start of Brahmā's day, which is called a kalpa, and dissolve at the end of that day, in the calculation of the planets we take the years elapsed in that day.
+**1.26a.** Because the planets and asterisms arise at the start of Brahmā's day, which is called a kalpa, and sink back at the end of that day, in the calculation of the planets we take the years elapsed in that day.
 
 **1.27.** At the end of the Śaka king, those elapsed years come to 1,972,947,179, together with the junctions of the elapsed Manus that have passed at the start, between them, and at the end.
 
@@ -948,7 +948,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **11.55.** Śrīṣeṇa, Viṣṇucandra, and the rest called the product of those cycles a great cycle. That is rough, because at the beginning of the great cycle there are visible minutes on the planets.
 
-**11.56.** In the remembered teachings it is stated that the planets and stars come into being at the beginning of a day of Brahmā, and dissolution comes at the end of the day. Because there are very many of those days in a great cycle, this great cycle is not established.
+**11.56.** In the remembered teachings it is stated that the planets and stars arise at the beginning of a day of Brahmā and sink back at the end of the day. Because there are very many of those days in a great cycle, this great cycle is not established.
 
 **11.57.** Because the planets, lunar days, half lunar days, asterisms, days, and months disagree every day, and so do eclipses, planetary conjunctions, and the rest, who would touch a foot-book even with his foot?
 
@@ -1064,7 +1064,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **12.48.** Multiply the width and length in fingerbreadths together, multiply by the number of saw-cuts, and divide by 42. That quotient is in pieces one cubit long and one fingerbreadth wide, and 96 of them make one task.
 
-**12.49.** That holds for teak and similar woods. For silk-cotton wood a task is 200, for bījaka 120, for śāla, pine, and similar woods 100, and for the seven vidāru woods 64.
+**12.49.** That holds for teak and similar woods. For silk-cotton wood a task is 200, for bījaka 120, for śāla, pine, and similar woods 100, and for all vidāru woods 64.
 
 **12.50.** The height of a grain mound is one-ninth of its circumference for bearded grain, one-tenth for coarse grain, and one-eleventh for fine grain. Multiply that height by the square of one-sixth of the circumference to get the volume.
 
@@ -1264,7 +1264,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **14.29.** Multiply half the Sun's diameter by 60 and divide by its daily motion to get a result in nāḍikās and smaller units. The Sun's crossing into a new sign begins that much before the end of the sign and ends that much after it.
 
-**14.30.** When the Sun crosses into a sign, the time that is good for rites is twice that result in nāḍikās and smaller units. In it, what is right to do, such as bathing, quiet recitation, offerings into the fire, giving, and the like, bears special fruit.
+**14.30.** When the Sun crosses into a sign, the time that is good for rites is twice that result in nāḍikās and smaller units. In it, what does good, such as bathing, quiet recitation, offerings into the fire, giving, and the like, bears special fruit.
 
 **14.31.** In the same way, find the beginning and end from the end of an asterism. For a lunar day or a half lunar day, multiply half the Moon's diameter by 60 and divide by the difference of the daily motions of the Sun and Moon, and use those ghaṭikās from its end.
 
@@ -1444,7 +1444,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **16.1.** Among all who know the treatises, the one who knows graphical projection is the master in eclipses, conjunctions of planets, and conjunctions of planets with stars. Because of this, I will explain graphical projection.
 
-**16.2.** Do not give graphical projection to the wicked, the ungrateful, enemies, those who make a travesty of it, the fallen, or fools. Whoever gives it to them loses the good he has done, and his life.
+**16.2.** Do not give graphical projection to bad people, the ungrateful, enemies, those who make a travesty of it, the fallen, or fools. Whoever gives it to them loses the good he has done, and his life.
 
 **16.3.** Give graphical projection to a devoted student of good qualities who has lived with you for a long time, or to a brother, a close friend, or a son.
 
@@ -1950,7 +1950,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **21.43.** "Svarbhānu, born of the asuras, pierced the Sun with darkness." This is a saying of the Veda. So I now tell how the Veda, the collections, and the remembered teachings agree.
 
-**21.44.** By Brahmā's gift of a boon, Rāhu covers whatever part of the Moon enters the darkness of the Earth's shadow at the end of the fifteenth lunar day of the bright half month.
+**21.44.** Because Brahmā, born of the lotus, granted him a wish, Rāhu covers whatever part of the Moon enters the darkness of the Earth's shadow at the end of the fifteenth lunar day of the bright half month.
 
 **21.45.** At the end of the month, the Moon, made of water, stands below the Sun, made of fire, and quenches its heat. Whatever part of it the Moon covers, Rāhu covers that part of the Sun.
 
@@ -2330,4 +2330,4 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **D.71.** So Brahmagupta has condensed this into 72 āryā verses, exceedingly exact, for establishing the lunar day, the asterism, the day, the shadow, and the like.
 
-**D.72.** This chapter on the mental calculation of the planets, composed by Brahmagupta, son of Jiṣṇu, must not be given to a wicked person, an ungrateful person, an enemy, or someone who makes a travesty of it.
+**D.72.** This chapter on the mental calculation of the planets, composed by Brahmagupta, son of Jiṣṇu, must not be given to a bad person, an ungrateful person, an enemy, or someone who makes a travesty of it.
