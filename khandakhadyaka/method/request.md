@@ -2,6 +2,8 @@
 
 [Front page](../README.md)
 
+This is the request as it was sent on 27 December 2026. On 29 December some words of the English were chosen anew (see [the credits](../read/appendices/credits.md)); the request stays as it was.
+
 The 248 verses were translated in twelve parts by Claude Opus 5.6 (effort high), each part in two passes by the same translator: first the whole part, then every verse once more against the Sanskrit and by calculation. Here is the complete request for the first part (verses 1.1 to 1.16). In the other parts the opening, the rules and the form of the answer were the same; the page images, the glossary in Sanskrit and the verses changed. What stood in the place of these for the ninth part, from the supplement, is given after it.
 
 ## Part 1

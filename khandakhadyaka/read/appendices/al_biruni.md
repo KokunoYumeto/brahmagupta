@@ -72,7 +72,7 @@ The latitude of Canopus is 77 in the verse, in the first book too ([10.35](../..
 
 The verse subtracts 1,121 and adds 1, al-Bīrūnī subtracts 2,201 and adds 3. The result is the same: 2,201 is three years of 360 days more, which takes 9 from the product, and 3 − 9 and 1 differ by 7.
 
-## The syzygy of an eclipse
+## The time of an eclipse
 
 **Al-Bīrūnī, II, p. 116** (Sachau’s English)
 
@@ -82,7 +82,7 @@ The verse subtracts 1,121 and adds 1, al-Bīrūnī subtracts 2,201 and adds 3. T
 
 > [B.30](../../read/chapters/commentary.md#b30) Multiply the number of days elapsed by 50 and divide by 1,296. Add 1,063 to the quotient, and add all this to the number of days elapsed. Divide by 180.
 
-> [B.31](../../read/chapters/commentary.md#b31) The quotient is the number of syzygies. Divide it by 7 and count off the remainder, beginning with Brahmā, the lotus-born. Now look at what was left over from the division by 180. That is the part that has passed, and what it lacks of 180 is the part still to come. If either of the two is less than 15, this is the syzygy for an eclipse of the Moon. If either is less than 30, it is the syzygy for an eclipse of the Sun.
+> [B.31](../../read/chapters/commentary.md#b31) The quotient is the number of eclipse times. Divide it by 7 and count off the remainder, beginning with Brahmā, the lotus-born. Now look at what was left over from the division by 180. That is the part that has passed, and what it lacks of 180 is the part still to come. If either of the two is less than 15, this is the time for an eclipse of the Moon. If either is less than 30, it is the time for an eclipse of the Sun.
 
 Al-Bīrūnī takes this rule, like the one before, from the *Khaṇḍakhādyaka* itself. Bhaṭṭotpala, sixty years earlier, says of these two verses and of the one for the ruler of the year that they are his own. So al-Bīrūnī read the handbook with Bhaṭṭotpala's additions, or with these rules from a source that both used.
 

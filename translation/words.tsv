@@ -1,12 +1,12 @@
 Sanskrit	glossary	found in 39 parts	status
-siddhānta	siddhānta	siddhānta (12); siddhāntas (1)	aligned
+siddhānta	system	system (21); systems (1)	chosen anew 29 December 2026
 tantra	treatise	treatises (38); treatise (5)	aligned
 gaṇita	mathematics, calculation	mathematics (5); calculation (26); calculations (1)	aligned
 gaṇaka	mathematician	mathematician (30); mathematicians (2)	aligned
 ācārya	master	master (7); masters (3)	aligned
 daivavid, sāṃvatsara	astronomer	astronomers (1)	aligned
-sura, deva, amara	the shining ones	shining ones (8)	aligned (0 gods/bright powers)
-asura, daitya	the elder ones	elder ones (7)	aligned (0 demons/dark powers)
+sura, deva, amara	gods	gods (8); Jupiter (32)	chosen anew 29 December 2026 (sura-guru: Jupiter)
+asura, daitya	asuras	asuras (7)	chosen anew 29 December 2026
 pitṛ	ancestors	ancestors (3)	aligned
 ṛṣi	sage	sage (3)	aligned (0 seers)
 śruti	the Veda (geometry: hypotenuse)	Veda (3); hypotenuse (107); hypotenuses (6)	aligned (context-distinct)
@@ -16,11 +16,15 @@ saura; cāndra; sāvana; nākṣatra	solar; lunar; civil; sidereal	solar (34); l
 adhimāsa	intercalary month	intercalary months (36); intercalary-month (8)	aligned
 avama, ūnarātra, kṣayāha	omitted lunar day	omitted lunar days (37); omitted-lunar-day (8); omitted lunar day (2)	aligned
 tithi	lunar day	lunar days (77); lunar day (48); lunar-day (10); tithi (1)	aligned (1.24 defines 'A tithi is a lunar day')
-parvan	syzygy, new or full moon	syzygy (4); syzygies (3); new and full moons (1)	aligned
+parvan	new or full moon	new or full moon (4); new and full moons (3); new moon (1); full moon (5)	chosen anew 29 December 2026
 pakṣa	half month	half month (10)	harmonized (17.02, 21.35: half-month -> half month)
 karaṇa (calendar)	half lunar day	half lunar days (6); half lunar day (2)	aligned
-ghaṭikā, nāḍikā; vināḍikā; prāṇa	ghaṭikā, nāḍikā; vināḍikā; prāṇa	ghaṭikās (111); ghaṭikā (13); nāḍikās (50); nāḍikā (5); vināḍikās (9); vināḍikā (4); prāṇas (59); prāṇa (2)	aligned
-yojana; hasta; aṅgula	yojana; cubit; digit	yojanas (11); cubit (1); digits (16); digit (11)	aligned
+yuga; one of the four yugas; mahāyuga	cycle; age; great cycle	cycle (63); cycles (14); age (9); ages (7); great cycle (5)	chosen anew 29 December 2026
+kalpa; manvantara; sandhi	day of Brahmā; the time of a Manu; junction	day of Brahmā (26); days of Brahmā (1); time of a Manu (3); times of a Manu (1); junction (2); junctions (2)	chosen anew 29 December 2026
+adhipa, pati, īśa (of a time)	ruler	ruler (8); rulers (4)	chosen anew 29 December 2026
+śuddhi	deduction	deduction (8)	chosen anew 29 December 2026
+ghaṭikā, nāḍikā; vināḍikā; prāṇa	ghaṭikā, nāḍikā; vināḍikā; breath	ghaṭikās (109); ghaṭikā (13); nāḍikās (47); nāḍikā (5); vināḍikās (9); vināḍikā (3); breaths (59); breath (2)	chosen anew 29 December 2026 (prāṇa)
+yojana; hasta; aṅgula	yojana; cubit; fingerbreadth	yojanas (11); cubit (1); fingerbreadths (15); fingerbreadth (6)	aṅgula chosen anew 29 December 2026
 mandocca; śīghrocca	slow apogee; fast apogee	slow apogee (23); slow apogees (12); fast apogee (35); fast apogees (7)	aligned (bare 'apogee' only when generic or Sun/Moon's sole apogee)
 manda-phala; śīghra-phala	slow correction; fast correction	slow correction (15); fast correction (10)	aligned
 kendra	anomaly	anomaly (31); anomalies (1)	aligned
@@ -36,7 +40,7 @@ akṣa; lamba, avalambaka	geographical latitude; colatitude (geometry: perpendic
 viṣuvacchāyā, palabhā	equinoctial shadow	equinoctial shadow (36)	aligned
 svāhorātra, dyujyā	day circle, day radius	day circle (7); day circles (1); day radius (17); day radii (2)	aligned
 kṣitijyā, kujyā	Earth Sine	Earth Sine (14)	aligned
-caradala, carārdha; kṣayavṛddhijyā	ascensional difference; Sine of decrease and increase	ascensional difference (49); ascensional differences (2); Sine of decrease and increase (7)	harmonized (3.29 aligned with 2.58, 3.34)
+caradala, carārdha; kṣayavṛddhijyā	ascensional difference; Sine of decrease and increase	ascensional difference (49); ascensional differences (2); Sine of decrease and increase (7)	the same everywhere since 29 December 2026
 unmaṇḍala	six o'clock circle	six o'clock circle (4)	aligned
 kṣitija; samamaṇḍala; yāmyottara; khamadhya	horizon; prime vertical; meridian; zenith	horizon (20); prime vertical (19); meridian (10); zenith (42)	aligned
 deśāntara; rekhā	difference of longitude; prime meridian	difference of longitude (12); prime meridian (6)	aligned
@@ -60,7 +64,7 @@ pramāṇa, phala, icchā	the measure, the fruit, the wish	the measure (10); the
 sthūla; sūkṣma	rough; exact	rough (10); exact (37)	aligned (12.50 sthūla = coarse grain; 8.07 āsanna = approximate)
 hṛdaya, hṛdayarajju	heart, heart-rope	heart-rope (1); heart (4)	aligned (0 circumradius/central line)
 viṣama, aviṣama (quadrilaterals)	uneven, not uneven	uneven (16); not uneven (2)	aligned (0 scalene/trapezium)
-kuṭṭaka, kuṭṭākāra	the grinder, the grinding	grinder (17); grinding (7)	aligned (0 pulverizer in body)
+kuṭṭaka, kuṭṭākāra	the grinding; as a number: the grinder	grinding (21); grinder (3)	chosen anew 29 December 2026
 dhana, sva; ṛṇa; śūnya, kha	positive; negative; zero	positive (80); negative (80); zero (22)	aligned (wealth/debt/sky in NOTES)
 varṇa	color	color (13); colors (4)	aligned (0 colours)
 madhyamāharaṇa	taking away the middle term	taking away the middle term (1)	aligned (0 elimination of the middle term)

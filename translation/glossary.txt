@@ -1,53 +1,47 @@
 # Brahmasphutasiddhanta aligned glossary (BG/tr/glossary_bg.txt)
 # Aligned Sanskrit-to-English glossary for Brahmagupta's Brāhmasphuṭasiddhānta (628 CE).
-# Built from BG/glossary.txt + old_readers.tsv (72 verbatim Sanskrit quotes, 0 not found).
-# Editorial rules:
-# - Words of religion are translated with the original Sanskrit word in NOTES (kind: term).
-# - Names of gods, authors, and places stay names (Brahmā, Mahādeva, Rāhu, Svarbhānu, Meru, Laṅkā, Ujjayinī).
-# - ṛṣi is always "sage". No colonial or church translation terms.
-# - "the bright powers" and "the dark powers" (prior coinage) are replaced by "the shining ones" and "the elder ones".
-# - Earlier colonial or church terms replaced with the author's own imagery.
-# - If a Sanskrit commentator explains one of these words otherwise, the commentator wins — flag it.
+# Built from the witnesses in old_readers.tsv.
+# Rules: a word of his world has its Sanskrit in the note (kind: term). muni is always "sage".
 
-# === PART A: Broad / culturally loaded words (Sanskrit explanations in old_readers.tsv) ===
-# - sura, deva, amara: "the shining ones" (original Sanskrit word in NOTES).
-#   Sources: Nirukta 7.15 — Roth 1852 print p. 120 (read from the page image, archive.org/details/india.history.resource.41273) reads दीपनाद्वा (dīpanād vā, "from kindling/shining") alongside dyotanād and dyusthānaḥ; GRETIL prints pīpanād (typo for dīpanād); note both!
-#   Amarakośa 1.1.13 (amarā nirjarā devāstridaśā vibudhāḥ surāḥ); in 21.3–8 those at Meru / the north pole.
-# - asura, daitya: "the elder ones" everywhere the same (original asura/daitya in NOTES).
-#   "Powers" stands in none of the sources; "elder" does (Bṛhadāraṇyaka 1.3.1 jyāyasā asurāḥ; Amarakośa 1.1.24 pūrvadevāḥ).
-#   "Rival" stays out of the text; the note at the first place may mention Amarakośa's suradviṣaḥ.
-# - tamas: "the darkness" (1.33, 4.6, 7.18) / "the shadow" or "the eclipsing darkness" (21.43–47; Amarakośa 1.3.228, Āryabhaṭīya 4.37).
-# - Rāhu, Svarbhānu: names stay names; pāta = node (of the Moon).
-# - pitṛ: ancestors (they live on the far side of the Moon; 1.25, 21.8, Manusmṛti 1.66, Āryabhaṭīya 4.17).
-# - Brahmā, kamalaja (lotus-born): Brahmā (name stays).
-# - Mahādeva: Mahādeva (name stays; 1.1, Amarakośa 1.1.72).
-# - Meru: Meru (name stays; 21.3). In 20.15 meru is the triangular/pyramidal number table (note both!).
-# - śruti: the Veda (Manusmṛti 2.10 says śrutis tu vedo vijñeyo; original in NOTES). In geometry/astronomy śruti also means hypotenuse.
-# - smṛti: the remembered teachings (original in NOTES; Manusmṛti 2.10, Amarakośa 1.6.363).
-# - saṃhitā: collection (of omens and astrology, e.g. Bṛhatsaṃhitā, Garga).
-# - karman: step / operation (in calculation); deeds, good and bad (21.2, original in NOTES).
-# - śūnya, kha, ākāśa, viyat: zero (note kha/ākāśa/viyat = sky/empty space in NOTES).
-# - dhana, sva; ṛṇa: positive; negative (note wealth/own and debt in NOTES).
-# - hṛdaya, hṛdayarajju: heart, heart-rope (radius of the circumcircle, 12.26–27).
-# - gaṇaka: mathematician (defined in 12.1).
-# - kuṭṭaka; kuṭṭākāra: the grinder; the grinding (note at first place: usually called "pulverizer" after Colebrooke 1817).
-# - siddhānta: siddhānta (a complete treatise on astronomy, 11.61, 24.3).
-# - pradakṣiṇa: "clockwise" (note: the way one walks round a shrine, with the right hand toward it).
-# - Note kinds: term, math (Brahmagupta's own view or an unstated condition, e.g. 12.21, 12.26, 12.28, 18.4, 18.34),
-#   slip (a print/manuscript error only, e.g. 834,000 in 1.8), doubt (unsettled meaning).
-# - 1.1 opening model: "Victory to Mahādeva, who makes the world arise, last, and dissolve. His feet shimmer in the light of the jewels on the crowns of the shining ones and the elder ones, bowing before him."
-#   His feet shimmer in the light of the jewels on the crowns of the shining ones and the elder ones, bowing before him."
-# - 1.2 stays "has grown loose over a long time" (ślathībhūtam in BG/text.json).
-# - ṛṣi: sage.
+# === PART A: the words of his world (witnesses with their English in old_readers.tsv) ===
+# Chosen anew on 29 December 2026 by Claude Opus 5.6 at effort max. The meaning is taken from Brahmagupta himself, from his commentators Pṛthūdaka (864)
+# and Sudhākara Dvivedin (1902), from the commentators of the Āryabhaṭīya and the Sūryasiddhānta, and from the old word lists; where two of them explain a word
+# differently, the English contradicts neither, or the note tells both. A word stays in its original sound only when it is a name.
+# Until 28 December this edition said "the shining ones" and "the elder ones" for gods and asuras, after the origin of the words and not after their use,
+# used church words (merit, sacrifice, rites of expiation, supreme, sacred), and left yuga, kalpa, prāṇa, siddhānta, śuddhi, horā, and pāda standing in Sanskrit.
+# - sura, deva, amara: gods; they live on Meru, at the north pole (21.3). As a number word sura is 33.
+# - asura, daitya: asuras, the rivals of the gods; they live at the south pole (21.3). The word stays: English has none for them, and "demon" is a church word.
+# - sura-guru: Jupiter; surāri-guru: Venus.
+# - Brahmā, ka, kamalaja: Brahmā (name). paraṃ brahma (10.64): the highest brahman, the root cause of the world, not the god Brahmā.
+# - Mahādeva, Meru, Mandara, Rāhu, Svarbhānu, Agastya: names. muni, where it is the star: the sage Agastya.
+# - sṛj, sṛṣṭi: to bring forth, the world is first brought forth; pralaya: everything dissolves, sinks back. Never "create": the world is not made out of nothing by somebody apart from it.
+# - yuga: cycle, the four ages together ("by the word yuga the four together are meant," Pṛthūdaka on 1.8); one of the four: age, and Kṛta, Tretā, Dvāpara, Kali are names.
+#   caturyuga: cycle of the four ages; mahāyuga (11.53 to 11.56): great cycle; in chapters 13 and 18 also the cycle of two or more planets. As a number word yuga is 4.
+# - kalpa: day of Brahmā (1,000 cycles). In 20.11 to 20.14 it is another word: a pattern of long and short syllables.
+# - manvantara, manu as a time: the time of a Manu; manu-sandhi: junction; sandhyā, sandhyāṃśa: the twilights of an age.
+# - pitṛ: ancestors; they are on the Moon (21.8). śruti: the Veda (in geometry: hypotenuse). smṛti: the remembered teachings. saṃhitā: collection (on omens). aṅga (11.2): limb of the Veda.
+# - siddhānta: system (of astronomy), and the book that sets it out; brāhma siddhānta: the system of Brahmā; in titles the title stays. tantra: treatise. karaṇa (as a book): handbook.
+# - pāda, pādakaraṇa (11.49, 11.57, 11.58): foot-book, the lowest kind of handbook; 11.57 plays on "foot."
+# - adhipa, pati, īśa of a day, a month, a year, an hour: ruler.
+# - prāṇa, asu: breath, 4 seconds.
+# - śuddhi (1.40 to 1.58): deduction, what is to be taken off. horā (13.45): half sign; of time: hour.
+# - karman: deed, what one has done (21.2); in calculation: operation. sukṛta: the good one has done; puṇya: what does good; puṇyakāla: the time that is good for rites; dharma (14.30): what is right to do.
+# - yajña: offering; savana: soma-pressing; homa: offering into the fire; japa: recitation; snāna: bathing; dāna: giving; sūtaka: the days of impurity after a birth or a death;
+#   prāyaścitta: a rite that puts things right; parvakriyā: rite at new and full moon; maṅgala: rite of good promise.
+# - pratikañcuka (10.67, 16.2, D.72): travesty; "a mirror image" (Someśvara), "putting it down by finding faults in it" (Parameśvara), "blame" (Dvivedin).
+# - kośa (11.45): the ordeal water. daivavid: astronomer, literally one who knows what fate brings. muni: sage.
+# - pradakṣiṇa, savya: clockwise; apasavya: counterclockwise. tamas: darkness, also the Earth's shadow.
+# - gaṇaka: mathematician (12.1). kuṭṭākāra, kuṭṭaka, kuṭṭa: the grinding (the method); as a number, the multiplier that it finds (18.11 to 18.19): the grinder. aṅgula: fingerbreadth. parvan: new or full moon. śūnya, kha, ākāśa, viyat: zero. dhana, sva; ṛṇa: positive; negative. hṛdaya: heart, the radius of the circle around a figure.
+# - Note kinds: term, math (Brahmagupta's own view or an unstated condition), slip (an error of the print or the manuscript), doubt (unsettled meaning).
 
 # === PART B: Technical terms ===
-siddhānta; tantra -> siddhānta; treatise   (siddhānta: a complete treatise on astronomy)
+siddhānta; tantra; karaṇa -> system (of astronomy); treatise; handbook
 gaṇita; graha-gaṇita -> mathematics, calculation; the calculation of the planets
 gaṇaka; gola-vid; tantra-vid -> mathematician; one who knows the sphere; one who knows the treatises
-ācārya; daivavid, sāṃvatsara -> master; astronomer
-sura, amara, deva; asura, daitya -> the shining ones; the elder ones   (original Sanskrit word in NOTES; never "gods and demons", never "powers", never "rival" in text; note at first place mentions suradviṣaḥ)
-pitṛ -> ancestors   (they live on the far side of the Moon; original in NOTES)
-ṛṣi; smṛti; śruti; saṃhitā -> sage; the remembered teachings; the Veda; collection   (original in NOTES; śruti in geometry/astronomy: hypotenuse)
+ācārya; daivavid, sāṃvatsara -> master; astronomer   (daivavid: literally one who knows what fate brings)
+sura, amara, deva; asura, daitya -> gods; asuras
+pitṛ -> ancestors   (they are on the Moon)
+muni; smṛti; śruti; saṃhitā -> sage; the remembered teachings; the Veda; collection   (original in NOTES; śruti in geometry/astronomy: hypotenuse)
 graha; tārāgraha -> planet   (Sun and Moon are planets too); star-planet   (Mars, Mercury, Jupiter, Venus, Saturn)
 kuja, bhauma, āra; budha, jña, saumya; guru, jīva, bṛhaspati; śukra, sita, bhṛgu; śani, saura, kona, arkaputra -> Mars; Mercury; Jupiter; Venus; Saturn
 arka, sūrya, ravi, bhānu, savitṛ; indu, śaśin, candra, vidhu, soma, śītāṃśu -> Sun; Moon
@@ -55,16 +49,16 @@ rāhu, svarbhānu, pāta; tamas -> Rāhu, Svarbhānu (names stay), node (of the 
 bha, nakṣatra, ṛkṣa, dhiṣṇya; aśvinī, revatī ... -> star, asterism   (one of the 27 or 28 on the path of the Moon); names as they are
 meṣa, aja; tulā; karka; makara, mṛga -> Aries; Libra; Cancer; Capricorn   (all signs with their Latin names)
 rāśi, bhavana, gṛha; aṃśa, bhāga, lava; kalā, liptā; vikalā, viliptā -> sign; degree; minute; second   (rāśi in arithmetic: quantity, heap)
-kalpa; manu; yuga; kṛta, tretā, dvāpara, kali; sandhi -> kalpa; Manu; yuga; Kṛta, Tretā, Dvāpara, Kali; twilight
+kalpa; manvantara; yuga; kṛta, tretā, dvāpara, kali; sandhi; sandhyā -> day of Brahmā; the time of a Manu; cycle, and age for one of its four parts; Kṛta, Tretā, Dvāpara, Kali; junction; twilight
 bhagaṇa, parivarta, paryaya -> revolution
 ahargaṇa, dyugaṇa, dinagaṇa -> number of days elapsed
 saura; cāndra; sāvana; nākṣatra, ārkṣa -> solar; lunar; civil; sidereal
 adhimāsa, adhika; avama, ūnarātra, kṣayāha -> intercalary month; omitted lunar day
 tithi -> lunar day   (a thirtieth of the month from new moon to new moon)
-parvan; śukla, sita; kṛṣṇa, asita; pakṣa -> syzygy, new or full moon; bright; dark; half month
+parvan; śukla, sita; kṛṣṇa, asita; pakṣa -> new or full moon; bright; dark; half month
 karaṇa; yoga, vyatipāta, vaidhṛta -> half lunar day   (one of the eleven karaṇas); yoga, vyatipāta, vaidhṛta
-ghaṭikā, nāḍī, nāḍikā; vināḍī, vighaṭikā, pala; prāṇa, asu; muhūrta -> ghaṭikā, nāḍikā   (a 60th of a day); vināḍikā   (a 60th of it); prāṇa   (a sixth of that, the time of one breath); muhūrta
-yojana; krośa; hasta, kara; aṅgula -> yojana; krośa; cubit; digit
+ghaṭikā, nāḍī, nāḍikā; vināḍī, vighaṭikā, pala; prāṇa, asu; muhūrta -> ghaṭikā, nāḍikā   (a 60th of a day); vināḍikā   (a 60th of it); breath   (a sixth of that, 4 seconds); muhūrta
+yojana; krośa; hasta, kara; aṅgula -> yojana; krośa; cubit; fingerbreadth
 madhya, madhyama; sphuṭa, spaṣṭa -> mean; true   (of a planet), correct, exact   (of a rule or a value)
 manda; śīghra; manda-phala, śīghra-phala -> slow; fast; slow correction, fast correction
 mandocca, ucca; śīghrocca, śīghra (as a point) -> slow apogee; fast apogee   ("conjunction" is reserved exclusively for yuti, the meeting of two planets)
@@ -101,7 +95,7 @@ cheda, hara; aṃśa; bhinna; jāti; rūpa -> denominator, divisor; numerator, p
 trairāśika; vyasta-trairāśika; pramāṇa, phala, icchā; bhāṇḍapratibhāṇḍa -> rule of three; inverse rule of three; the measure, the fruit, the wish; barter
 miśraka; śreḍhī; ādi, mukha; caya, uttara; gaccha, pada; kṣetra; khāta; citi; krākacika; rāśi; chāyā -> mixture; series; first term; common difference; number of terms; figure; excavation; stack; saw; mound of grain; shadow   (the eight procedures)
 sthūla; sūkṣma; hṛdaya, hṛdayarajju; karṇa (in figures); avalambaka; śara; jīvā (in figures); viṣama, aviṣama -> rough; exact; heart, heart-rope   (radius of the circumcircle; the rope is that of the altar builders); diagonal; perpendicular; arrow; chord; uneven, not uneven   (of quadrilaterals; never "scalene/non-scalene")
-kuṭṭaka, kuṭṭākāra; agra, śeṣa; adhikāgra, ūnāgra -> the grinder, the grinding   (note at first place: usually called "pulverizer" after Colebrooke 1817; also his name for algebra as a whole); remainder; the greater remainder, the smaller remainder
+kuṭṭaka, kuṭṭākāra; agra, śeṣa; adhikāgra, ūnāgra -> the grinding, and as a number (18.11 to 18.19) the grinder   (note at first place: usually called "pulverizer" after Colebrooke 1817; also his name for algebra as a whole); remainder; the greater remainder, the smaller remainder
 dhana, sva; ṛṇa; śūnya, kha, ākāśa, viyat -> positive; negative; zero   (originals wealth/own, debt, sky/empty space in NOTES)
 avyakta, yāvattāvat, varṇa; ekavarṇa-samīkaraṇa; madhyamāharaṇa; bhāvita -> unknown, color   (keep "color" in text, e.g. "equations in one color", with note at first place that he names unknowns by colors); equation in one color; taking away the middle term; product of unknowns
 vargaprakṛti; prakṛti, guṇaka; kaniṣṭha, ādya; jyeṣṭha, antya; kṣepa, prakṣepa; vajravadha; karaṇī -> square-nature   (a square times a given number, with a given number added, is a square); multiplier; lesser root; greater root; additive; the thunderbolt product   (multiplied crosswise); surd

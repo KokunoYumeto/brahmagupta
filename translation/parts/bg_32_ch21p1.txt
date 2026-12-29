@@ -1,16 +1,16 @@
 =====BEGIN=====
 [BG_21.01] For people on Earth, the circling of the planets and stars is not the same everywhere. Because you understand this from the sphere, I will explain the sphere.
-[BG_21.02] The globe of the Earth lies inside the orbit of the stars, surrounded by the orbits of the Moon, Mercury, Venus, the Sun, Mars, Jupiter, and Saturn. It is acquired through the good and bad deeds of living beings.
-[BG_21.03] The globe of the Earth sits in empty space. On top of it, on Meru, live the shining ones, and at its bottom live the elder ones. Above and below them, in space at the two ends of the axis of the circle of stars, stand the two poles.
-[BG_21.04] The wheel of the stars is fastened to the two poles and lies along the horizon. Driven by the Pravaha wind, it turns clockwise for the shining ones and counterclockwise for the elder ones.
+[BG_21.02] The globe of the Earth lies inside the orbit of the stars, surrounded by the orbits of the Moon, Mercury, Venus, the Sun, Mars, Jupiter, and Saturn. Living beings have come to it through their good and bad deeds.
+[BG_21.03] The globe of the Earth sits in empty space. On top of it, on Meru, live the gods, and at its bottom live the asuras. Above and below them, in space at the two ends of the axis of the circle of stars, stand the two poles.
+[BG_21.04] The wheel of the stars is fastened to the two poles. For those who live there it lies along the horizon. Driven by the Pravaha wind, it turns clockwise for the gods and counterclockwise for the asuras.
 [BG_21.05] Elsewhere, in every direction, the cage of stars rises and the pole dips. At Laṅkā, the wheel of the stars moves from east to west, and both poles sit on the horizon.
-[BG_21.06] At the equinox, the shining ones see the Sun move clockwise along the horizon, and the elder ones see it move counterclockwise. People living where the latitude is zero see it move due west.
-[BG_21.07] The shining ones always see the northern half of the ecliptic, from Aries on, move clockwise. The elder ones always see the southern half, from Libra on, move counterclockwise.
-[BG_21.08] Once the Sun has risen, the shining ones and the elder ones see it for half a solar year. The ancestors on the Moon see it for half a lunar month, and people on Earth see it for their own daytime.
+[BG_21.06] At the equinox, the gods see the Sun move clockwise along the horizon, and the asuras see it move counterclockwise. People living where the latitude is zero see it move due west.
+[BG_21.07] The gods always see the northern half of the ecliptic, from Aries on, move clockwise. The asuras always see the southern half, from Libra on, move counterclockwise.
+[BG_21.08] Once the Sun has risen, the gods and the asuras see it for half a solar year. The ancestors on the Moon see it for half a lunar month, and people on Earth see it for their own daytime.
 [BG_21.09] Laṅkā lies a quarter of the Earth's circumference from the top of the Earth and from its bottom. North of Laṅkā, at one-fifteenth of the Earth's circumference, lies Ujjayinī.
 [BG_21.10] Multiply the degrees of latitude by the Earth's circumference and divide by the degrees in a circle. The equator lies that many yojanas away. Convert the degrees of zenith distance into yojanas in the same way, and the Sun stands overhead at that distance. Find everything else by proportion.
 [BG_21.11] The circumference of the sky in yojanas is the Moon's revolutions multiplied by 324,000. Divide that by any planet's revolutions to get its orbit. The Sun's orbit is one-sixtieth of the orbit of the stars.
-[BG_21.12] Along their own orbits, the planets travel equal numbers of yojanas. In 60 solar years they travel as many yojanas as the circumference of the stars, and in the solar years of a kalpa they travel as many as the circumference of the sky.
+[BG_21.12] Along their own orbits, the planets travel equal numbers of yojanas. In 60 solar years they travel as many yojanas as the circumference of the stars, and in the solar years of a day of Brahmā they travel as many as the circumference of the sky.
 [BG_21.13] Below the circle of stars lie the orbits of Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon, in that order. Starting from Saturn, they grow faster in their daily motion in minutes.
 [BG_21.14] On a small circle the signs and degrees are small, and on a large one they are large. The Moon completes its small circle in a short time, while Saturn completes its large circle in a long time.
 [BG_21.15] Square the minutes in a circle, divide by 10, and take the square root. That is the diameter. Half of it is the Radius used to measure the hypotenuse in yojanas.
@@ -36,19 +36,21 @@
 [BG_21.35] If the latitude is less than half the sum of their diameters, the Earth's shadow covers the Moon at the end of the fifteenth lunar day of the bright half month, and the Moon covers the Sun at the end of the fifteenth lunar day of the dark half month.
 =====END=====
 =====NOTES=====
-BG_21.02	term	śubhāśubhaiḥ karmabhiḥ	good and bad deeds	karman: actions, good and bad, through which living beings acquire (upātta) their world
-BG_21.03	term	devāḥ	the shining ones	deva: the shining beings living on Meru at the north pole
-BG_21.03	term	daityāḥ	the elder ones	daitya: children of Diti, equivalent to asura (pūrvadevāḥ, earlier shining ones, also called suradviṣaḥ, opponents of the shining ones), living at the south pole
-BG_21.04	term	amarāṇām	the shining ones	amara: the undying ones, synonym of deva and sura
-BG_21.04	term	asurāṇām	the elder ones	asura: the elder beings (pūrvadevāḥ, suradviṣaḥ) living at the south pole
+BG_21.02	term	śubhāśubhaiḥ karmabhiḥ	Living beings have come to it through their good and bad deeds	"This globe of the Earth is reached through the good and bad deeds of living beings," explains Dvivedin. karman: what one has done.
+BG_21.03	term	devāḥ	the gods	deva. "On top of the globe is Meru; there the gods live," says Pṛthūdaka: at the north pole.
+BG_21.03	term	daityāḥ	the asuras	daitya, "descendant of Diti," another word for asura (Amarakośa 1.1.23). "Under this same globe live the daityas, at Vaḍavāmukha," says Pṛthūdaka: at the south pole.
+BG_21.03	term	खे भूगोलः	The globe of the Earth sits in empty space	"But that is a great wonder," Pṛthūdaka lets somebody say, "when not even a small solid thing is seen to stay in the air." He answers: "Fire by its nature burns, wind drives, and water moistens, and nobody makes them do it. In the same way the Earth by its nature holds, and is not held. So it stands firm in space and holds everything." If it fell, where would it fall? "What is this, down? The word depends on its counterpart. For us and other beings the Earth is below and the sky above; but what is below the Earth, which is below everything? If you say the sky, it would have to fall to all sides at once." (We read kham for svam in the edition of 1966, p. 1613.)
+BG_21.04	term	amarāṇām	the gods	amara: "those who do not die," another word for the gods
+BG_21.04	term	asurāṇām	the asuras	asura: the rivals of the gods, who live at the south pole (1.1)
 BG_21.04	term	savyagam; apasavyagam	clockwise; counterclockwise	savya here means moving left to right along the horizon (keeping Meru on the right, like walking clockwise around a shrine); apasavya is the reverse, right to left
-BG_21.04	term	pravahānila	the Pravaha wind	pravaha: the cosmic onward-driving wind that carries the sphere of stars westward each day
+BG_21.04	term	pravahānila	the Pravaha wind	pravaha, "the one that carries forward." "A wind that always goes westward," explains Pṛthūdaka; it carries the stars around once a day.
 BG_21.05	term	bhapañjaraḥ	the cage of stars	literally star-cage: the spherical framework of circles carrying the stars
-BG_21.05	math	anyatra	Elsewhere	anywhere away from the poles (glossed meruto 'nyatra by Dvivedin, read from the page image), where the celestial equator tilts up from the horizon and the elevated pole drops from the zenith
-BG_21.06	term	devāḥ; asurāḥ	the shining ones; the elder ones	deva and asura: dwellers at the north and south poles
-BG_21.07	term	devāḥ; daityāḥ	the shining ones; the elder ones	deva and daitya: dwellers at the north and south poles
-BG_21.08	term	devadaityāḥ	the shining ones and the elder ones	deva and daitya: dwellers at the north and south poles
+BG_21.05	math	anyatra	Elsewhere	anywhere away from the poles (Dvivedin: meruto 'nyatra), where the celestial equator tilts up from the horizon and the elevated pole drops from the zenith
+BG_21.06	term	devāḥ; asurāḥ	the gods; the asuras	They live at the north and at the south pole.
+BG_21.07	term	devāḥ; daityāḥ	the gods; the asuras	They live at the north and at the south pole.
+BG_21.08	term	devadaityāḥ	the gods and the asuras	They live at the north and at the south pole.
 BG_21.08	term	pitaraḥ	The ancestors	pitṛ: the ancestors, who live on the far side of the Moon and have one lunar month as their day and night
+BG_21.08	term	शशिगाः	The ancestors on the Moon	"Those who go to the Moon: the doers of rites, who are called ancestors," explains Pṛthūdaka.
 BG_21.09	term	avantī	Ujjayinī	Avantī is another name for Ujjayinī, on the prime meridian
 BG_21.09	math	bhūparidheḥ pañcadaśabhāge	at one-fifteenth of the Earth's circumference	360 degrees divided by 15 gives 24 degrees N, Brahmagupta's latitude for Ujjayinī (actual latitude is about 23°11' N)
 BG_21.10	term	viṣuvat	The equator	viṣuvat literally means equinox, used here for the equinoctial line, the terrestrial equator
@@ -59,20 +61,21 @@ BG_21.18	term	jyārdhāni	the Sines	jyārdha literally means half-chord; half of
 BG_21.18	math	tāny eva vyastāny antyād athaveṣur utkramajyā	Those very differences, taken in reverse from the last, give the Versed Sine, or the arrow is the Versed Sine	summing the Sine differences in reverse from the 24th gives Versin(A_k) = R - Cos(A_k), geometrically the arrow (iṣu) from the chord midpoint to the arc
 BG_21.20	math	tulyakramotkramajyāsamakhaṇḍakavargayuticaturbhāgam	add their squares, and take a quarter of the sum	(Sin^2(2A) + Versin^2(2A)) / 4 = Sin^2(A), and R^2 - Sin^2(A) = Sin^2(90° - A), yielding both Sin(m) and Sin(24 - m) from an even entry 2m
 BG_21.21	term	jina	24	bhūtasaṃkhyā: the 24 Jinas (Tīrthaṅkaras), the number of Sine parts in a quadrant
-BG_21.21	term	kṛtayamalaikadigīśeṣusaptarasaguṇanava	4, 2, 1, 10, 11, 5, 7, 6, 3, 9	bhūtasaṃkhyā list of single indices: Kṛta yuga (4), twins (2), one (1), directions (10), forms of Śiva (11), arrows (5), seven (7), tastes (6), qualities (3), nine (9)
+BG_21.21	term	kṛtayamalaikadigīśeṣusaptarasaguṇanava	4, 2, 1, 10, 11, 5, 7, 6, 3, 9	bhūtasaṃkhyā list of single indices: Kṛta (4, a throw of the dice), twins (2), one (1), directions (10), forms of Śiva (11), arrows (5), seven (7), tastes (6), qualities (3), nine (9)
 BG_21.21	math	kṛtayamalaikadigīśeṣusaptarasaguṇanavādīnām	4, 2, 1, 10, 11, 5, 7, 6, 3, 9, and the rest	starting from 8, 12, 16 (21.19) and 24 (R), halving and complementing against 24 in this order generates all remaining 20 Sines: (4,20), (2,22), (1,23), (10,14), (11,13), (5,19), (7,17), (6,18), (3,21), (9,15)
 BG_21.22	math	jyārdhāni vṛttaparidheḥ ṣaṣṭhacaturthatribhāgānām	the half-chords of a sixth, a quarter, and a third of the circle's circumference	half-chords of 60°, 90°, and 120° equal Sin(30°), Sin(45°), and Sin(60°), the 8th, 12th, and 16th Sines of 21.19
 BG_21.23	math	utkramasamakhaṇḍaguṇād vyāsād	multiply the diameter by the Versed Sine of an even number of parts	uses 2R * Versin(2A) / 4 = R * Versin(2A) / 2 = Sin^2(A), avoiding two squarings
 BG_21.25	math	madhyagaḥ svoccāt tatparidhau	On its circumference, from its own apogee, the planet moves at the mean rate	the planet moves along the epicycle from the epicycle's own highest point (svocca) at the same angular rate as the mean anomaly, keeping its epicycle radius parallel to the apogee line
 BG_21.26	term	ṛṇaṃ dhanaṃ vā	negative or positive	ṛṇa (literally debt) = negative, subtracted; dhana (literally wealth) = positive, added
-BG_21.28	term	तद्भुजफल	that upright and the base result	Restored from the 1497 MS and 1966 edition (matching bhujaphala in the second half); the 1902 print (1902 print (Chicago copy) p. 193, read from the page image) omitted the vowel sign u (tadbhajaphala).
+BG_21.28	term	तद्भुजफल	that upright and the base result	Restored from the manuscript of 1497 and the edition of 1966 (matching bhujaphala in the second half); the print of 1902 (p. 368) omitted the vowel sign u (tadbhajaphala).
 BG_21.29	math	asakṛn mānde tat phalam ādyasamaṃ nātra karṇo 'smāt	When you repeat this for the slow correction, that correction comes out equal to the first one. For that reason, we do not use the hypotenuse here.	with a slow epicycle scaled by K/R, Sin(correction) = (R/K) * (K/R) * bhujaphala_0 = bhujaphala_0, so the hypotenuse K cancels identically at convergence
+BG_21.30	term	प्रकल्पितं	The apogee is devised to explain the motion of a planet, and so is the node	"In truth there is only the planet," says Pṛthūdaka; apogee and node are devised so that pupils may understand how it moves. Then he goes further: "Not only the apogees and the rest are devised. Even the circling of the cage of stars seems to us to be devised, because a planet cannot have two motions at the same time. But if one supposes that the Earth turns, the daily risings and settings come about even when the cage of stars stands still." Āryabhaṭa, too, accepted this, he says, and "out of fear of people Bhāskara and others took his verse otherwise and explained it so. What is true here, people like us cannot find out" (edition of 1966, pp. 1635 and 1636). Brahmagupta himself rejects a turning Earth (11.17).
 BG_21.31	math	vyāsārdhaguṇā ... trijyāhṛtaḥ	Multiply the orbit by the Radius ... divide by the Radius	first Radius is 21,600 / (2*sqrt(10)) from 21.15 giving mean yojana distance C / (2*sqrt(10)); second Radius is the tabular Radius (3,270) to which the planet's hypotenuse in minutes belongs
 BG_21.32	term	śaśivasutithibhiḥ	1,581	bhūtasaṃkhyā read right to left: moon (1), Vasus (8), lunar days (15) = 1,581 yojanas (5,000 / sqrt(10) = 1,581.14)
 BG_21.32	term	yamapakṣaśararasaiḥ	6,522	bhūtasaṃkhyā read right to left: twins (2), half-months (2), arrows (5), tastes (6) = 6,522 yojanas
 BG_21.32	term	śūnyavasuvedaiḥ	480	bhūtasaṃkhyā read right to left: zero (0), Vasus (8), Vedas (4) = 480 yojanas (at 15 yojanas per minute on the Moon's 324,000-yojana orbit, 480 / 15 = 32 minutes)
 BG_21.34	term	tamaḥpramāṇakalāḥ	the measure of the shadow in minutes	tamas: literally the darkness, used here for the Earth's shadow disk
 BG_21.34	math	vyāsārdhaṃ ... trijyā	the Radius ... the Radius	both vyāsārdha and trijyā here are the minute-circle Radius 21,600 / (2*sqrt(10)) = 3,415.26 from 21.15 (matching the first half of 21.31), giving mean angular diameters of 32.00' for the Moon, 32.52' for the Sun, and 80.76' for the Earth's shadow
-BG_21.35	term	विक्षेपो	latitude	1902 print lacks the vowel sign e above kṣa (printed vikṣapo, read from the page image; emended to vikṣepo in the restored text and confirmed by Dvivedin's commentary, 1497 MS, 1966 edition, and metre)
+BG_21.35	term	विक्षेपो	latitude	The print of 1902 lacks the vowel sign e above kṣa (printed vikṣapo; emended to vikṣepo in the restored text and confirmed by Dvivedin's commentary, the manuscript of 1497, the edition of 1966, and metre)
 BG_21.35	math	vikṣepo yady ūnaḥ	If the latitude is less	for a solar eclipse, the Moon's apparent latitude after parallax (avanati) must be used rather than its true geocentric latitude
 =====END NOTES=====

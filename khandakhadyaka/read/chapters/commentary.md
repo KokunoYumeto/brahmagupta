@@ -27,7 +27,7 @@ Up to 3 signs, the anomaly needs no change. When it is more than 3, subtract it 
 Take the true Sun as the anomaly and find the arc for its Sine. As many signs as have elapsed give the elapsed parts of the ascensional difference. Multiply the remainder, in minutes, by the current part and divide by 1,800 to get the result.
 
 - **[term]** *jyākendra* → the arc for its Sine — The anomaly brought to at most 3 signs, as in [B.2](commentary.md#b2).
-- **[math]** *carārdhāni bhuktāni* → the elapsed parts of the ascensional difference — The result is added to these parts, and the sum is the ascensional difference of the day. For a shadow of 5.7 digits and the Sun at 50 degrees it is 87.5 vināḍikās. Exact calculation gives 89.6.
+- **[math]** *carārdhāni bhuktāni* → the elapsed parts of the ascensional difference — The result is added to these parts, and the sum is the ascensional difference of the day. For a shadow of 5.7 fingerbreadths and the Sun at 50 degrees it is 87.5 vināḍikās. Exact calculation gives 89.6.
 - **[text]** खखधृतिहृतात् तु फलम् — so the first book ([D.62](../../../read/chapters/chD.md#d62)). The print of 1970 has खखधृतिहृतात्तु फलं विकलम्, a word too many.
 
 ### B.4
@@ -150,7 +150,7 @@ Subtract 1,121 from the number of days elapsed and divide by 360. Multiply the q
 
 - **[term]** *varṣādhipa* → the ruler of the year — The planet that rules a year of 360 days, in the order of the weekdays. Remainder 1 is the Sun (Sunday), 0 is Saturn (Saturday).
 - **[term]** *śaśi-aśvi-bhava* → 1,121 — Moon = 1, the two Aśvins = 2, the Bhavas (the eleven Rudras) = 11.
-- **[math]** *trighnam* → by 3 — 360 days are 51 weeks and 3 days. The 1,121 fits years of 360 days counted from the beginning of the kalpa in the Brāhmasphuṭasiddhānta: 1,120 days after the epoch of the handbook, the days of the kalpa are divisible by 360 and by 7.
+- **[math]** *trighnam* → by 3 — 360 days are 51 weeks and 3 days. The 1,121 fits years of 360 days counted from the beginning of the day of Brahmā (kalpa) in the Brāhmasphuṭasiddhānta: 1,120 days after the epoch of the handbook, the days gone since then are divisible by 360 and by 7.
 - **[text]** विहीनाद्द्युगणात् — so the print of 1941 and four manuscripts. The print of 1970 has विहीनादहर्गणात्, two morae too many.
 
 ### B.18
@@ -221,7 +221,7 @@ Add to the Sun the part of the sign that it had not yet traveled. From the vinā
 
 Multiply the rest by 30 and divide by the vināḍikās of the sign that could not be subtracted. The result is in degrees and their parts. Add it to the Sun that you have moved forward in this way, and you have the ascendant.
 
-- **[math]** *bhāgādi* → in degrees and their parts — Example with an equinoctial shadow of 7 digits, where the signs rise in 208, 242, 300, 346, 356, 348, 348, 356, 346, 300, 242, and 208 vināḍikās: Sun at 40 degrees, 600 vināḍikās after sunrise. 600 − 161.4 − 299.7 = 138.9, and 138.9 × 30 / 346.3 = 12;2. The ascendant is 12;2 of Cancer. [B.26](commentary.md#b26) leads back to 600.
+- **[math]** *bhāgādi* → in degrees and their parts — Example with an equinoctial shadow of 7 fingerbreadths, where the signs rise in 208, 242, 300, 346, 356, 348, 348, 356, 346, 300, 242, and 208 vināḍikās: Sun at 40 degrees, 600 vināḍikās after sunrise. 600 − 161.4 − 299.7 = 138.9, and 138.9 × 30 / 346.3 = 12;2. The ascendant is 12;2 of Cancer. [B.26](commentary.md#b26) leads back to 600.
 - **[text]** विभजेदशुद्धचषकैः — so the print of 1941 and manuscripts. The print of 1970 has विभजेदशुद्धषकैः.
 
 ### B.26
@@ -272,12 +272,12 @@ Multiply the number of days elapsed by 50 and divide by 1,296. Add 1,063 to the 
 
 लब्धः कमलजपूर्वः पर्वगणः सप्तभाजितः शेषः । गतगम्ये तिथ्यूने खगुणोने वेन्दुसूर्यपर्व स्यात् ॥ ३१ ॥
 
-The quotient is the number of syzygies. Divide it by 7 and count off the remainder, beginning with Brahmā, the lotus-born. Now look at what was left over from the division by 180. That is the part that has passed, and what it lacks of 180 is the part still to come. If either of the two is less than 15, this is the syzygy for an eclipse of the Moon. If either is less than 30, it is the syzygy for an eclipse of the Sun.
+The quotient is the number of eclipse times. Divide it by 7 and count off the remainder, beginning with Brahmā, the lotus-born. Now look at what was left over from the division by 180. That is the part that has passed, and what it lacks of 180 is the part still to come. If either of the two is less than 15, this is the time for an eclipse of the Moon. If either is less than 30, it is the time for an eclipse of the Sun.
 
-- **[term]** *kamalaja* → Brahmā, the lotus-born — The verse says only "the lotus-born"; the commentary names Brahmā. Each syzygy has its lord. The commentary lists seven: Brahmā, the Moon, Indra, Kubera, Varuṇa, Agni, Yama.
-- **[term]** *parvan* → syzygy — Here the season in which the Sun is near a node and an eclipse can happen, about every half year.
+- **[term]** *kamalaja* → Brahmā, the lotus-born — The verse says only "the lotus-born"; the commentary names Brahmā. Each eclipse time has its ruler. The commentary lists seven: Brahmā, the Moon, Indra, Kubera, Varuṇa, Agni, Yama.
+- **[term]** *parvan* → eclipse times — parvan is a new or full moon. Here it is the time, about every half year, when the Sun is near a node and an eclipse can happen.
 - **[math]** *tithyūne khaguṇone vā* → less than 15; less than 30 — These are degrees between the Sun and the node. The limit only says that an eclipse is possible and worth calculating. The commentary adds that the smaller the number, the greater the bite.
-- **[doubt]** *saptabhājitaḥ śeṣaḥ* → count off the remainder — The commentary takes the lord straight from the remainder. Neither it nor the verse says whether you add 1 when the node is still ahead and the quotient has not yet reached the new number.
+- **[doubt]** *saptabhājitaḥ śeṣaḥ* → count off the remainder — The commentary takes the ruler straight from the remainder. Neither it nor the verse says whether you add 1 when the node is still ahead and the quotient has not yet reached the new number.
 
 ### B.32
 
@@ -299,9 +299,9 @@ Find the Moon's rising ascendant and its descendant. Use the rising times to bri
 
 पञ्चदशभ्योऽभ्यधिका नतघटिकाः शोधयेत् खरामेभ्यः । शेषस्योत्क्रमजीवा प्राणगणात् कारयेन्नित्यम् ॥ ३४ ॥
 
-If the hour angle is more than 15 ghaṭikās, subtract it from 30. Always turn what is left into prāṇas and take its Versed Sine.
+If the hour angle is more than 15 ghaṭikās, subtract it from 30. Always turn what is left into breaths and take its Versed Sine.
 
-- **[math]** *pañcadaśabhyo 'bhyadhikāḥ* → more than 15 ghaṭikās — 15 ghaṭikās are 5,400 prāṇas or 90 degrees, 30 are 180 degrees. An hour angle of 20 ghaṭikās leaves 10, or 3,600 prāṇas, with the Versed Sine 75. This is for the deflection of [4.7](ch04.md#47). That verse says only "Sine", and the commentary takes it as the Versed Sine.
+- **[math]** *pañcadaśabhyo 'bhyadhikāḥ* → more than 15 ghaṭikās — 15 ghaṭikās are 5,400 breaths or 90 degrees, 30 are 180 degrees. An hour angle of 20 ghaṭikās leaves 10, or 3,600 breaths, with the Versed Sine 75. This is for the deflection of [4.7](ch04.md#47). That verse says only "Sine", and the commentary takes it as the Versed Sine.
 
 ### B.35
 
@@ -439,7 +439,7 @@ The direction of the Moon's own declination, north or south by its hemisphere, i
 
 From the second half of the eighth lunar day of the dark half month to the first half of the eighth lunar day of the bright half month, the result is the bright part. After that it is the dark part. For the dark part, lay off the base the other way round.
 
-- **[math]** *sitam; asitam* → the result is the bright part; the dark part — The result of [7.4](ch07.md#74): the degrees between the Sun and the Moon, reduced to the first quadrant, divided by 15. At the middle of the eighth lunar day the two are 90 degrees apart, and the result is 6 digits, half the disk.
+- **[math]** *sitam; asitam* → the result is the bright part; the dark part — The result of [7.4](ch07.md#74): the degrees between the Sun and the Moon, reduced to the first quadrant, divided by 15. At the middle of the eighth lunar day the two are 90 degrees apart, and the result is 6 fingerbreadths, half the disk.
 - **[math]** *asite 'nyathā* → For the dark part, lay off the base the other way round — The commentary: when the dark part is drawn, a southern base is laid off to the north and a northern one to the south.
 - **[text]** सितमसितमतोऽसितेऽन्यथा — so manuscripts, and the line scans with it. The print of 1970 has सितमसितं ततोऽसितेऽन्यथा.
 
@@ -457,15 +457,15 @@ Make the drawing on level ground. Subtract the Sun from the Moon. If the remaind
 
 Take a point as the Sun. From it, lay off the base in its own direction. From the tip of the base, lay off the upright east or west, and from there draw the hypotenuse slantwise to the Sun.
 
-- **[math]** *bāhu; koṭi* → the base; the upright — From [7.3](ch07.md#73). The upright is 12 digits long and is drawn from the tip of the base toward yourself.
+- **[math]** *bāhu; koṭi* → the base; the upright — From [7.3](ch07.md#73). The upright is 12 fingerbreadths long and is drawn from the tip of the base toward yourself.
 
 ### B.53
 
 कर्णाग्रे चन्द्रमसं परिलिख्य षडङ्गुलं श्रवणगत्या । शुक्लं प्रवेश्य मध्ये तद्बिन्दोः सूत्रकं षडङ्गुलकम् ॥ ५३ ॥
 
-At the tip of the hypotenuse, draw the Moon with a radius of 6 digits. Bring the bright part into the disk along the hypotenuse. From the point it reaches, lay off a cord 6 digits long, again along the hypotenuse,
+At the tip of the hypotenuse, draw the Moon with a radius of 6 fingerbreadths. Bring the bright part into the disk along the hypotenuse. From the point it reaches, lay off a cord 6 fingerbreadths long, again along the hypotenuse,
 
-- **[math]** *ṣaḍaṅgulam* → with a radius of 6 digits — The commentary calls the cord 6 digits long and the disk 12 digits wide.
+- **[math]** *ṣaḍaṅgulam* → with a radius of 6 fingerbreadths — The commentary calls the cord 6 fingerbreadths long and the disk 12 fingerbreadths wide.
 - **[math]** *śuklaṃ praveśya* → Bring the bright part into the disk — Measured from the point where the hypotenuse cuts the edge of the disk toward its center. The dark part is brought in in the same way when that is what you calculated.
 
 ### B.54
@@ -474,7 +474,7 @@ At the tip of the hypotenuse, draw the Moon with a radius of 6 digits. Bring the
 
 and make its inner tip the center. Draw a circle that passes through the Moon's disk. This gives you the bright piece and the dark piece of the Moon.
 
-- **[math]** *antaḥ kṛtvā vṛttam* → make its inner tip the center. Draw a circle — The circle has the same radius of 6 digits and goes through the point between bright and dark. It is an approximation: at half Moon the dividing line is really straight, while this circle leaves 0.61 of the disk bright.
+- **[math]** *antaḥ kṛtvā vṛttam* → make its inner tip the center. Draw a circle — The circle has the same radius of 6 fingerbreadths and goes through the point between bright and dark. It is an approximation: at half Moon the dividing line is really straight, while this circle leaves 0.61 of the disk bright.
 
 ### B.55
 
@@ -492,16 +492,16 @@ When Mars and the other planets, leaving out the Sun and the Moon, meet each oth
 Subtract half the sum of the diameters from the distance between the two planets, and you have a more exact distance. Divide it by 60, and the quotient is in cubits. Take what is left over,
 
 - **[math]** *madhya* → the distance between the two planets — The difference or the sum of their latitudes, in minutes ([8.6](ch08.md#86)). The commentary explains the word so. The more exact distance is the gap between the edges of the two disks.
-- **[math]** *ṣaṣṭivibhaktāt* → Divide it by 60 — A cubit in the sky is one degree. 146 1/2 minutes are 2 cubits and 10 3/5 digits.
+- **[math]** *ṣaṣṭivibhaktāt* → Divide it by 60 — A cubit in the sky is one degree. 146 1/2 minutes are 2 cubits and 10 3/5 fingerbreadths.
 
 ### B.57
 
 द्विघ्नं पञ्चविभक्तं फलमङ्गुलसंज्ञकं भवति । मध्य ऊने मानैक्यार्धाद् ग्रहयोर्भेदं विजानीयात् ॥ ५७ ॥
 
-multiply it by 2, and divide by 5. The result is in digits. If the distance between the planets is less than half the sum of the diameters, know that one planet cuts into the other.
+multiply it by 2, and divide by 5. The result is in fingerbreadths. If the distance between the planets is less than half the sum of the diameters, know that one planet covers the other.
 
-- **[math]** *dvighnaṃ pañcavibhaktam* → multiply it by 2, and divide by 5 — A cubit has 24 digits, and 24/60 is 2/5. A digit is 2 1/2 minutes.
-- **[term]** *bheda* → cuts into the other — Literally "splitting". The lower planet covers the upper one, in part or in full.
+- **[math]** *dvighnaṃ pañcavibhaktam* → multiply it by 2, and divide by 5 — A cubit has 24 fingerbreadths, and 24/60 is 2/5. A fingerbreadth is 2 1/2 minutes.
+- **[term]** *bheda* → covers the other — Literally "splitting". The lower planet covers the upper one, in part or in full.
 
 ### B.58
 

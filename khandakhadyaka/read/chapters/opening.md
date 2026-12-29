@@ -22,7 +22,7 @@ Three verses, all from the first book, on the faults of Āryabhaṭa and others.
 
 When those who know Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra see someone who knows the mean motions, they do not face him in an assembly, just as deer do not when they see a lion.
 
-- **[term]** *śrīṣeṇa, viṣṇucandra* → Śrīṣeṇa, Viṣṇucandra — Two earlier astronomers. Brahmagupta says that Śrīṣeṇa reworked the Romaka siddhānta and Viṣṇucandra the Vāsiṣṭha siddhānta (Brāhmasphuṭasiddhānta [11.48](../../../read/chapters/ch11.md#1148) to [11.50](../../../read/chapters/ch11.md#1150)).
+- **[term]** *śrīṣeṇa, viṣṇucandra* → Śrīṣeṇa, Viṣṇucandra — Two earlier astronomers. Brahmagupta says that Śrīṣeṇa reworked the Romakasiddhānta and Viṣṇucandra the Vāsiṣṭhasiddhānta (Brāhmasphuṭasiddhānta [11.48](../../../read/chapters/ch11.md#1148) to [11.50](../../../read/chapters/ch11.md#1150)).
 
 ### P.3
 

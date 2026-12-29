@@ -11,8 +11,8 @@ The words of the text with our English, the verses where to look, and what three
 > खण्डेन मिश्रं खाद्यकं खण्डखाद्यकं भक्ष्यविशेषं भुञ्जानस्य सुखं भवति । तथेदमपि करणं गणयितुः स्वल्पेनैव गणितेन ग्रहगतिं सम्पादयतः सुखं भवति ।  
 > Food mixed with candied sugar is a khaṇḍakhādyaka, a special treat that pleases the one who eats it. In the same way this handbook pleases the calculator, who gets the motion of the planets with very little calculation. *(Pṛthūdakasvāmin, 864, on 1.1; 1941, pp. 1 and 2)*
 
-**karaṇa; siddhānta, tantra** · handbook; treatise  
-A handbook starts from a recent date and gives short rules. A treatise starts from the beginning of a kalpa or a yuga and gives the full theory.
+**karaṇa; siddhānta; tantra** · handbook; system of astronomy; treatise  
+A handbook starts from a recent date and gives short rules. A system starts from the beginning of a day of Brahmā (kalpa), a treatise from that of a cycle (yuga), and they give the full theory.
 
 **uttara** · supplement · [S1.1](../../read/chapters/s1.md#s11), [S3.1](../../read/chapters/s3.md#s31)
 
@@ -43,14 +43,14 @@ A month is put in when the lunar year has fallen a month behind the solar year. 
 **tithi; karaṇa; yoga** · lunar day; half lunar day; yoga · [1.25](../../read/chapters/ch01.md#125), [1.26](../../read/chapters/ch01.md#126), [1.27](../../read/chapters/ch01.md#127), [B.6](../../read/chapters/commentary.md#b6)  
 In a lunar day the Moon gains 12 degrees on the Sun. A yoga is 800 minutes of the sum of the two longitudes.
 
-**parvan** · syzygy · [1.26](../../read/chapters/ch01.md#126), [S4.20](../../read/chapters/s4.md#s420), [S4.22](../../read/chapters/s4.md#s422), [B.31](../../read/chapters/commentary.md#b31)  
-New or full moon. In the supplement and in B.31 also the season, about every half year, in which an eclipse can happen.
+**parvan** · new or full moon; eclipse time · [1.26](../../read/chapters/ch01.md#126), [S4.20](../../read/chapters/s4.md#s420), [S4.22](../../read/chapters/s4.md#s422), [B.31](../../read/chapters/commentary.md#b31)  
+In the supplement and in B.31 only those count at which an eclipse can happen, about every half year.
 
 **vyatipāta, vaidhṛta; pāta** · kept in Sanskrit · [1.28](../../read/chapters/ch01.md#128), [S1.14](../../read/chapters/s1.md#s114), [S1.20](../../read/chapters/s1.md#s120), [B.13](../../read/chapters/commentary.md#b13), [B.15](../../read/chapters/commentary.md#b15)  
 The moments when the Sun and the Moon have equal declinations. The word pāta also means a node.
 
-**ghaṭikā, nāḍikā; vināḍikā, caṣaka; prāṇa** · kept in Sanskrit · [1.21](../../read/chapters/ch01.md#121), [1.23](../../read/chapters/ch01.md#123), [3.15](../../read/chapters/ch03.md#315), [B.23](../../read/chapters/commentary.md#b23)  
-60 ghaṭikās are a day, 60 vināḍikās a ghaṭikā, 6 prāṇas a vināḍikā: 24 minutes, 24 seconds, and 4 seconds, the time of one breath.
+**ghaṭikā, nāḍikā; vināḍikā, caṣaka; prāṇa** · ghaṭikā, nāḍikā; vināḍikā, caṣaka; breath · [1.21](../../read/chapters/ch01.md#121), [1.23](../../read/chapters/ch01.md#123), [3.15](../../read/chapters/ch03.md#315), [B.23](../../read/chapters/commentary.md#b23)  
+60 ghaṭikās are a day, 60 vināḍikās a ghaṭikā, 6 breaths a vināḍikā: 24 minutes, 24 seconds, and 4 seconds.
 
 ## Places of the Planets
 
@@ -91,8 +91,8 @@ With a capital letter, because they are lengths in a circle whose Radius is 150,
 
 **krānti, apakrama; vikṣepa** · declination; latitude · [1.29](../../read/chapters/ch01.md#129), [1.31](../../read/chapters/ch01.md#131), [4.1](../../read/chapters/ch04.md#41), [6.2](../../read/chapters/ch06.md#62)
 
-**akṣa; lamba; viṣuvacchāyā** · latitude of a place; colatitude; equinoctial shadow · [1.21](../../read/chapters/ch01.md#121), [3.8](../../read/chapters/ch03.md#38), [3.11](../../read/chapters/ch03.md#311)  
-The equinoctial shadow is the noon shadow of a gnomon of 12 digits on the day of the equinox.
+**akṣa; lamba; viṣuvacchāyā** · geographical latitude; colatitude; equinoctial shadow · [1.21](../../read/chapters/ch01.md#121), [3.8](../../read/chapters/ch03.md#38), [3.11](../../read/chapters/ch03.md#311)  
+The equinoctial shadow is the noon shadow of a gnomon of 12 fingerbreadths on the day of the equinox.
 
 **cara, caradala** · ascensional difference · [1.21](../../read/chapters/ch01.md#121), [1.23](../../read/chapters/ch01.md#123), [3.13](../../read/chapters/ch03.md#313), [7.1](../../read/chapters/ch07.md#71)
 
@@ -161,7 +161,7 @@ It has two steps, 6.4 and 6.5.
 **kālāṃśa** · degrees of time · [6.6](../../read/chapters/ch06.md#66), [S5.3](../../read/chapters/s5.md#s53), [S5.5](../../read/chapters/s5.md#s55), [B.42](../../read/chapters/commentary.md#b42)
 
 > प्राणानां षष्ट्या भागमपहृत्य कालांशा भवन्ति ।  
-> Divide the prāṇas by 60, and you have the degrees of time. *(Pṛthūdakasvāmin, 864, on 6.7; 1941, p. 128)*
+> Divide the breaths by 60, and you have the degrees of time. *(Pṛthūdakasvāmin, 864, on 6.7; 1941, p. 128)*
 
 **śṛṅgonnati; śukla, sita; asita** · elevation of the horn; the bright part; the dark part · [7.1](../../read/chapters/ch07.md#71), [7.4](../../read/chapters/ch07.md#74), [B.50](../../read/chapters/commentary.md#b50), [B.53](../../read/chapters/commentary.md#b53)
 
@@ -171,7 +171,7 @@ It has two steps, 6.4 and 6.5.
 > यत्र समाप्यते तत्र बिन्दुः कार्यः । स सितासितबिन्दुरित्युच्यते । सितासितयोरन्तरेऽवस्थितत्वात् ।  
 > Make a point where it ends. It is called the point of bright and dark, because it stands between the bright and the dark. *(Pṛthūdakasvāmin, 864, on 7.4; 1941, p. 141)*
 
-**grahayuti, samāgama; yuddha; bheda** · conjunction; battle; cutting into · [8.3](../../read/chapters/ch08.md#83), [S6.1](../../read/chapters/s6.md#s61), [B.55](../../read/chapters/commentary.md#b55), [B.57](../../read/chapters/commentary.md#b57)
+**grahayuti, samāgama; yuddha; bheda** · conjunction; battle; one covering the other · [8.3](../../read/chapters/ch08.md#83), [S6.1](../../read/chapters/s6.md#s61), [B.55](../../read/chapters/commentary.md#b55), [B.57](../../read/chapters/commentary.md#b57)
 
 > ग्रहयोर्युतिः ग्रहयोः समागम इत्यर्थः ।  
 > The joining of two planets means that two planets come together. *(Pṛthūdakasvāmin, 864, on 8.3; 1941, p. 144)*

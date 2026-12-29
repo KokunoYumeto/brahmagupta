@@ -1,9 +1,9 @@
 number	Sanskrit name	English name	contents
-1	Madhyamagati	Mean Motions	Yuga and kalpa revolution counts, elapsed civil days from epoch, weekdays, and the mean longitudes of the Sun, Moon, and five star-planets.
+1	Madhyamagati	Mean Motions	The revolutions in a cycle and in a day of Brahmā, the civil days elapsed, weekdays, and the mean longitudes of the Sun, Moon, and five star-planets.
 2	Sphuṭagati	True Motions	The 24-entry Sine and Versed Sine tables, epicycle corrections for true planetary positions and daily motions, retrograde stations, and asterisms, lunar days, and half lunar days.
 3	Tripraśna	The Three Questions	Cardinal directions, geographical latitude, gnomon shadows, ascensional differences, local rising times, the ascendant, and finding time from shadow and shadow from time.
 4	Candragrahaṇa	Lunar Eclipses	Angular diameters of the Moon and Earth's shadow, lunar latitude, eclipse half-duration, totality, deflection, the bite at a chosen time, and the color of the eclipsed Moon.
-5	Arkagrahaṇa	Solar Eclipses	Parallax in longitude and latitude from the nonagesimal, corrected syzygy time, eclipse half-duration, the bite at a chosen time, and deflection for eclipses of the Sun.
+5	Arkagrahaṇa	Solar Eclipses	Parallax in longitude and latitude from the nonagesimal, the corrected time of the new moon, eclipse half-duration, the bite at a chosen time, and deflection for eclipses of the Sun.
 6	Udayāstamaya	Rising and Setting	Visibility corrections for latitude and obliquity, degrees of visibility, and the times of heliacal rising and setting of the planets.
 7	Śaśiśṛṅgonnati	Elevation of the Moon's Horn	The bright part of the Moon's disk, the tilt and elevation of its crescent horns, and drawing the crescent to scale.
 8	Candracchāyā	Shadow of the Moon	The Moon's daily visibility, altitude, and gnomon shadow by night.
@@ -11,16 +11,16 @@ number	Sanskrit name	English name	contents
 10	Bhagrahayuti	Conjunction of Stars and Planets	Polar longitudes and latitudes of the 28 junction stars and Agastya, conjunctions of planets with stars, and sighting planets with two gnomons.
 11	Tantraparīkṣā	Examination of Treatises	A critique of mathematical and astronomical errors in Āryabhaṭa, Śrīṣeṇa, Viṣṇucandra, Pradyumna, Lāṭadeva, and earlier treatises.
 12	Gaṇita	Mathematics	Arithmetic operations, fractions, rules of three and proportion, mixtures, series, triangles and cyclic quadrilaterals, excavations, brickwork, sawing timber, grain mounds, and gnomon shadows.
-13	Madhyagatyuttara	Supplement on Mean Motions	Additional problems and rules on elapsed days, intercalary months, omitted lunar days, weekday and hour lords, Jovian years, and mean planetary positions.
+13	Madhyagatyuttara	Supplement on Mean Motions	Additional problems and rules on elapsed days, intercalary months, omitted lunar days, the rulers of weekdays and hours, Jovian years, and mean planetary positions.
 14	Sphuṭagatyuttara	Supplement on True Motions	Additional rules on eccentric orbits, rational Sine and inverse Sine approximations, sign ingresses, vyatipāta and vaidhṛta, and the asterism Abhijit.
 15	Tripraśnottara	Supplement on the Three Questions	Additional rules on prime-vertical altitudes, shadows, ascendants, elapsed time, and polar days and nights.
 16	Grahaṇottara	Supplement on Eclipses	Scale drawings of lunar and solar eclipses, deflection Sines, 177-day eclipse-interval motions, and eclipse corrections.
 17	Śaśiśṛṅgonnatyuttara	Supplement on the Elevation of the Moon's Horn	Scale constructions on a board for the Moon's crescent and gibbous phases and the orientation of its horns.
-18	Kuṭṭākāra	The Grinding	Indeterminate linear equations by the grinder, arithmetic of positive, negative, and zero, surds, linear and quadratic equations in one and several colors, products of unknowns, and the square-nature equation.
+18	Kuṭṭākāra	The Grinding	Indeterminate linear equations by the grinding, arithmetic of positive, negative, and zero, surds, linear and quadratic equations in one and several colors, products of unknowns, and the square-nature equation.
 19	Vedha	Observation	Problems and inverse rules finding lamp heights, water reflections, wall heights, ascendants, and eclipse durations from measured shadows and gnomons.
 20	Chandaścityuttara	Supplement on the Stack of Meters	Combinatorial enumeration, indexing, lookup, and pyramidal tables for heavy and light syllable patterns in poetic meters.
 21	Gola	The Sphere	Spherical cosmology, Meru and the poles, planetary orbits in yojanas, geometric explanations of the Sine table, epicycles, eclipses, and parallax, and building a rotating armillary sphere.
 22	Yantra	Instruments	Construction and use of astronomical and surveying instruments, including dial plates, bows, staffs, plumb lines, water clocks, and perpetual-motion wheels.
-23	Māna	Measures	The nine measures of time (solar, lunar, sidereal, civil, human, ancestral, shining ones, Brahmā, and Jupiter), the six seasons, and deriving the Earth's shadow diameter.
+23	Māna	Measures	The nine measures of time (solar, lunar, sidereal, civil, human, and those of the ancestors, the gods, Brahmā, and Jupiter), the six seasons, and deriving the Earth's shadow diameter.
 24	Saṃjñā	Names	Number-word conventions, the four equatorial reference cities, the list of chapters, the date (Śaka 550, 628 CE) and authorship of the treatise, and closing rules on solar eclipse altitude and intermediate shadows.
 D	Dhyānagrahopadeśa	Mental Calculation of the Planets	An appended 72-verse manual for computing mean and true planets, calendar elements, day length, and shadows mentally using simplified tables and short arithmetic rules.

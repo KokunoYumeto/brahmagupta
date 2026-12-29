@@ -2,7 +2,7 @@
 
 [Front page](../../README.md) · [English](../english.md) · [Sanskrit](../sanskrit.md)
 
-This is an AI-made edition and translation. It was made on 27 December 2026.
+This is an AI-made edition and translation. It was made on 27 December 2026. On 29 December some words of the English were chosen anew, together with those of the first book, after the old commentators (Claude Opus 5.6, effort max): gods for *deva*, day of Brahmā for *kalpa*, breath for *prāṇa*, ruler for *adhipa*, new or full moon for *parvan*, fingerbreadth for *aṅgula*, and some others.
 
 - **Typing of the prints of 1941 and 1925:** five readers, Google Gemini 4 Neon (extra high effort). Comparison of the two and first corrections: Google Gemini 4 Carbon (high effort).
 - **Typing of the verses in the print of 1970:** four readers, Claude Opus 5.6 (effort high).

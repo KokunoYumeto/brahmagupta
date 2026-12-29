@@ -36,37 +36,37 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 ## Chapter 1
 
-**Mean Motions** (*Madhyamagati*) — Yuga and kalpa revolution counts, elapsed civil days from epoch, weekdays, and the mean longitudes of the Sun, Moon, and five star-planets. ([Sanskrit + notes for Chapter 1](chapters/ch01.md))
+**Mean Motions** (*Madhyamagati*) — The revolutions in a cycle and in a day of Brahmā, the civil days elapsed, weekdays, and the mean longitudes of the Sun, Moon, and five star-planets. ([Sanskrit + notes for Chapter 1](chapters/ch01.md))
 
-**1.1.** Victory to Mahādeva, who makes the world arise, last, and dissolve. His feet shimmer in the light of the jewels on the crowns of the shining ones and the elder ones, bowing before him.
+**1.1.** Victory to Mahādeva, who makes the world arise, last, and dissolve. His feet shimmer in the light of the jewels on the crowns of the gods and the asuras, bowing before him.
 
 **1.2.** The calculation of the planets spoken by Brahmā has grown loose over a long time. Brahmagupta, the son of Jiṣṇu, states it in exact form.
 
-**1.3.** In the beginning, Brahmā created the wheel of lights, fastened to the pole stars and moving clockwise, together with the planets placed at the boundary between Revatī and Aśvinī.
+**1.3.** In the beginning, Brahmā brought forth the wheel of lights, fastened to the pole stars and moving clockwise, together with the planets placed at the boundary between Revatī and Aśvinī.
 
-**1.4.** At the beginning of creation, the day, month, year, yuga, and kalpa began together at Laṅkā, at sunrise on Sunday, the first day of the bright half of Caitra.
+**1.4.** When the world was first brought forth, the day, month, year, cycle, and day of Brahmā began together at Laṅkā, at sunrise on Sunday, the first day of the bright half of Caitra.
 
-**1.5.** A sidereal vināḍikā is 6 prāṇas. A ghaṭikā is 60 vināḍikās. A day is 60 ghaṭikās, and a month is 30 days.
+**1.5.** A sidereal vināḍikā is 6 breaths. A ghaṭikā is 60 vināḍikās. A day is 60 ghaṭikās, and a month is 30 days.
 
 **1.6.** A year is 12 months. The division of space from seconds through minutes, degrees, and signs up to a revolution matches the division of time starting from the vināḍikā.
 
-**1.7.** A four-yuga cycle is 4,320,000 solar years. It holds 4 separate ages from Kṛta onward, each with its opening and closing twilights.
+**1.7.** A cycle of the four ages is 4,320,000 solar years. It holds the 4 separate ages from Kṛta onward, each with its opening and closing twilights.
 
-**1.8.** Take 1/10 of a yuga. Multiplied by 4, it is Kṛta, 1,728,000. Multiplied by 3, it is Tretā, 1,296,000. Multiplied by 2, it is Dvāpara, 864,000. Multiplied by 1, it is the Kali yuga, 432,000.
+**1.8.** Take 1/10 of a cycle. Multiplied by 4, it is Kṛta, 1,728,000. Multiplied by 3, it is Tretā, 1,296,000. Multiplied by 2, it is Dvāpara, 864,000. Multiplied by 1, it is the Kali age, 432,000.
 
-**1.9.** Because Āryabhaṭa stated that the 4 ages from Kṛta onward are equal quarters of a yuga, not even one of them matches what the remembered teachings say.
+**1.9.** Because Āryabhaṭa stated that the 4 ages from Kṛta onward are equal quarters of a cycle, not even one of them matches what the remembered teachings say.
 
-**1.10.** A Manu is 71 yugas, and a kalpa is 14 Manus. Each twilight at the start, between the Manus, and at the end has the duration of a Kṛta age. That makes a kalpa 1,000 yugas, or 4,320,000,000 years.
+**1.10.** The time of a Manu is 71 cycles, and a day of Brahmā has 14 Manus. Each junction at the start, between the Manus, and at the end lasts as long as a Kṛta age. That makes a day of Brahmā 1,000 cycles, or 4,320,000,000 years.
 
-**1.11.** For those who do not accept a duration equal to the years of a Kṛta age in the twilights at the start, between, and at the end of a kalpa's Manus, a kalpa is 6 less than 1,000 yugas, or 4,294,080,000 years.
+**1.11.** Some do not accept that the junctions at the start, between, and at the end of the Manus in a day of Brahmā last as many years as a Kṛta age. For them a day of Brahmā is 6 less than 1,000 cycles, or 4,294,080,000 years.
 
-**1.12.** Āryabhaṭa takes a Manu's twilight to be a yuga, since his Manu is 72 yugas. His kalpa is 8 more than 1,000 four-yuga cycles, or 4,354,560,000 years.
+**1.12.** Āryabhaṭa takes a Manu's junction to be a cycle, since the time of his Manu is 72 cycles. His day of Brahmā is 8 more than 1,000 cycles of the four ages, or 4,354,560,000 years.
 
-**1.13.** The remembered teachings lay down yugas, Manu-periods, and kalpas as the divisions of time. Because they do not appear in the Romaka, the Romaka stands outside the remembered teachings.
+**1.13.** The remembered teachings lay down cycles, times of a Manu, and days of Brahmā as the divisions of time. Because they do not appear in the Romaka, the Romaka stands outside the remembered teachings.
 
-**1.14.** Because the planets, slow apogees, fast apogees, and nodes come together again in a kalpa after their coincidence of time, asterism, and place, the kalpa is the exact planetary yuga.
+**1.14.** Because the planets, slow apogees, fast apogees, and nodes come together again in a day of Brahmā after their coincidence of time, asterism, and place, the day of Brahmā is the exact cycle of the planets.
 
-**1.15.** In a kalpa, the Sun, Mercury, and Venus, and the fast apogees of Mars, Jupiter, and Saturn, each make 4,320,000,000 eastward revolutions in their own orbits.
+**1.15.** In a day of Brahmā, the Sun, Mercury, and Venus, and the fast apogees of Mars, Jupiter, and Saturn, each make 4,320,000,000 eastward revolutions in their own orbits.
 
 **1.16.** The Moon makes 57,753,300,000 revolutions, and Mars makes 2,296,828,522.
 
@@ -80,31 +80,31 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **1.21.** 521, 63, 893, and 584, from the Moon onward. For the circle of stars from Aśvinī onward, moving westward,
 
-**1.22.** the revolutions are 1,582,236,450,000. Subtract the Sun's revolutions from these, and you get the Sun's civil days. They are Earth-days.
+**1.22.** the revolutions are 1,582,236,450,000. Subtract the Sun's revolutions from these, and you get the Sun's civil days. They are also called Earth-days.
 
 **1.23.** The Sun's revolutions are solar years. Multiplied by 12, they give the solar months, 51,840,000,000. The difference between the revolutions of the Sun and the Moon gives the lunar months, 53,433,300,000. Minus the solar months, they are
 
 **1.24.** the intercalary months, 1,593,300,000. The lunar months multiplied by 30 give the lunar days, 1,602,999,000,000. The difference between the lunar days and the civil days gives the omitted lunar days. A tithi is a lunar day.
 
-**1.25.** A civil day runs from one sunrise to the next, and a sidereal day runs from one rising of the stars to the next. A human year is a solar year. The days of the ancestors are lunar months, and the days of the shining ones are the Sun's revolutions.
+**1.25.** A civil day runs from one sunrise to the next, and a sidereal day runs from one rising of the stars to the next. A human year is a solar year. The days of the ancestors are lunar months, and the days of the gods are the Sun's revolutions.
 
-**1.26.** In the kalpa of Brahmā's second half, 6 Manus have elapsed, along with 27 four-yuga cycles, the 3 ages from Kṛta onward, and 3,179 years of the Kali yuga at the end of the Śaka.
+**1.26.** In the second half of Brahmā's days, 6 Manus of the present day have elapsed, along with 27 cycles of the four ages, the 3 ages from Kṛta onward, and 3,179 years of the Kali age at the end of the Śaka.
 
-**1.26a.** Because the planets and asterisms arise at the start of Brahmā's day, which is a kalpa, and dissolve at the end of that day, in the calculation of the planets we take the years elapsed in the kalpa.
+**1.26a.** Because the planets and asterisms arise at the start of Brahmā's day, which is called a kalpa, and dissolve at the end of that day, in the calculation of the planets we take the years elapsed in that day.
 
-**1.27.** At the end of the Śaka king, those elapsed years come to 1,972,947,179, together with the twilights of the elapsed Manus that have passed at the start, between them, and at the end.
+**1.27.** At the end of the Śaka king, those elapsed years come to 1,972,947,179, together with the junctions of the elapsed Manus that have passed at the start, between them, and at the end.
 
-**1.28.** The Manu stated by Āryabhaṭa is greater than the Manu stated in the remembered teachings by 1 four-yuga cycle. His elapsed span of the kalpa is greater by 3 1/20 yugas.
+**1.28.** The time of a Manu stated by Āryabhaṭa is longer than the one stated in the remembered teachings by 1 cycle of the four ages. The time elapsed in his day of Brahmā is longer by 3 1/20 cycles.
 
-**1.29.** Multiply the years elapsed in the kalpa by 12, and add the months from Caitra onward. Set the result down below, multiply that copy by the intercalary months in a yuga, and divide by the solar months. Add the resulting intercalary months to the first result.
+**1.29.** Multiply the years elapsed in the day of Brahmā by 12, and add the months from Caitra onward. Set the result down below, multiply that copy by the intercalary months in a cycle, and divide by the solar months. Add the resulting intercalary months to the first result.
 
-**1.30.** Multiply that sum by 30, and add the lunar days. Set a copy down separately, multiply it by the omitted lunar days in a yuga, and divide by the lunar days in a yuga. Subtract the resulting omitted lunar days from the first copy. That gives the Sun's civil number of days elapsed, counted from Sunday.
+**1.30.** Multiply that sum by 30, and add the lunar days. Set a copy down separately, multiply it by the omitted lunar days in a cycle, and divide by the lunar days in a cycle. Subtract the resulting omitted lunar days from the first copy. That gives the Sun's civil number of days elapsed, counted from Sunday.
 
-**1.31.** Multiply the number of days elapsed by the revolutions of the planet you want, and divide by the civil days in a kalpa. The result, in revolutions and smaller units, is that planet's mean position at sunrise at Laṅkā.
+**1.31.** Multiply the number of days elapsed by the revolutions of the planet you want, and divide by the civil days in a day of Brahmā. The result, in revolutions and smaller units, is that planet's mean position at sunrise at Laṅkā.
 
 **1.32.** With any treatise other than Brahmā's, such as Āryabhaṭa's and the rest, nobody at all derives the weekday or the mean planets without contradicting the remembered teachings.
 
-**1.33.** At the start of creation, when this world was darkness, the day began with the creation of the Sun and the rest. For that reason, the weekday runs from sunrise.
+**1.33.** At the beginning, when this world was darkness, the day began as the Sun and the rest were brought forth. For that reason, the weekday runs from sunrise.
 
 **1.34.** The mean planets are for sunrise on the exact north-south prime meridian of Laṅkā. For places east of the prime meridian, subtract the difference of longitude. For places west of it, add it.
 
@@ -116,15 +116,15 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **1.38.** Apply that to the mean or the true planet. Or else multiply that square root by 60 and divide by the circumference of the Earth to get a quotient in ghaṭikās and smaller parts. Apply that correction to the lunar day as negative or positive, just like a planet.
 
-**1.39.** Multiply the elapsed years of the kalpa by 2,481 and by 7,739, and divide each product by 9,600. The quotients are days and omitted lunar days, and the remainders are their parts.
+**1.39.** Multiply the elapsed years of the day of Brahmā by 2,481 and by 7,739, and divide each product by 9,600. The quotients are days and omitted lunar days, and the remainders are their parts.
 
-**1.40.** Add those days and omitted lunar days to 10 times the elapsed years, and divide by 30. The quotient is the intercalary months, and the remainder is lunar days. That remainder gives the days of the śuddhi, and its fractional part comes from the day-parts.
+**1.40.** Add those days and omitted lunar days to 10 times the elapsed years, and divide by 30. The quotient is the intercalary months, and the remainder is lunar days. That remainder gives the days of the deduction, and its fractional part comes from the day-parts.
 
-**1.41.** From the sum of the elapsed years of the kalpa and those days, counted from the Sun, you get the lord of the year. Multiply the elapsed years by a planet's revolutions and divide by the years in a kalpa. The quotient, in revolutions and smaller parts, gives the mean planets at the end of the solar revolution.
+**1.41.** From the sum of the elapsed years of the day of Brahmā and those days, counted from the Sun, you get the ruler of the year. Multiply the elapsed years by a planet's revolutions and divide by the years in a day of Brahmā. The quotient, in revolutions and smaller parts, gives the mean planets at the end of the solar revolution.
 
-**1.42.** Subtract the śuddhi from the lunar days counted from the bright half of Caitra, set the result down in two places, and multiply one copy by 11. Multiply the omitted-lunar-day parts by 692 and divide them
+**1.42.** Subtract the deduction from the lunar days counted from the bright half of Caitra, set the result down in two places, and multiply one copy by 11. Multiply the omitted-lunar-day parts by 692 and divide them
 
-**1.43.** by their own denominator. Add that result to the product, divide by 703, and subtract that quotient of omitted lunar days from the lunar days set aside. That gives the number of days elapsed from the Sun's entry into Aries, and its remainder when divided by 7 gives the weekday counted from the lord of the year.
+**1.43.** by their own denominator. Add that result to the product, divide by 703, and subtract that quotient of omitted lunar days from the lunar days set aside. That gives the number of days elapsed from the Sun's entry into Aries, and its remainder when divided by 7 gives the weekday counted from the ruler of the year.
 
 **1.44.** Take a 70th of the number of days elapsed, increase that 70th by a 129th of itself, and subtract the sum from the number of days elapsed. The result, in degrees, gives the mean Sun, Mercury, and Venus, and the fast apogee of Mars, Jupiter, and Saturn.
 
@@ -140,7 +140,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **1.50.** Diminish the lunar days by a quarter, a half, three-quarters, or a full day, and diminish or increase them by the nāḍikās of the difference of longitude. This gives the mean planets for midnight, sunset, midday, and sunrise.
 
-**1.51.** The śuddhi for the elapsed years of the Kali yuga is found as before, and the lord of the year is counted from Venus. Multiply the elapsed years by the revolutions of Mars and add 4,308,768,000.
+**1.51.** The deduction for the elapsed years of the Kali age is found as before, and the ruler of the year is counted from Venus. Multiply the elapsed years by the revolutions of Mars and add 4,308,768,000.
 
 **1.52.** Add 4,288,896,000 for Mercury's fast apogee, and 4,313,520,000 for Jupiter.
 
@@ -148,13 +148,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **1.54.** Add 933,120,000 for the Sun's slow apogee, and 1,505,952,000 for the Moon's slow apogee.
 
-**1.55.** Add 1,838,592,000 for the Moon's node. For the slow apogees and nodes of Mars and the rest, multiply the elapsed years of the kalpa by their revolutions.
+**1.55.** Add 1,838,592,000 for the Moon's node. For the slow apogees and nodes of Mars and the rest, multiply the elapsed years of the day of Brahmā by their revolutions.
 
-**1.56.** Divide each by the years in a kalpa. The quotients, in revolutions and smaller parts, are the mean planets at the end of the solar revolution. Increase them by the results for the number of days elapsed from Aries, and they become the mean planets for the desired day.
+**1.56.** Divide each by the years in a day of Brahmā. The quotients, in revolutions and smaller parts, are the mean planets at the end of the solar revolution. Increase them by the results for the number of days elapsed from Aries, and they become the mean planets for the desired day.
 
-**1.57.** When you can subtract 11 times the śuddhi from the remainder of the omitted lunar days, you have the civil-day śuddhi. If it cannot be subtracted, take one less omitted lunar day and subtract it from that remainder increased by 703.
+**1.57.** When 11 times the deduction has been subtracted from the remainder of the omitted lunar days, you have the deduction in civil days. If it cannot be subtracted, take one omitted lunar day less, add 703 to the remainder, and then subtract 11 times the deduction.
 
-**1.58.** Subtract that śuddhi from the sum of the days, the elapsed years, and 1 to get the lord of the year from the bright half of Caitra. The weekday comes from the number of days elapsed from that point, and the mean planets, diminished by the śuddhi, follow as before.
+**1.58.** Subtract that deduction from the sum of the days, the elapsed years, and 1 to get the ruler of the year from the bright half of Caitra. The weekday comes from the number of days elapsed from that point, and the mean planets, diminished by the deduction, follow as before.
 
 **1.59.** Divide the elapsed years by 12,000, take whichever is smaller of the elapsed remainder and the years still to come, and divide it by 200. Always diminish the Sun by 3 times that quotient in minutes and the Moon by 5 times it.
 
@@ -164,7 +164,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **1.62.** When those who know Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra see someone who knows the mean motions, they do not face him in an assembly, just as deer do not when they see a lion.
 
-**1.63.** The first chapter, Mean Motions, is composed in 63 āryā verses on yugas, revolutions, measures, elapsed time, the number of days elapsed, weekdays, mean planets, and the rest.
+**1.63.** The first chapter, Mean Motions, is composed in 63 āryā verses on cycles, revolutions, measures, elapsed time, the number of days elapsed, weekdays, mean planets, and the rest.
 
 ## Chapter 2
 
@@ -204,9 +204,9 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.17.** The arc of that result is the slow correction, positive or negative according to the sum or difference of the results. For the fast correction, multiply the Radius by that result, divide by the hypotenuse, and take the arc.
 
-**2.18.** When you apply the correction for difference of longitude, the arc of the base result, and the base-difference correction, the Sun and Moon are true at the zenith and at the six o'clock circle. When you also apply half the Sun's ascensional difference, they are true at the horizon
+**2.18.** When you apply the correction for difference of longitude, the arc of the base result, and the base-difference correction, the Sun and Moon are true at the zenith and at the six o'clock circle. When you also apply the Sun's ascensional difference, they are true at the horizon
 
-**2.19.** at sunrise and sunset. Without half the ascensional difference, they are true at midnight and midday. The method of finding true positions taught by Āryabhaṭa is not exact. For that reason I will state the exact method.
+**2.19.** at sunrise and sunset. Without the ascensional difference, they are true at midnight and midday. The method of finding true positions taught by Āryabhaṭa is not exact. For that reason I will state the exact method.
 
 **2.20.** For the Sun at midday, both epicycles are 14 degrees minus 1/3. When the Sun has an hour angle of 15 ghaṭikās east of midday, they are increased and decreased by 1/3 degree respectively, and west of midday they are decreased and increased by 1/3 degree.
 
@@ -258,9 +258,9 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.44.** Subtract that quotient from the daily motion of the fast apogee, and you get the true daily motion. If the quotient is greater than the daily motion of the fast apogee, subtract the daily motion of the fast apogee from the quotient to get the retrograde daily motion.
 
-**2.45.** Do not give this to anyone who is not your son, even under oaths staking the loss of gifts, good deeds, and the like, because exact results for journeys, marriages, and horoscopes come from the true planets.
+**2.45.** Do not give this to anyone who is not your son, even under oaths that stake what one has given, the good one has done, and the like, because exact results for journeys, marriages, and horoscopes come from the true planets.
 
-**2.46.** At the start of the yuga, the true planets do not set out from the beginning of Aries in Āryabhaṭa, nor do Mars and the rest in Śrīṣeṇa, nor do the Sun and the rest in Viṣṇucandra.
+**2.46.** At the start of the cycle, the true planets do not set out from the beginning of Aries in Āryabhaṭa, nor do Mars and the rest in Śrīṣeṇa, nor do the Sun and the rest in Viṣṇucandra.
 
 **2.47.** Because the true positions of Mars and the rest fall far off the mark in Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, the learned have no respect for them.
 
@@ -276,7 +276,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.53.** Mercury and Venus rise in the west at 50 and 24 degrees, and they set in the west at 155 and 177 degrees. At the degrees of a circle minus those degrees, rising and setting happen in the east in reverse order.
 
-**2.54.** The planets are true at midday and midnight, and they become true at sunrise and sunset from half the Sun's ascensional difference. When the coming position is greater than the past one, a planet is not retrograde. When it is less, the planet is retrograde.
+**2.54.** The planets are true at midday and midnight, and they become true at sunrise and sunset from the Sun's ascensional difference. When the coming position is greater than the past one, a planet is not retrograde. When it is less, the planet is retrograde.
 
 **2.55.** Multiply the Sine of the Sun's longitude by the Sine of 24 degrees and divide by the Radius. The quotient is the desired Sine of the Sun's declination, north or south of the equator.
 
@@ -284,11 +284,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.57.** Multiply the Sine of the declination by the equinoctial shadow and divide by 12 to get the Earth Sine in the day circle. Keep it intact, multiply it by the Radius, and divide
 
-**2.58.** by the day radius. That gives the Sine of decrease and increase, and its arc is the ascensional difference in prāṇas. Divide by 6 to get vināḍikās, and divide the vināḍikās by 60 to get nāḍikās.
+**2.58.** by the day radius. That gives the Sine of decrease and increase, and its arc is the ascensional difference in breaths. Divide by 6 to get vināḍikās, and divide the vināḍikās by 60 to get nāḍikās.
 
-**2.59.** Multiply the daily motion by the ghaṭikās of half the ascensional difference and divide by 60. The result is in minutes and smaller parts. Subtract it at sunrise and add it at sunset in the northern hemisphere, and do the reverse in the southern hemisphere.
+**2.59.** Multiply the daily motion by the ghaṭikās of the ascensional difference and divide by 60. The result is in minutes and smaller parts. Subtract it at sunrise and add it at sunset in the northern hemisphere, and do the reverse in the southern hemisphere.
 
-**2.60.** For the lengths of day and night in ghaṭikās, take 15, add and subtract the ghaṭikās of half the ascensional difference in the northern hemisphere, or subtract and add them in the southern hemisphere, and double the results.
+**2.60.** For the lengths of day and night in ghaṭikās, take 15, add and subtract the ghaṭikās of the ascensional difference in the northern hemisphere, or subtract and add them in the southern hemisphere, and double the results.
 
 **2.61.** Divide a planet's minutes of longitude by 800, and the quotient is the number of asterisms it has passed, counted from Aśvinī. Divide the elapsed and the remaining minutes of the current asterism by the daily motion to get days, or multiply them by 60 first to get ghaṭikās.
 
@@ -304,7 +304,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **2.67.** Because there are so many of them, I have not stated here the calculations for the beginnings and endings of sign entrances, asterisms, lunar days, half lunar days, and vyatipātas. I will explain them in the supplement on true motion.
 
-**2.68.** This is the second chapter, True Motion, in 67 āryā verses, on Sines, epicycles, finding true planets, daily motion, half the ascensional difference, asterisms, lunar days, and half lunar days.
+**2.68.** This is the second chapter, True Motion, in 67 āryā verses, on Sines, epicycles, finding true planets, daily motion, the ascensional difference, asterisms, lunar days, and half lunar days.
 
 ## Chapter 3
 
@@ -336,27 +336,27 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **3.13.** Take the degrees of zenith distance at any chosen midday and the degrees of declination. Their sum in the six signs beginning with Aries, or their difference in the six signs beginning with Libra, gives the degrees of geographical latitude. When the shadow is south in the six signs beginning with Aries, take their difference.
 
-**3.14.** Compute as before the Sines, the day radii, and the prāṇas of the ascensional difference for Aries, Taurus, and Gemini. Subtract each of those ascensional differences from the one below it to get the prāṇas of the parts of the ascensional difference.
+**3.14.** Compute as before the Sines, the day radii, and the breaths of the ascensional difference for Aries, Taurus, and Gemini. Subtract each of those ascensional differences from the one below it to get the breaths of the parts of the ascensional difference.
 
-**3.15.** Divide the day radius of Gemini by the day radii of the signs beginning with Aries, and multiply by their Sines. The differences of the arcs you get are the prāṇas of the rising times at Laṅkā.
+**3.15.** Divide the day radius of Gemini by the day radii of the signs beginning with Aries, and multiply by their Sines. The differences of the arcs you get are the breaths of the rising times at Laṅkā.
 
 **3.16.** Or subtract the square of the Sine of the declination from the square of the Sine, multiply the Radius by the square root of that difference, and divide by the day radius. Find their arcs and subtract each from the one below it.
 
-**3.17.** Set down the Laṅkā rising times in direct and reverse order. Diminish the first three and increase the next three by their own prāṇas of the ascensional difference, standing in direct and reverse order. These, and the same reversed, are the prāṇas of the rising times. Compute the Sun for the given time.
+**3.17.** Set down the Laṅkā rising times in direct and reverse order. Diminish the first three and increase the next three by their own breaths of the ascensional difference, standing in direct and reverse order. These, and the same reversed, are the breaths of the rising times. Compute the Sun for the given time.
 
-**3.18.** Multiply the minutes of the sign not yet passed by the Sun by the prāṇas of its own rising time, and divide by the minutes in a sign. Subtract the resulting prāṇas from the prāṇas of the question.
+**3.18.** Multiply the minutes of the sign not yet passed by the Sun by the breaths of its own rising time, and divide by the minutes in a sign. Subtract the resulting breaths from the breaths of the question.
 
-**3.19.** Add the untraversed part of the sign to the Sun. From the remaining prāṇas, subtract in order as many rising times as can be subtracted, and add that many signs to the Sun.
+**3.19.** Add the untraversed part of the sign to the Sun. From the remaining breaths, subtract in order as many rising times as can be subtracted, and add that many signs to the Sun.
 
-**3.20.** Multiply the remainder by 30 and divide by the rising prāṇas of the sign that could not be subtracted. Add the resulting degrees and smaller parts to the Sun. When you have done this, you have the ascendant.
+**3.20.** Multiply the remainder by 30 and divide by the rising breaths of the sign that could not be subtracted. Add the resulting degrees and smaller parts to the Sun. When you have done this, you have the ascendant.
 
-**3.21.** Multiply the untraversed minutes of the Sun's sign by its rising time and divide by the minutes in a sign. Set aside the prāṇas you get, and add the untraversed part of the sign to the Sun.
+**3.21.** Multiply the untraversed minutes of the Sun's sign by its rising time and divide by the minutes in a sign. Set aside the breaths you get, and add the untraversed part of the sign to the Sun.
 
-**3.22.** Add signs to the Sun until it equals the signs of the ascendant, and add the prāṇas of the added signs to the prāṇas you set aside.
+**3.22.** Add signs to the Sun until it equals the signs of the ascendant, and add the breaths of the added signs to the breaths you set aside.
 
-**3.23.** Multiply the excess minutes beyond that by the rising time of that sign, and divide by the minutes in a sign. Add the resulting prāṇas to those prāṇas, and repeat to get the prāṇas since sunrise.
+**3.23.** Multiply the excess minutes beyond that by the rising time of that sign, and divide by the minutes in a sign. Add the resulting breaths to those breaths, and repeat to get the breaths since sunrise.
 
-**3.24.** Before sunrise, diminish the Sun by the prāṇas of the question using the traversed signs, and you get the ascendant. Diminish the Sun in this same way until it equals the ascendant, and you get the time before sunrise.
+**3.24.** Before sunrise, diminish the Sun by the breaths of the question using the traversed signs, and you get the ascendant. Diminish the Sun in this same way until it equals the ascendant, and you get the time before sunrise.
 
 **3.25.** Take the smaller of the elapsed and remaining parts of the day, and diminish it by the ascensional difference in the northern hemisphere or increase it in the southern. Take its Sine and multiply by the day radius.
 
@@ -374,7 +374,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **3.32.** Or multiply that product by 12 and divide by the product of the Radius and the equinoctial hypotenuse to get the Sine of the altitude. Subtract the square of 12 from the square of the hypotenuse, and the square root is the shadow.
 
-**3.33.** If the prāṇas of the question are fewer and the prāṇas of the ascensional difference are greater, subtract that divided Sine from the Earth Sine, or subtract the Sine from the Sine of the ascensional difference. Do the rest as already stated.
+**3.33.** If the breaths of the question are fewer and the breaths of the ascensional difference are greater, subtract that divided Sine from the Earth Sine, or subtract the Sine from the Sine of the ascensional difference. Do the rest as already stated.
 
 **3.34.** Add the Earth Sine to the day radius in the northern hemisphere, or subtract it in the southern, and you get the midday end-Sine. Add the Sine of decrease and increase to the Radius in the northern hemisphere, or subtract it in the southern, and you get the end-Sine.
 
@@ -386,21 +386,21 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **3.38.** Divide the Radius by the hypotenuse of the shadow and multiply by the equinoctial hypotenuse. Diminish the quotient by the Earth Sine in the northern hemisphere, or increase it by the Earth Sine in the southern.
 
-**3.39.** Multiply this by the Radius and divide by the day radius. Take the arc of that quotient, and add the prāṇas of the ascensional difference in the northern hemisphere, or subtract them in the southern.
+**3.39.** Multiply this by the Radius and divide by the day radius. Take the arc of that quotient, and add the breaths of the ascensional difference in the northern hemisphere, or subtract them in the southern.
 
-**3.40.** Those are the elapsed prāṇas of the day in the eastern half of the day, or the remaining prāṇas in the western half. Subtract that quotient from the Radius. The arc of the remainder, taken as a Versed Sine, is the prāṇas of the hour angle.
+**3.40.** Those are the elapsed breaths of the day in the eastern half of the day, or the remaining breaths in the western half. Subtract that quotient from the Radius. The arc of the remainder, taken as a Versed Sine, is the breaths of the hour angle.
 
 **3.41.** Multiply the square of the Radius by the equinoctial hypotenuse, and divide by the day radius multiplied by the hypotenuse of the shadow. With this result, in the northern hemisphere,
 
-**3.42.** subtract the Sine of decrease and increase, and in the southern hemisphere add it. Take the arc, and add the prāṇas of the ascensional difference in the northern hemisphere, or subtract them in the southern. Those are the prāṇas in the eastern and western halves of the day,
+**3.42.** subtract the Sine of decrease and increase, and in the southern hemisphere add it. Take the arc, and add the breaths of the ascensional difference in the northern hemisphere, or subtract them in the southern. Those are the breaths in the eastern and western halves of the day,
 
-**3.43.** elapsed and remaining of the day. Subtract that result from the end-Sine, and find the arc of the remainder from the Versed Sines. Those are the prāṇas of the hour angle in the eastern and western halves of the day.
+**3.43.** elapsed and remaining of the day. Subtract the result of that division from the end-Sine, and find the arc of the remainder from the Versed Sines. Those are the breaths of the hour angle in the eastern and western halves of the day.
 
-**3.44.** Multiply the end-Sine by the midday shadow hypotenuse and divide by the hypotenuse of the shadow. Subtract the result from the end-Sine. The arc of the remainder, taken as a Versed Sine, is the hour angle from midday, in prāṇas.
+**3.44.** Multiply the end-Sine by the midday shadow hypotenuse and divide by the hypotenuse of the shadow. Subtract the result from the end-Sine. The arc of the remainder, taken as a Versed Sine, is the hour angle from midday, in breaths.
 
 **3.45.** Take the result of that division once more. Diminish or increase it by the Sine of the ascensional difference, and take its arc as a direct Sine. Add or subtract the ascensional difference, and you get the elapsed part of the day in the forenoon, or the remaining part in the afternoon.
 
-**3.46.** The Versed Sine is the Radius plus the direct Sine of the excess, and the arc is 90 degrees plus the arc of the excess. When the subtraction is reversed, subtract the arc from the prāṇas of the ascensional difference, and do the rest as before.
+**3.46.** The Versed Sine is the Radius plus the direct Sine of the excess, and the arc is 90 degrees plus the arc of the excess. When the subtraction is reversed, subtract the arc from the breaths of the ascensional difference, and do the rest as before.
 
 **3.47.** Take the difference of the degrees of the midday Sun's declination and the geographical latitude when they are in the same direction, or their sum when in opposite directions. Those are the degrees of zenith distance. Subtract the degrees of zenith distance from 90, and the remaining degrees are the altitude.
 
@@ -428,11 +428,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **3.59.** In the circle of a desired shadow, the rising-setting line joins its two amplitude points. By proportion, the distance from that line to that gnomon is the equinoctial shadow, and the same proportion gives the Sine of the amplitude here.
 
-**3.60.** Take the difference between the distance from the gnomon to the east-west line and the digits of the equinoctial shadow when south, or their sum when north. Multiply by the Sine of the colatitude and divide by the hypotenuse of the shadow to get the Sine of the declination.
+**3.60.** Take the difference between the distance from the gnomon to the east-west line and the fingerbreadths of the equinoctial shadow when south, or their sum when north. Multiply by the Sine of the colatitude and divide by the hypotenuse of the shadow to get the Sine of the declination.
 
 **3.61.** Multiply the Sine of the declination by the Radius, divide by the Sine of 24 degrees, and take the arc. Keep it as it is in the quadrant from Aries onward, subtract it from half a circle in the quadrant from Cancer onward, add half a circle in the quadrant from Libra onward,
 
-**3.62.** and subtract it from a full circle in the quadrant from Capricorn onward. That gives the true Sun. Apply the negative and positive corrections in reverse, repeatedly, and you get the mean Sun. From this, find the difference of longitude and the time elapsed in the yuga, and from those find the mean planets as before.
+**3.62.** and subtract it from a full circle in the quadrant from Capricorn onward. That gives the true Sun. Apply the negative and positive corrections in reverse, repeatedly, and you get the mean Sun. From this, find the difference of longitude and the time elapsed in the cycle, and from those find the mean planets as before.
 
 **3.63.** For the elevation of the Moon's horn, find the gnomon for the elapsed or remaining nāḍikās of the night by the rule for the opposite hemisphere, or with the nāḍikās between midnight and the Sun.
 
@@ -446,7 +446,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **Lunar Eclipses** (*Candragrahaṇa*) — Angular diameters of the Moon and Earth's shadow, lunar latitude, eclipse half-duration, totality, deflection, the bite at a chosen time, and the color of the eclipsed Moon. ([Sanskrit + notes for Chapter 4](chapters/ch04.md))
 
-**4.1.** The wise seek knowledge of time chiefly to know the syzygies. In eclipses of the Moon and the Sun, that knowledge shows itself clearly through their features.
+**4.1.** The wise seek knowledge of time chiefly to know the new and full moons. In eclipses of the Moon and the Sun, that knowledge shows itself clearly through their features.
 
 **4.2.** Direction, color, deflection, time, the closing, the opening, duration, totality, the touch, the shadow, the release, the bite, the bite at a chosen time, and the drawing:
 
@@ -488,13 +488,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 ## Chapter 5
 
-**Solar Eclipses** (*Arkagrahaṇa*) — Parallax in longitude and latitude from the nonagesimal, corrected syzygy time, eclipse half-duration, the bite at a chosen time, and deflection for eclipses of the Sun. ([Sanskrit + notes for Chapter 5](chapters/ch05.md))
+**Solar Eclipses** (*Arkagrahaṇa*) — Parallax in longitude and latitude from the nonagesimal, the corrected time of the new moon, eclipse half-duration, the bite at a chosen time, and deflection for eclipses of the Sun. ([Sanskrit + notes for Chapter 5](chapters/ch05.md))
 
 **5.1.** Because observation and calculation do not agree in a solar eclipse with the five Sines, I will explain how to bring them into agreement. At the end of the lunar day,
 
 **5.2.** when the Sun equals the ascendant minus 3 signs, there is no parallax in longitude. It occurs when the Sun is greater or less than that. When the Sine of its northern declination equals the Sine of the geographical latitude, there is then no
 
-**5.3.** parallax in latitude. Otherwise it occurs. When it occurs, bring the ascendant minus 3 signs up to the ascendant by its rising times to get the ghaṭikās elapsed since it rose. Find its gnomon with its prāṇas of ascensional difference.
+**5.3.** parallax in latitude. Otherwise it occurs. When it occurs, bring the ascendant minus 3 signs up to the ascendant by its rising times to get the ghaṭikās elapsed since it rose. Find its gnomon, the Sine of its altitude, with its breaths of ascensional difference.
 
 **5.4.** Divide the square of the Radius by four times the gnomon. Divide the Sine of the difference between the Sun at that instant and the ascendant minus 3 signs by that quotient.
 
@@ -538,7 +538,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **5.25.** The rest is as before. With the true Sun, Moon, and node taught by Brahmā, the eclipse is exact. Āryabhaṭa and the others did not teach it. Because their Sun, Moon, and node are not true, their eclipse is not exact.
 
-**5.26.** When only one digit is left free on the Moon's disk, its color is red. The Sun, though, is said to be black in every case.
+**5.26.** When only one fingerbreadth is left free on the Moon's disk, its color is red. The Sun, though, is said to be black in every case.
 
 **5.27.** In 26 āryā verses on the desired bite, totality, half-duration, parallax in latitude, parallax in longitude, and the rest, this is the fifth chapter, on the solar eclipse.
 
@@ -550,7 +550,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **6.2.** When a planet is less than the Sun, it becomes visible in the east if its daily motion is less than the Sun's, and invisible if its daily motion is greater. When a planet is greater than the Sun, it becomes visible in the west if its daily motion is greater than the Sun's, and invisible if its daily motion is less.
 
-**6.3.** Multiply the latitude by the declination of the planet plus three signs, and divide by the Radius to get minutes. Subtract them when those two have the same direction, and add them when they have opposite directions.
+**6.3.** Multiply the latitude by the declination of the point 3 signs ahead of the planet, and divide by the Radius to get minutes. Subtract them when those two have the same direction, and add them when they have opposite directions.
 
 **6.4.** Multiply the latitude by the equinoctial shadow and divide by 12. When the latitude is north, take the result as negative for the rising ascendant and positive for the descendant. When the latitude is south, take it as positive for the rising ascendant and negative for the descendant.
 
@@ -620,17 +620,17 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **8.1.** Because there is an interval between the Moon and the ascendant in the east and between the descendant and the Moon in the west, and because the Moon has a shadow every day, I will explain how to calculate it.
 
-**8.2.** From the Sun, the ascendant, the Moon, and the node for the time of the touch or for a desired time, find the Moon's rising ascendant, its setting descendant, and its own ascensional difference in prāṇas.
+**8.2.** From the Sun, the ascendant, the Moon, and the node for the time of the touch or for a desired time, find the Moon's rising ascendant, its setting descendant, and its own ascensional difference in breaths.
 
 **8.3.** If the ascendant is greater than the rising ascendant and less than the setting descendant plus 6 signs, then the Moon is visible. When it is visible, it has a shadow.
 
 **8.4.** In the east, make the rising ascendant equal to the ascendant, and in the west, make the ascendant equal to the setting descendant plus 6 signs. You get the elapsed and remaining ghaṭikās from the local rising times.
 
-**8.5.** When the elapsed or remaining ghaṭikās equal its own half-day, the Moon is at the midpoint. From the elapsed or remaining nāḍikās, or from the nāḍikās of the hour angle, find the Sine of the altitude just as you do for the Sun.
+**8.5.** When the elapsed or remaining ghaṭikās equal its own half-day, the Moon is at its midpoint, on the meridian. From the elapsed or remaining nāḍikās, or from the nāḍikās of the hour angle, find the Sine of the altitude just as you do for the Sun.
 
 **8.6.** Increase the arc of the Sine of the altitude by the minutes of half the true diameter, and take its Sine. Subtract from it the Sine of 1/15 of the minutes of the mean daily motion of the Sun or the Moon. That is the divisor.
 
-**8.7.** Multiply the Sine of the zenith distance by 12 and divide by that divisor. The quotient, in digits and smaller parts, is the exact shadow of the Moon at the touch. Otherwise it is approximate.
+**8.7.** Multiply the Sine of the zenith distance by 12 and divide by that divisor. The quotient, in fingerbreadths and smaller parts, is the exact shadow of the Moon at the touch. Otherwise it is approximate.
 
 **8.8.** Find the meridian shadow of the Moon from the degrees of its true declination, just as you do for the Sun. For Mars and the other planets, work just as you do for the Moon. For the stars, do the same from their own polar longitudes.
 
@@ -720,19 +720,19 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **10.13.** Even after you do the correction for the observer taught by Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, observation and calculation do not agree day by day at rising or setting.
 
-**10.14.** Because this happens for the stars, Agastya, and Mṛgavyādha, I will teach a correction for the observer where observation and calculation agree. Give this to a student who has lived with you a long time.
+**10.14.** Since observation and calculation do not agree for the stars, Agastya, and Mṛgavyādha, I will teach a correction for the observer that makes them agree. Give it to a pupil who has lived with you a long time.
 
 **10.15.** Call the Sine of the declination "that declination." Add the degrees of latitude and the arc of declination when they lie in the same direction, or take their difference when they lie in opposite directions. The Sine of that result is its own Sine of the declination.
 
 **10.16.** You find them this way for the polar longitudes of a star and Agastya. On a planet, do the first correction for the observer with that declination of the planet, and from that result find its own Sine of the declination too, just as for a star or Agastya.
 
-**10.17.** Multiply the latitude by the declination of the planet plus 3 signs, and divide by the Radius to get prāṇas. Convert them using the rising times, and subtract them from the planet when those two lie in the same direction, or add them when they lie in opposite directions. Do this for a planet, not for the polar longitude of a star or Agastya.
+**10.17.** Multiply the latitude by the declination of the point 3 signs ahead of the planet, and divide by the Radius to get breaths. Convert them using the rising times, and subtract them from the planet when those two lie in the same direction, or add them when they lie in opposite directions. Do this for a planet, not for the polar longitude of a star or Agastya.
 
-**10.18.** From that Sine of the declination and the body's own Sine of the declination, compute separately the prāṇas of ascensional difference for the Moon and the rest, just as for the Sun. Take their difference when the two declinations lie in the same direction, and their sum when they lie in opposite directions.
+**10.18.** From that Sine of the declination and the body's own Sine of the declination, compute separately the breaths of ascensional difference for the Moon and the rest, just as for the Sun. Take their difference when the two declinations lie in the same direction, and their sum when they lie in opposite directions.
 
-**10.19.** Using the rising times, subtract those prāṇas from the planet, or from the polar longitude of a star or of Agastya, when the latitude is north, and add them when it is south. This gives the ascendant.
+**10.19.** Using the rising times, subtract those breaths from the planet, or from the polar longitude of a star or of Agastya, when the latitude is north, and add them when it is south. This gives the ascendant.
 
-**10.20.** That holds for the rising of a planet, a star, or Agastya. At setting, add 6 signs first, add those prāṇas when the latitude is north and subtract them when it is south, and add 6 signs again. This gives the descendant.
+**10.20.** That holds for the rising of a planet, a star, or Agastya. At setting, add 6 signs first, add those breaths when the latitude is north and subtract them when it is south, and add 6 signs again. This gives the descendant.
 
 **10.21.** When the ascendant at night is greater than the rising ascendant and less than the point of the descendant plus 6 signs, the Moon is visible, and by day too. Otherwise it is not visible.
 
@@ -774,7 +774,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **10.40.** Mṛgavyādha lies at the 26th degree of Gemini, with a southern latitude of 40 degrees from the declination of that degree. Treat the rest just like Agastya.
 
-**10.41.** Multiply the Sine of its own declination by the Radius and divide by the Sine of the colatitude to get the Sine of the amplitude. Every day, the rising and setting of the stars, the planets, and the sage take place at the tip of the Sine of the amplitude.
+**10.41.** Multiply the Sine of its own declination by the Radius and divide by the Sine of the colatitude to get the Sine of the amplitude. Every day, the rising and setting of the stars, the planets, and the sage Agastya take place at the tip of the Sine of the amplitude.
 
 **10.42.** Take the sum of the Sine of the amplitude and the base of the gnomon when they have the same direction, and their difference when they have opposite directions. That gives the distance of the foot of the gnomon from the east-west line, and the planet or star lies at the tip of that gnomon.
 
@@ -818,37 +818,37 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **10.62.** A person is not a master even if he knows the treatises of Āryabhaṭa, Viṣṇucandra, and the others. Mastership belongs to whoever knows the dust-work of Brahmā.
 
-**10.63.** When a person knows the meritorious and wondrous threefold course of the Sun, the Moon, and the darkness spoken by Brahmā, he attains the worlds of the Sun, the Moon, and Rāhu, and fame here as well.
+**10.63.** When a person knows the threefold course of the Sun, the Moon, and the darkness that Brahmā told, which is wondrous and does good, he reaches the worlds of the Sun, the Moon, and Rāhu, and fame here as well.
 
-**10.64.** Others have said this as well. Whoever thoroughly knows a given planet surely goes to that planet's world, and whoever knows all 8 planets goes to the supreme Brahman.
+**10.64.** Others have said this as well. Whoever thoroughly knows a given planet surely goes to that planet's world, and whoever knows all 8 planets goes to the highest brahman.
 
 **10.65.** Mean motion, true motion, the three questions, the eclipses of the Moon and the Sun, rising and setting, the elevation of the Moon's horn and its shadow for every ghaṭikā,
 
 **10.66.** the conjunction of planets, and the conjunction of stars and planets: in 10 chapters, 378 āryā verses make up the dust-work in the system of Brahmā, free of mistakes.
 
-**10.67.** A teacher must not give the dust-work to someone who makes a counter-work. Whoever makes a counter-work against it loses his merit.
+**10.67.** A teacher must not give the dust-work to someone who makes a travesty of it. Whoever makes a travesty of it loses the good he has done.
 
-**10.68.** What was stated in the conjunction of planets is rough. What is stated here is exact for planets, stars, the sage, the Moon's shadow, the elevation of the horn, the rising of the stars, and the rest.
+**10.68.** What was stated in the conjunction of planets is rough. What is stated here is exact for planets, stars, the sage Agastya, the Moon's shadow, the elevation of the horn, the rising of the stars, and the rest.
 
 **10.69.** No one at all who knows a treatise other than what is taught in the system of Brahmā knows the rising and setting of a chosen star from sunset or from a chosen elapsed part of the night.
 
-**10.70.** On the polar longitudes and latitudes of the stars and the sage, the nāḍikās of the rising and setting of the planets, and the rest, this tenth chapter, on the conjunction of stars and planets, has 70 āryā verses.
+**10.70.** On the polar longitudes and latitudes of the stars and the sage Agastya, the nāḍikās of the rising and setting of the planets, and the rest, this tenth chapter, on the conjunction of stars and planets, has 70 āryā verses.
 
 ## Chapter 11
 
 **Examination of Treatises** (*Tantraparīkṣā*) — A critique of mathematical and astronomical errors in Āryabhaṭa, Śrīṣeṇa, Viṣṇucandra, Pradyumna, Lāṭadeva, and earlier treatises. ([Sanskrit + notes for Chapter 11](chapters/ch11.md))
 
-**11.1.** Some have their sight blocked by a film of ignorance and teach a siddhānta other than the Brāhma siddhānta. I will set out the mistakes they make where they differ on the yuga and the rest.
+**11.1.** Some have their sight blocked by a film of ignorance and teach another system than that of Brahmā. I will set out the mistakes they make where they differ on the cycle and the rest.
 
-**11.2.** The authors of the collections and the Vedic limbs teach a five-year yuga of the Sun and the Moon. That is wrong, because they do not know the intercalary months, the omitted lunar days, and the true lunar days.
+**11.2.** The authors of the collections and of the limbs of the Veda teach a five-year cycle of the Sun and the Moon. That is wrong, because they do not know the intercalary months, the omitted lunar days, and the true lunar days.
 
 **11.3.** The Jina taught that there are 54 asterisms, two Suns, and two Moons. That is wrong, because the Pole-Fish completes a full turn in a single day.
 
-**11.4.** Āryabhaṭa says that three quarters of a yuga had elapsed at the start of the Kali yuga. Because both the beginning and the end of his own yuga fall inside the Kṛta yuga, that does not hold.
+**11.4.** Āryabhaṭa says that three quarters of a cycle had elapsed at the start of the Kali age. Because both the beginning and the end of his own cycle fall inside the Kṛta age, that does not hold.
 
-**11.5.** He stated that the revolutions of the Sun in a yuga are 4,320,000, and that is the exact yuga of both. For what reason, then, is the difference between them 300 sunrises?
+**11.5.** He stated that the revolutions of the Sun in a cycle are 4,320,000, and that is the exact cycle of both. For what reason, then, is the difference between them 300 sunrises?
 
-**11.6.** He says that the yuga, the year, and the rest began together at the start of the bright half of Caitra. That is wrong, because that is a true yuga only from the fixity of the slow apogees and nodes.
+**11.6.** He says that the cycle, the year, and the rest began together at the start of the bright half of Caitra. That is wrong, because it is a true cycle only if the slow apogees and the nodes stand still.
 
 **11.7.** When an apogee's motion is less than the planet's daily motion, it is a slow apogee. When its motion is greater, it is a fast apogee. For that reason, the slow apogees other than the Moon's do not hold without daily motion.
 
@@ -856,13 +856,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **11.9.** Āryabhaṭa said that he knows the motion of the eight planets. That is wrong. If an eclipse is not caused by Rāhu, then the node is not Rāhu, the eighth planet.
 
-**11.10.** His yuga, Manu, and kalpa, the time elapsed since the start of the kalpa, and the time elapsed since the start of the Kṛta yuga do not equal those stated in the remembered teachings. For that reason, Āryabhaṭa does not know mean motion.
+**11.10.** His cycle, his time of a Manu, and his day of Brahmā, the time elapsed since the start of the day of Brahmā, and the time elapsed since the start of the Kṛta age do not equal those stated in the remembered teachings. For that reason, Āryabhaṭa does not know mean motion.
 
-**11.11.** In his sunrise system, the opening weekday at the start of the kalpa turns out to be Thursday. Since it does not turn out to be Sunday, he is off-key on the very Oṃ.
+**11.11.** In his sunrise system, the opening weekday at the start of the day of Brahmā turns out to be Thursday. Since it does not turn out to be Sunday, he is off-key on the very Oṃ.
 
-**11.12.** Āryabhaṭa said that the lords of the days are every fourth from sunrise. That is wrong, because he declared that at sunrise in Laṅkā the Sun sets in Siddhapura.
+**11.12.** Āryabhaṭa said that the rulers of the days are every fourth from sunrise. That is wrong, because he declared that at sunrise in Laṅkā the Sun sets in Siddhapura.
 
-**11.13.** When 14,400 years of the yuga have elapsed, there is a difference of one weekday between the sunrise system and the midnight system.
+**11.13.** When 14,400 years of the cycle have elapsed, there is a difference of one weekday between the sunrise system and the midnight system.
 
 **11.14.** The mean planet of the midnight system is less than that of the sunrise system by one day's motion. Which of these two is exact is not settled, so not even one of them is exact.
 
@@ -870,7 +870,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **11.16.** If you do not know the diameter of the Earth, the difference of longitude is useless. If you do not know that, you do not know the end of the true lunar day. When the lunar day is ruined, both eclipses are ruined.
 
-**11.17.** If the Earth moves one minute in a prāṇa, then from where does it travel, and along what path? And if the Earth rotates, why do high structures not fall?
+**11.17.** If the Earth moves one minute in a breath, then from where does it travel, and along what path? And if the Earth rotates, why do high structures not fall?
 
 **11.18.** In the sunrise system, one epicycle multiplies the base in an odd quadrant and another in an even quadrant. That is wrong, because the result at the end of an odd quadrant does not equal the result at the beginning of an even quadrant.
 
@@ -934,7 +934,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **11.48.** From Lāṭa, the mean Sun and Moon, the Moon's slow apogee and the Moon's node, and the mean positions of Mars, Mercury's fast apogee, Jupiter, Venus's fast apogee, and Saturn,
 
-**11.49.** the Vāsiṣṭha years elapsed of the yuga and revolutions, the pādas made by Vijayanandin, and the slow apogees, epicycles, nodes, rules for true positions, and the rest from Āryabhaṭa:
+**11.49.** from the Vāsiṣṭha, the years elapsed of the cycle and the revolutions, the foot-books made by Vijayanandin, and from Āryabhaṭa, the slow apogees, epicycles, nodes, rules for true positions, and the rest:
 
 **11.50.** Śrīṣeṇa took all these and turned the Romaka, a heap of jewels, into a patchwork rag. Viṣṇucandra took these very same things and did the same to the Vāsiṣṭha.
 
@@ -942,23 +942,23 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **11.52.** Someone ignorant of the sphere gave the center of the epicycle the name "apogee." Because a planet standing there is not at its highest, he does not even know what the apogee is.
 
-**11.53.** At the beginning of the mahāyuga, the minutes of latitude are different, and because the slow apogees are different, the true planets are increased by the corrections. Because of that, the nodes and slow apogees are not exact.
+**11.53.** At the beginning of the great cycle, the minutes of latitude are different, and because the slow apogees are different, the true planets are increased by the corrections. Because of that, the nodes and slow apogees are not exact.
 
-**11.54.** At the end of Gemini, the nāḍikās of day and night are longest and shortest, and the seasons follow the Sun's motion. There is no yuga of the solstices driven by the solstices, so both solstices are fixed too.
+**11.54.** At the end of Gemini the day has the most nāḍikās and the night the fewest, and the seasons follow the Sun's motion. There is no cycle in which the solstices move, so the two solstices are fixed.
 
-**11.55.** Śrīṣeṇa, Viṣṇucandra, and the rest called the product of those yugas a mahāyuga. That is rough, because at the beginning of the mahāyuga there are visible minutes on the planets.
+**11.55.** Śrīṣeṇa, Viṣṇucandra, and the rest called the product of those cycles a great cycle. That is rough, because at the beginning of the great cycle there are visible minutes on the planets.
 
-**11.56.** In the remembered teachings it is stated that the planets and stars come into being at the beginning of a day of Brahmā, and dissolution comes at the end of the day. Because there are very many of those days in a mahāyuga, this mahāyuga is not established.
+**11.56.** In the remembered teachings it is stated that the planets and stars come into being at the beginning of a day of Brahmā, and dissolution comes at the end of the day. Because there are very many of those days in a great cycle, this great cycle is not established.
 
-**11.57.** Because the planets, lunar days, half lunar days, asterisms, days, and months disagree every day, who would touch a pāda with his foot in eclipses, planetary conjunctions, and the rest?
+**11.57.** Because the planets, lunar days, half lunar days, asterisms, days, and months disagree every day, who would touch a foot-book with his foot in eclipses, planetary conjunctions, and the rest?
 
-**11.58.** Because Aṅkaciti, Vijayanandin, Pradyumna, and the rest are pāda handbooks, their faults are not written here.
+**11.58.** Because Aṅkaciti, Vijayanandin, Pradyumna, and the rest are foot-books, their faults are not written here.
 
 **11.59.** In this way, those who seek the planets quarrel fiercely in many ways, as if possessed by obstinacy, without knowing the alignment of the Sun, Moon, and Earth in the Brāhmasphuṭasiddhānta.
 
 **11.60.** When treatises break down like this every day, a wise person should recognize it and put effort into the one where observation and calculation always agree.
 
-**11.61.** Because observation and calculation always agree in the Brāhma for lunar and solar eclipses, the Moon's shadow, and the rest, the Brāhma is the exact siddhānta.
+**11.61.** Because observation and calculation always agree in the system of Brahmā for lunar and solar eclipses, the Moon's shadow, and the rest, the system of Brahmā is the exact one.
 
 **11.62.** Everyone who knows the sphere knows the faults of these treatises taught by Āryabhaṭa and the rest, stated in the chapter on faults.
 
@@ -1062,7 +1062,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **12.47.** The area of the shape multiplied by the height is the solid volume, or half the sum of the top and bottom multiplied by the height and the length. Divide the solid volume by the solid volume of one brick to get the number of bricks.
 
-**12.48.** Multiply the width and length in digits together, multiply by the number of saw-cuts, and divide by 42. That quotient is in cubit-digits, and 96 of them make one task.
+**12.48.** Multiply the width and length in fingerbreadths together, multiply by the number of saw-cuts, and divide by 42. That quotient is in pieces one cubit long and one fingerbreadth wide, and 96 of them make one task.
 
 **12.49.** That holds for teak and similar woods. For silk-cotton wood a task is 200, for bījaka 120, for śāla, pine, and similar woods 100, and for avidāru woods 64.
 
@@ -1098,15 +1098,15 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **12.65.** Choose that number so that the quotient equals it across successive places. Add the quotient to that divisor or subtract it from that divisor, and halve the result to get the square root of the sum or difference of the squares. Or add the quotient to the other quantity, or subtract it from the other quantity.
 
-**12.66.** This is only a brief pointer. I will explain the rest in the derivation of the Sines and in the grinder. The twelfth chapter has 66 āryā verses on addition and the rest.
+**12.66.** This is only a brief pointer. I will explain the rest in the derivation of the Sines and in the grinding. The twelfth chapter has 66 āryā verses on addition and the rest.
 
 ## Chapter 13
 
-**Supplement on Mean Motions** (*Madhyagatyuttara*) — Additional problems and rules on elapsed days, intercalary months, omitted lunar days, weekday and hour lords, Jovian years, and mean planetary positions. ([Sanskrit + notes for Chapter 13](chapters/ch13.md))
+**Supplement on Mean Motions** (*Madhyagatyuttara*) — Additional problems and rules on elapsed days, intercalary months, omitted lunar days, the rulers of weekdays and hours, Jovian years, and mean planetary positions. ([Sanskrit + notes for Chapter 13](chapters/ch13.md))
 
 **13.1.** I will set out the chapters of problems, with their answers, that enlarge a mathematician's mind. Once you know them, you become a master among the wise who know the treatises.
 
-**13.2.** Whoever knows the time elapsed in the yuga from given intercalary months with their fractions, or from omitted lunar days, or from the number of days elapsed, knows the treatises on time.
+**13.2.** Whoever knows the time elapsed in the cycle from given intercalary months with their fractions, or from omitted lunar days, or from the number of days elapsed, knows the treatises on time.
 
 **13.3.** Whoever knows the omitted lunar days from intercalary months with their fractions, the intercalary months from omitted lunar days, or any desired planet from those two, knows the treatises on time.
 
@@ -1122,31 +1122,31 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **13.8.** Whoever knows the nodes with forward motion, the planets with backward motion, and the day of the week from Saturn and the rest in reverse order, knows the treatises on time.
 
-**13.9.** Whoever knows vyatipāta, vaidhṛta, Jupiter's year, a planet's own apogee-and-perigee revolutions, and the conjunctions of two planets in a yuga, knows the treatises on time.
+**13.9.** Whoever knows vyatipāta, vaidhṛta, Jupiter's year, a planet's own apogee-and-perigee revolutions, and the conjunctions of two planets in a cycle, knows the treatises on time.
 
-**13.10.** Whoever knows the lords of the civil month, the civil year, and the hour, and any desired mean planets from a sum of chosen mean planets increased or diminished by others multiplied by chosen numbers, is a mathematician.
+**13.10.** Whoever knows the rulers of the civil month, the civil year, and the hour, and any desired mean planets from a sum of chosen mean planets increased or diminished by others multiplied by chosen numbers, is a mathematician.
 
-**13.11.** Multiply the elapsed intercalary months by the solar days of a yuga, add their own remainder, and divide by the intercalary months of a yuga. The quotient is the days elapsed from the beginning of the yuga.
+**13.11.** Multiply the elapsed intercalary months by the solar days of a cycle, add their own remainder, and divide by the intercalary months of a cycle. The quotient is the days elapsed from the beginning of the cycle.
 
-**13.12.** Multiply the elapsed omitted lunar days by the lunar days, add their own remainder, and divide by the omitted lunar days of a yuga. Keep the quotient intact, and also multiply it by the intercalary months.
+**13.12.** Multiply the elapsed omitted lunar days by the lunar days, add their own remainder, and divide by the omitted lunar days of a cycle. Keep the quotient intact, and also multiply it by the intercalary months.
 
-**13.13.** Divide that by the lunar days, and subtract the days of the resulting intercalary months from the quotient you kept. That gives the elapsed days and smaller parts of the yuga. From this you get the intercalary months, the number of days elapsed, any desired planet, and the rest.
+**13.13.** Divide that by the lunar days, and subtract the days of the resulting intercalary months from the quotient you kept. That gives the elapsed days and smaller parts of the cycle. From this you get the intercalary months, the number of days elapsed, any desired planet, and the rest.
 
-**13.14.** Multiply the number of days elapsed by the lunar days and divide by the civil days. Set a copy below, multiply it by the intercalary months of a yuga, and divide by the lunar days. Subtract the days of the resulting months from the upper quotient, and you get the elapsed days of the yuga.
+**13.14.** Multiply the number of days elapsed by the lunar days and divide by the civil days. Set a copy below, multiply it by the intercalary months of a cycle, and divide by the lunar days. Subtract the days of the resulting months from the upper quotient, and you get the elapsed days of the cycle.
 
-**13.15.** Multiply the intercalary-month remainder by the civil days of a yuga, and multiply the omitted-lunar-day remainder by the intercalary months. Divide their sum by the lunar days. The result is the true intercalary-month remainder.
+**13.15.** Multiply the intercalary-month remainder by the civil days of a cycle, and multiply the omitted-lunar-day remainder by the intercalary months. Divide their sum by the lunar days. The result is the true intercalary-month remainder.
 
-**13.16.** Multiply the civil days by the elapsed intercalary months, add the true intercalary-month remainder, and divide by the intercalary months of a yuga. That gives the number of days elapsed, and you find the mean planets as before.
+**13.16.** Multiply the civil days by the elapsed intercalary months, add the true intercalary-month remainder, and divide by the intercalary months of a cycle. That gives the number of days elapsed, and you find the mean planets as before.
 
-**13.17.** Multiply the civil days by the elapsed omitted lunar days, add their own remainder, and divide by the omitted lunar days of a yuga. The quotient is the number of days elapsed in the yuga, and you find the mean planets as before.
+**13.17.** Multiply the civil days by the elapsed omitted lunar days, add their own remainder, and divide by the omitted lunar days of a cycle. The quotient is the number of days elapsed in the cycle, and you find the mean planets as before.
 
-**13.18.** Multiply the elapsed months of the yuga by the lunar months and divide by the solar months. Convert the quotient to days and add the days. Multiply by the civil days and divide by the lunar days. That quotient plus 1 is the number of days elapsed.
+**13.18.** Multiply the elapsed months of the cycle by the lunar months and divide by the solar months. Convert the quotient to days and add the days. Multiply by the civil days and divide by the lunar days. That quotient plus 1 is the number of days elapsed.
 
 **13.19.** Set down the elapsed days in two places. Multiply one copy by the intercalary months, divide by the solar days, and add the days of the resulting months to the other copy. Set that sum in two places. Multiply one copy by the omitted lunar days, divide by the lunar days, and subtract the quotient from the other copy. The result is the number of days elapsed.
 
-**13.20.** Multiply the omitted-lunar-day remainder by the intercalary months of a yuga and divide by the civil days of a yuga. Add the quotient to the intercalary-month remainder. From this you get the mean Sun and Moon.
+**13.20.** Multiply the omitted-lunar-day remainder by the intercalary months of a cycle and divide by the civil days of a cycle. Add the quotient to the intercalary-month remainder. From this you get the mean Sun and Moon.
 
-**13.21.** Divide the intercalary-month remainder by the lunar days of a yuga and the omitted-lunar-day remainder by the civil days of a yuga. Set down the two separate quotients in months and smaller parts, and in days and smaller parts, respectively. Take the elapsed months and days from Caitra.
+**13.21.** Divide the intercalary-month remainder by the lunar days of a cycle and the omitted-lunar-day remainder by the civil days of a cycle. Set down the two separate quotients in months and smaller parts, and in days and smaller parts, respectively. Take the elapsed months and days from Caitra.
 
 **13.22.** Add the quotient of the omitted-lunar-day remainder to them, set the sum in two places, and multiply one copy by 13. Subtract the quotient of the intercalary-month remainder from each copy separately. Those two are the Sun and the Moon.
 
@@ -1154,11 +1154,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **13.24.** Those two are the anomalies. Divide their two separate corrections by 12. Apply the solar one with its negative or positive sign reversed, and the lunar one directly, to the sum of the months and days and the quotient of the omitted-lunar-day remainder.
 
-**13.25.** Multiply the fractional part of the lunar day by 60, and divide by the difference of the daily motions divided by 12. To the resulting ghaṭikās, apply directly the difference of longitude and the base-difference correction, which is the Sun's correction in prāṇas.
+**13.25.** Multiply the fractional part of the lunar day by 60, and divide by the difference of the daily motions divided by 12. To the resulting ghaṭikās, apply directly the difference of longitude and the base-difference correction, which is the Sun's correction in breaths.
 
 **13.26.** The fractional part of an omitted lunar day is in fact civil. Because they supposed it to be lunar, the mean positions came out different, and so Āryabhaṭa and the others did not know this problem.
 
-**13.27.** Take the elapsed revolutions and so on, down to seconds, of a known planet. Multiply by the revolutions in a yuga of the desired planet, and divide by the revolutions in a yuga of the known planet. The result, in revolutions and so on, is the mean position of the desired planet.
+**13.27.** Take the elapsed revolutions and so on, down to seconds, of a known planet. Multiply by the revolutions in a cycle of the desired planet, and divide by the revolutions in a cycle of the known planet. The result, in revolutions and so on, is the mean position of the desired planet.
 
 **13.28.** You also get it from the sum of two or more planets multiplied or divided by chosen numbers, or from the difference of two planets multiplied by chosen multipliers or divided by chosen numbers.
 
@@ -1170,11 +1170,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **13.32.** Divide the remainder of the omitted lunar days by the civil days, and multiply by 12. The quotient is in degrees and so on. Add it to the lunar days multiplied by 12 in degrees, and add that sum to the Sun. You get the Moon.
 
-**13.33.** Multiply the number of days elapsed by the intercalary months in a yuga, and divide by the civil days in a yuga. Take the quotient in revolutions and so on, and add 13 times the mean Sun. That gives the Moon.
+**13.33.** Multiply the number of days elapsed by the intercalary months in a cycle, and divide by the civil days in a cycle. Take the quotient in revolutions and so on, and add 13 times the mean Sun. That gives the Moon.
 
 **13.34.** Form the sum or difference of the revolutions of planets multiplied by chosen multipliers, as stated, and divide it by the civil days. Take the civil days diminished or increased by the remainder.
 
-**13.35.** Diminish them if the result from the other revolutions is positive, or increase them if it is negative. Then diminish them by the revolutions in a yuga of the desired planet if the other result is negative, or increase them if it is positive. That gives the other revolutions in a yuga.
+**13.35.** Diminish them if the result from the other revolutions is positive, or increase them if it is negative. Then diminish them by the revolutions in a cycle of the desired planet if the other result is negative, or increase them if it is positive. That gives the other revolutions in a cycle.
 
 **13.36.** Sidereal days diminished by a planet's revolutions become its civil days. Calculate mean positions at the rising of a chosen planet or of Aśvinī as before, using its own civil days.
 
@@ -1184,19 +1184,19 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **13.39.** Calculate a mean planet as before, using what remains of the civil days after subtracting the number of days elapsed, together with the planet's revolutions. A direct-moving mean planet moves retrograde, and a retrograde one moves direct.
 
-**13.40.** Multiply the days in a kalpa by 7, and subtract the number of days elapsed in the kalpa. Divide what remains by 7. The remainder gives the weekday, beginning with Saturn.
+**13.40.** Multiply the civil days in a day of Brahmā by 7, and subtract the number of days elapsed in it. Divide what remains by 7. The remainder gives the weekday, beginning with Saturn.
 
 **13.41.** The revolutions of the Sun and the Moon added together and multiplied by 2 give the vyatipātas and vaidhṛtas. Jupiter's revolutions multiplied by 12 and increased by its signs give the years of Jupiter.
 
-**13.42.** The difference between the revolutions in a yuga of a planet and those of its own apogee gives the revolutions of its apogee and perigee. The difference between the revolutions of two planets gives their conjunctions. Find the elapsed ones by the rule of three.
+**13.42.** The difference between the revolutions in a cycle of a planet and those of its own apogee gives the revolutions of its apogee and perigee. The difference between the revolutions of two planets gives their conjunctions. Find the elapsed ones by the rule of three.
 
-**13.43.** Divide the number of days elapsed by 30, double the quotient, add 1, and divide by 7. The remainder is the lord of the civil month, beginning with the Sun.
+**13.43.** Divide the number of days elapsed by 30, double the quotient, add 1, and divide by 7. The remainder is the ruler of the civil month, beginning with the Sun.
 
-**13.44.** Divide the number of days elapsed in the kalpa by 360, multiply the quotient by 3, add 1, and divide by 7. The remainder is the lord of the civil year, beginning with the Sun.
+**13.44.** Divide the number of days elapsed in the day of Brahmā by 360, multiply the quotient by 3, add 1, and divide by 7. The remainder is the ruler of the civil year, beginning with the Sun.
 
-**13.45.** Take the horās of the ascendant minus the Sun, and multiply them by 5. If they have seconds, add 1. Divide by 7. The remainder, counted from the lord of the day, is the lord of the planetary hour.
+**13.45.** Subtract the Sun from the ascendant, count the half signs in the difference, and multiply them by 5. If something is left over, add 1. Divide by 7. The remainder, counted from the ruler of the day, is the ruler of the planetary hour.
 
-**13.46.** The lords of the civil month, year, day, and planetary hour are the third, fourth, next, and sixth. Or double the elapsed ghaṭikās of the day and divide by 5. That is another view.
+**13.46.** The rulers of the civil month, year, day, and planetary hour are the third, fourth, next, and sixth. Or double the elapsed ghaṭikās of the day and divide by 5. That is another view.
 
 **13.47.** Take the total sum of the terms increased or diminished separately by each individual quantity multiplied by a chosen multiplier, and add those separate results together. Divide by the number of terms increased or diminished by the multiplier. That gives the total sum, and from it you get the individual quantities.
 
@@ -1258,13 +1258,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **14.26.** subtract it from the square of 90, take the square root, and subtract that from 90. What remains is the degrees and minutes. In this way you get the arc of a desired Sine without Sines.
 
-**14.27.** For the rising of a chosen planet, find the base-difference correction like the Sun's, using the minutes of difference between its true and mean positions, though not for planets reckoned at the rising of Aśvinī. In the same way, find its own correction from its own prāṇas of ascensional difference.
+**14.27.** For the rising of a chosen planet, find the base-difference correction like the Sun's, using the minutes of difference between its true and mean positions, though not for planets reckoned at the rising of Aśvinī. In the same way, find its own correction from its own breaths of ascensional difference.
 
 **14.28.** Subtract the planet's own apogee, find the correction as before, and apply it with negative and positive reversed to the true planet kept intact. Repeat this again and again. When it stops changing, that is the mean planet.
 
 **14.29.** Multiply half the Sun's diameter by 60 and divide by its daily motion to get a result in nāḍikās and smaller units. The Sun's crossing into a new sign begins that much before the end of the sign and ends that much after it.
 
-**14.30.** The time of merit for the crossing is twice that result in nāḍikās and smaller units. During this time, sacred observances such as bathing, quiet recitation, fire offerings, giving, and the like bring a special reward.
+**14.30.** When the Sun crosses into a sign, the time that is good for rites is twice that result in nāḍikās and smaller units. In it, what is right to do, such as bathing, quiet recitation, offerings into the fire, giving, and the like, bears special fruit.
 
 **14.31.** In the same way, find the beginning and end from the end of an asterism. For a lunar day or a half lunar day, multiply half the Moon's diameter by 60 and divide by the difference of the daily motions of the Sun and Moon, and use those ghaṭikās from its end.
 
@@ -1290,13 +1290,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **14.42.** Repeat this with the planets for the moment you have found. Then decrease or increase those planets by their motions for the chosen ghaṭikās, and find the first quantity as before. That first quantity is the divisor of the minutes of half the sum of the diameters
 
-**14.43.** multiplied by the chosen ghaṭikās. Repeat this, and find the beginning and end from the nāḍikās you obtain. The calculation of vyatipāta and vaidhṛta is not found in treatises other than the Brāhma.
+**14.43.** multiplied by the chosen ghaṭikās. Repeat this, and find the beginning and end from the nāḍikās you obtain. The calculation of vyatipāta and vaidhṛta is not found in treatises other than that of Brahmā.
 
 **14.44.** As long as the Sun's disk lies within the declination of the Moon's disk along the same path, that stated effect lasts. When that ceases, its effect ceases.
 
 **14.45.** Because the orbits of a planet's slow apogee, fast apogee, and node are equal to the planet's own orbit, do not assume a separate orbit for the fast apogee and the rest.
 
-**14.46.** The calculation of the asterisms taught in the Pauliśa, Romaka, Vāsiṣṭha, Saura, and Paitāmaha is not what Āryabhaṭa taught. So I state it now.
+**14.46.** The calculation of the asterisms that is taught in the Pauliśa, Romaka, Vāsiṣṭha, Saura, and Paitāmaha was not told by Āryabhaṭa. So I state it now.
 
 **14.47.** Six asterisms have a span of one and a half, six have a span of one half, fifteen have an equal span, and the span of Abhijit is one by itself.
 
@@ -1306,11 +1306,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **14.50.** For the asterisms of one-and-a-half, half, and equal spans, multiply the minutes of the Moon's mean daily motion by 1 1/2, 1/2, and 1 to get their asterism-span minutes. Subtract the sum of all these spans from
 
-**14.51.** the minutes of a circle, and the remainder is the span of Abhijit. Or multiply the Moon's revolutions by the cube of 3 and subtract them from the days of the kalpa. Whatever remains
+**14.51.** the minutes of a circle, and the remainder is the span of Abhijit. Or multiply the Moon's revolutions by the cube of 3 and subtract them from the civil days in a day of Brahmā. Whatever remains
 
 **14.52.** serves as revolutions whose daily motion is the span of Abhijit. Subtract the asterism-span minutes in order from the minutes traversed by a planet to get the asterisms it has passed, and divide the elapsed and remaining minutes by its daily motion to get the days.
 
-**14.53.** The authors of the collections teach the asterism-effect of Abhijit for auspicious rites and journeys. Mathematicians who do not state its span stand outside the collections.
+**14.53.** The authors of the collections teach what the asterism Abhijit brings for rites of good promise and for journeys. Mathematicians who do not state its span stand outside the collections.
 
 **14.54.** Because Garga and others state in the collections that the asterisms have spans of one and a half and the rest, their calculation is not what Āryabhaṭa taught.
 
@@ -1320,7 +1320,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **Supplement on the Three Questions** (*Tripraśnottara*) — Additional rules on prime-vertical altitudes, shadows, ascendants, elapsed time, and polar days and nights. ([Sanskrit + notes for Chapter 15](chapters/ch15.md))
 
-**15.1.** Anyone who observes the two points at the tips of shadows equal in digits in the forenoon and afternoon and knows the directions without the declination and the degrees of geographical latitude is a mathematician.
+**15.1.** Anyone who observes the two points at the tips of shadows equal in fingerbreadths in the forenoon and afternoon and knows the directions without the declination and the degrees of geographical latitude is a mathematician.
 
 **15.2.** Anyone who knows three tips of the shadow and, without the declination, the geographical latitude, or the Sun, knows the directions, the path of the tip of the shadow, or the noon shadow is a mathematician.
 
@@ -1336,9 +1336,9 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **15.9.** Anyone who knows the Sun's below-horizon gnomon and its Sine of the zenith distance at rising or setting, or who knows separately the two bases of the visible gnomon and the gnomon below the horizon, is one who knows the treatises.
 
-**15.10.** Anyone who tells how many prāṇas elapsed or remaining in the day, or how many hour-angle prāṇas from noon, bring a given Sun onto the prime vertical is one who knows the treatises.
+**15.10.** Whoever tells how many breaths of the day must have passed or be left, or how many breaths before or after noon it must be, for the Sun at a chosen longitude to stand on the prime vertical, knows the treatises.
 
-**15.11.** Anyone who learns the prāṇas elapsed or remaining in the day, or the hour-angle prāṇas from noon, at which the Sun stands on the prime vertical and from them tells the Sun is one who knows the treatises.
+**15.11.** Whoever learns the breaths of the day that have passed or are left, or the breaths before or after noon, when the Sun stands on the prime vertical, and from them tells the Sun's longitude, knows the treatises.
 
 **15.12.** Anyone who looks at the prime vertical gnomon or hypotenuse and finds the Sun, or who knows the Sun and the prime vertical gnomon and tells the geographical latitude, is one who knows the treatises.
 
@@ -1354,17 +1354,17 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **15.18.** The answer to the questions stated in the 9 āryā verses is the 64 āryā verses stated in the Three Questions. From here on comes the statement of the answers to the remaining questions.
 
-**15.19.** Multiply the Radius by the Sine of the declination and by 12, and divide by the day radius multiplied by the equinoctial shadow. Take the minutes of the arc of the result as prāṇas and add them to
+**15.19.** Multiply the Radius by the Sine of the declination and by 12, and divide by the day radius multiplied by the equinoctial shadow. Take the minutes of the arc of the result as breaths and add them to
 
-**15.20.** the Sun's own ascensional-difference prāṇas, and those are the prāṇas elapsed or remaining in the day when the Sun stands on the prime vertical. Or subtract the arc of the result from 15 ghaṭikās for the hour-angle ghaṭikās.
+**15.20.** the Sun's own ascensional-difference breaths, and those are the breaths elapsed or remaining in the day when the Sun stands on the prime vertical. Or subtract the arc of the result from 15 ghaṭikās for the hour-angle ghaṭikās.
 
 **15.21.** Multiply the Sine of the ghaṭikās between rising and the prime vertical by the Sine of the colatitude and by the Sine of the latitude, and divide by the Sine of the maximum declination multiplied by the Radius.
 
-**15.22.** The arc of the quotient is the Sun in the quarter beginning with Aries. In the quarter beginning with Cancer, subtract it from half a circle. Divide the Sine of that Sun by the Sine of the prāṇas between rising and the prime vertical for that Sun,
+**15.22.** The arc of the quotient is the Sun in the quarter beginning with Aries. In the quarter beginning with Cancer, subtract it from half a circle. Divide the Sine of that Sun by the Sine of the breaths between rising and the prime vertical for that Sun,
 
-**15.23.** then multiply by the Sine of the prime-vertical prāṇas from the question, and repeat this to get the Sun. In this way you find the Sun from the ghaṭikās elapsed or remaining in the day given in the question.
+**15.23.** then multiply by the Sine of the prime-vertical breaths from the question, and repeat this to get the Sun. In this way you find the Sun from the ghaṭikās elapsed or remaining in the day given in the question.
 
-**15.24.** Take the difference between the square of the Radius and the square of the Sine of the prāṇas between noon and the prime vertical. Multiply it by the square of the equinoctial shadow of your own region, and set the product down in two places. Take the first
+**15.24.** Take the difference between the square of the Radius and the square of the Sine of the breaths between noon and the prime vertical. Multiply it by the square of the equinoctial shadow of your own region, and set the product down in two places. Take the first
 
 **15.25.** and divide it by the square of the Radius, then add the square of 12 to the quotient. Make that sum the divisor of the second quantity. The square root of the quotient is the Sine of the declination, and from it you find the Sun.
 
@@ -1374,11 +1374,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **15.28.** Multiply the Sine of the maximum declination by the Sine of the base of the Sun for that instant, and divide by the prime vertical gnomon. The result is the Sine of the latitude, and its arc gives the degrees of geographical latitude.
 
-**15.29.** Compute the prāṇas separately from the Sun and from the ascendant just as for the rising times at Laṅkā and the ascensional difference. Take their difference in the half beginning with Capricorn and their sum in the half beginning with Cancer, and these are the separate minutes
+**15.29.** Compute the breaths separately from the Sun and from the ascendant just as for the rising times at Laṅkā and the ascensional difference. Take their difference in the half beginning with Capricorn and their sum in the half beginning with Cancer, and these are the separate minutes
 
 **15.30.** in the quarter beginning with Aries. In the quarter beginning with Cancer subtract them from half a circle, in the quarter beginning with Libra add half a circle to them, and in the quarter beginning with Capricorn subtract them from a full circle. Then subtract the Sun's elapsed minutes from
 
-**15.31.** the ascendant's minutes. If the ascendant's minutes are smaller, add the minutes of a full circle first. In this way, without your local rising times of the signs, you get the exact prāṇas between the Sun and the ascendant.
+**15.31.** the ascendant's minutes. If the ascendant's minutes are smaller, add the minutes of a full circle first. In this way, without your local rising times of the signs, you get the exact breaths between the Sun and the ascendant.
 
 **15.32.** Take 28 degrees minus 10 minutes, 30 degrees minus 5 minutes, and 32 degrees plus 15 minutes: diminished by the degrees of their own ascensional differences, and in reverse order increased by those degrees in reverse order.
 
@@ -1388,15 +1388,15 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **15.35.** by the Sine of the declination, and you get the equinoctial shadow. The square root of the sum of the squares of the Earth Sine and the desired Sine of the declination is the Sine of the amplitude. Multiply the Earth Sine and the Sine of the declination by the Radius and divide
 
-**15.36.** by the Sun's Sine of the amplitude, and you get the Sine of the latitude and the Sine of the colatitude, when you know the Sun and the prāṇas of the ascensional difference. When you do not know the Sun, and you know the equinoctial shadow and the prāṇas of the ascensional difference:
+**15.36.** by the Sun's Sine of the amplitude, and you get the Sine of the latitude and the Sine of the colatitude, when you know the Sun and the breaths of the ascensional difference. When you do not know the Sun, and you know the equinoctial shadow and the breaths of the ascensional difference:
 
 **15.37.** The Sine of the desired ascensional difference is the Sine of decrease and increase. Multiply it by 12 and square the product. Take the square of the product of the Radius and the equinoctial shadow, add the first square to it, and divide the sum by the first square. The result is the divisor
 
 **15.38.** of the square of the Radius, and the square root of the quotient is the Sine of the declination. Multiply it by the Radius and divide by the Sine of 24 degrees. The arc of the quotient gives the Sun by the quadrants, as before.
 
-**15.39.** Divide your own Sine of the ascensional difference by your equinoctial shadow, and multiply by another desired equinoctial shadow. The arc of the result is the prāṇas of the ascensional difference for that desired shadow.
+**15.39.** Divide your own Sine of the ascensional difference by your equinoctial shadow, and multiply by another desired equinoctial shadow. The arc of the result is the breaths of the ascensional difference for that desired shadow.
 
-**15.40.** Divide your equinoctial shadow by your own Sine of the ascensional difference, and multiply by the Sine of the desired prāṇas of the ascensional difference. The result is the equinoctial shadow for that desired ascensional difference.
+**15.40.** Divide your equinoctial shadow by your own Sine of the ascensional difference, and multiply by the Sine of the desired breaths of the ascensional difference. The result is the equinoctial shadow for that desired ascensional difference.
 
 **15.41.** If the tip of the midday shadow lies north of the base of the gnomon, the degrees of zenith distance are south. If it lies to the south, they are north. Your own degrees of geographical latitude are always south.
 
@@ -1422,7 +1422,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **15.52.** Take the sum of the Radius and the Sine of decrease and increase in the northern hemisphere, and their difference in the other hemisphere, and you get the end-Sine of half the day. Take the difference of the Radius and the Sine of the ascensional difference in the northern hemisphere, and their sum in the other hemisphere, and you get the end-Sine of half the night.
 
-**15.53.** Take the arc of the Versed Sine, and if the value exceeds the Radius, add the arc of the direct Sine of the excess. Taken separately, these give the prāṇas of half the day and half the night, without the prāṇas of the ascensional difference.
+**15.53.** Take the arc of the Versed Sine, and if the value exceeds the Radius, add the arc of the direct Sine of the excess. Taken separately, these give the breaths of half the day and half the night, without the breaths of the ascensional difference.
 
 **15.54.** The Versed Sine of half the day, increased by the direct Sine of any excess, is the end-Sine of half the day. The difference between the Radius and the end-Sine of half the day is the Sine of the ascensional difference, and from that you get the Sine of the latitude.
 
@@ -1444,7 +1444,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **16.1.** Among all who know the treatises, the one who knows graphical projection is the master in eclipses, conjunctions of planets, and conjunctions of planets with stars. Because of this, I will explain graphical projection.
 
-**16.2.** Do not give graphical projection to the wicked, the ungrateful, enemies, those who act as adversaries, the fallen, or fools. Whoever gives it to them loses both merit and length of life.
+**16.2.** Do not give graphical projection to the wicked, the ungrateful, enemies, those who make a travesty of it, the fallen, or fools. Whoever gives it to them loses the good he has done, and his life.
 
 **16.3.** Give graphical projection to a devoted student of good qualities who has lived with you for a long time, or to a brother, a close friend, or a son.
 
@@ -1456,17 +1456,17 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **16.7.** Whoever draws the disk of the one that is seized and the sum circle, and draws the touch and the rest there, on the ground or reversed on a board, knows graphical projection.
 
-**16.8.** Whoever knows how to find the difference of longitude and the distance from the prime meridian from the difference between the computed and observed touch, and how to find a syzygy from a desired day, knows the treatises.
+**16.8.** Whoever knows how to find the difference of longitude and the distance from the prime meridian from the difference between the computed and observed touch, and how to find a new or full moon from a desired day, knows the treatises.
 
 **16.9.** Whoever knows the path of Rāhu, and from it knows a desired bite, or knows the bite from a desired time and the time from a bite, knows graphical projection.
 
 **16.10.** Half the sum of the eclipse diameters, half of the one that is seized, half of the one that seizes, the deflection Sine, and the latitude lie on the west for the Sun and on the east for the Moon.
 
-**16.11.** Take the smaller of the elapsed and remaining parts of the day, multiply it by 24, divide by half the day, and find its Sine. Multiply half the Radius by 5, add that Sine, and divide by the Radius. That gives the minutes per digit.
+**16.11.** Take the smaller of the elapsed and remaining parts of the day, multiply it by 24, divide by half the day, and find its Sine. Multiply half the Radius by 5, add that Sine, and divide by the Radius. That gives the minutes per fingerbreadth.
 
-**16.12.** If the Sine is the Sine of altitude, take twice that Sine, add 3 times the Radius, add twice the Radius, and divide by twice the Radius to get the minutes per digit. That digit equals the widths of 6 husked barleycorns.
+**16.12.** If the Sine is the Sine of altitude, take twice that Sine, add 3 times the Radius, add twice the Radius, and divide by twice the Radius to get the minutes per fingerbreadth. That fingerbreadth equals the widths of 6 husked barleycorns.
 
-**16.13.** Reduce the diameter and the deflection by one chosen divisor, and reduce the other quantities by the minutes per digit. Do the same for the cords in the drawing of the bright part of the Moon.
+**16.13.** Reduce the diameter and the deflection by one chosen divisor, and reduce the other quantities by the minutes per fingerbreadth. Do the same for the cords in the drawing of the bright part of the Moon.
 
 **16.14.** On the first circle, mark the directions with the deflection Sines. On the second circle, lay off the initial and final latitudes in their own directions for the Sun, and lay off the middle latitude from the center. For the Moon, lay them off in the opposite directions.
 
@@ -1500,13 +1500,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **16.29.** Take the minutes by which the sum of the node and the Sun falls short of or exceeds half the circle of asterisms or a full circle, and divide them by the sum of their daily motions. That many days away lies the meeting of the Sun and the node. When this comes near the end of a month,
 
-**16.30.** it is the syzygy for an eclipse of the Sun. When it comes near the end of a half month, it is the syzygy for an eclipse of the Moon. If the sum is greater, the meeting was earlier, and if it is smaller, the meeting is later. If no eclipse occurs at that syzygy, take 5, 24, 27, 6 for the Sun,
+**16.30.** it is the new moon for an eclipse of the Sun. When it comes near the end of a half month, it is the full moon for an eclipse of the Moon. If the sum is greater, the meeting was earlier, and if it is smaller, the meeting is later. If no eclipse occurs at that new or full moon, take 5, 24, 27, 6 for the Sun,
 
 **16.31.** 5, 22, 12, 53 for the Moon, 0, 19, 42, 56 for its slow apogee, and for the Moon's node
 
-**16.32.** 0, 9, 22, 40, beginning with signs. Multiply these by the desired number of syzygies. Add them to the mean positions when the syzygy is still to come, and subtract them when it has already passed.
+**16.32.** 0, 9, 22, 40, beginning with signs. Multiply these by the number of steps to the new or full moon you want. Add them to the mean positions when the new or full moon is still to come, and subtract them when it has already passed.
 
-**16.33.** Find the true positions and the rest for the Sun and the Moon as explained for an eclipse. In this way you get exact knowledge of syzygies and eclipses by calculation.
+**16.33.** Find the true positions and the rest for the Sun and the Moon as explained for an eclipse. In this way you get exact knowledge of new and full moons and of eclipses by calculation.
 
 **16.34.** Four trapuvarta eclipses of the Sun and seven of the Moon, at observed rising and setting, at midday and midnight, and for the anomaly
 
@@ -1514,17 +1514,17 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **16.36.** In the works of Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, both eclipses fall far off the mark because of the disagreement in their calculation of the planets. Any agreement is pure chance, like the crow and the palm fruit.
 
-**16.37.** Exact knowledge of the end of the lunar day, which Āryabhaṭa and the other earlier masters did not achieve, has been made exact in the Brāhma siddhānta by Brahmagupta, son of Jiṣṇu.
+**16.37.** Exact knowledge of the end of the lunar day, which Āryabhaṭa and the other earlier masters did not achieve, has been made exact in the system of Brahmā by Brahmagupta, son of Jiṣṇu.
 
-**16.38.** Through the methods of making true the Sun, the Moon, its slow apogee, the node, and the difference of longitude taught in the Brāhma siddhānta, both eclipses of the Moon and the Sun come out exact. What the earlier masters taught is not exact.
+**16.38.** Through the methods of making true the Sun, the Moon, its slow apogee, the node, and the difference of longitude taught in the system of Brahmā, both eclipses of the Moon and the Sun come out exact. What the earlier masters taught is not exact.
 
 **16.39.** Mark three points at the tips of the latitudes for the touch, the middle, and the release. Form two fish-figures from them, and from the intersection of the two cords that pass through the middles of those fish-figures,
 
 **16.40.** draw the circular line through the three points. That is the path of the one that seizes. Or stretch two cords from the beginning and the end so that they cover the middle point, and get the rough path in this way instead.
 
-**16.41.** Divide the distance between two of the points by half the duration and multiply by the desired nāḍikās. From the position at the resulting number of digits, draw across the disk of the one that is seized with the diameter of the one that seizes.
+**16.41.** Divide the distance between two of the points by half the duration and multiply by the desired nāḍikās. From the position at the resulting number of fingerbreadths, draw across the disk of the one that is seized with the diameter of the one that seizes.
 
-**16.42.** That gives the desired bite of the Sun and the Moon, and the closing and the opening of the two luminaries. Before the middle or after it, the trapuvarta comes from the point at the desired number of digits.
+**16.42.** That gives the desired bite of the Sun and the Moon, and the closing and the opening of the two luminaries. Before the middle or after it, the trapuvarta comes from the point at the desired number of fingerbreadths.
 
 **16.43.** Take the difference between the middle latitude and either the initial or the final latitude, multiply it by the desired ghaṭikās, and divide by the nāḍikās of half the duration. Make the result negative if the middle latitude is smaller, and positive if it is greater,
 
@@ -1532,7 +1532,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **16.45.** divide by the minutes of the middle bite, and apply it as negative or positive just as explained to get the latitude for that bite. From it you find the time from the bite, and from the time you find the latitude repeatedly.
 
-**16.46.** Do not give away this Supplement to Eclipses, even under oaths staking the loss of charitable gifts, merit, and the rest, because Āryabhaṭa, Śrīṣeṇa, and the others did not get eclipses exact.
+**16.46.** Do not give away this Supplement to Eclipses, even under oaths that stake what one has given, the good one has done, and the like, because Āryabhaṭa, Śrīṣeṇa, and the others did not get eclipses exact.
 
 **16.47.** This sixteenth chapter, in 46 āryā verses, is the Supplement to Eclipses of the Sun and the Moon, on drawings from the deflection Sines, latitudes, and the rest.
 
@@ -1562,11 +1562,11 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 ## Chapter 18
 
-**The Grinding** (*Kuṭṭākāra*) — Indeterminate linear equations by the grinder, arithmetic of positive, negative, and zero, surds, linear and quadratic equations in one and several colors, products of unknowns, and the square-nature equation. ([Sanskrit + notes for Chapter 18](chapters/ch18.md))
+**The Grinding** (*Kuṭṭākāra*) — Indeterminate linear equations by the grinding, arithmetic of positive, negative, and zero, surds, linear and quadratic equations in one and several colors, products of unknowns, and the square-nature equation. ([Sanskrit + notes for Chapter 18](chapters/ch18.md))
 
 **18.1.** Since most problems cannot be solved without the grinding, I will explain the grinding together with problems.
 
-**18.2.** If you know the grinder, zero, negative and positive numbers, unknowns, taking away the middle term, equations in one color, products of unknowns, and square-nature, you are a master among those who know the treatises.
+**18.2.** If you know the grinding, zero, negative and positive numbers, unknowns, taking away the middle term, equations in one color, products of unknowns, and square-nature, you are a master among those who know the treatises.
 
 **18.3.** Divide the divisor of the greater remainder by the divisor of the smaller remainder. Mutually divide the resulting remainder and that divisor, and set the quotients down separately, one below the other.
 
@@ -1574,7 +1574,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **18.5.** the entry above it, add the last entry, and continue all the way to the top. Divide the result by the divisor of the smaller remainder. Multiply that remainder by the divisor of the greater remainder, and add the greater remainder to get the remainder
 
-**18.6.** of the product of the divisors. The yuga of two planets is the product of their divisors, and the elapsed time of the yuga is the combined remainder of the two. In this way, by the grinding, you find the elapsed time of the yuga of three or more planets.
+**18.6.** of the product of the divisors. The cycle of two planets is the product of their divisors, and the elapsed time of the cycle is the combined remainder of the two. In this way, by the grinding, you find the elapsed time of the cycle of three or more planets.
 
 **18.7.** Take the remainder of revolutions and so on as a remainder for the divisor, and zero as a remainder for the one-day remainder. Find the combined remainder of these two, and divide it by the one-day remainder of revolutions and so on. That gives the number of days elapsed.
 
@@ -1596,29 +1596,29 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **18.14.** Make a multiplier a divisor, a divisor a multiplier, positive negative, negative positive, a square a square root, and a square root a square. Work backward from the end to get the starting quantity.
 
-**18.15.** Whoever finds the yuga and so on for two, three, four, or more planets when the elapsed times of their planetary yugas are given separately knows the grinding.
+**18.15.** Whoever finds the cycle and so on for two, three, four, or more planets when the elapsed times of their cycles are given separately knows the grinding.
 
 **18.16.** Whoever tells when, on a Monday or on a Thursday, the Sun has a chosen remainder of revolutions and so on, and tells its signs on a Wednesday, knows the grinding.
 
-**18.17.** Whoever tells when the remainder of degrees that falls on a Wednesday will be the remainder of seconds on a Monday, for the Sun or for the Moon, knows the grinder.
+**18.17.** Whoever tells when the remainder of degrees that falls on a Wednesday will be the remainder of seconds on a Monday, for the Sun or for the Moon, knows the grinding.
 
-**18.18.** Whoever tells when chosen positions of the Sun and the other planets, given on certain lunar days and days of the time-measures, will occur again on those same days and on chosen planetary weekdays knows the grinder.
+**18.18.** Whoever tells when chosen positions of the Sun and the other planets, given on certain lunar days and days of the time-measures, will occur again on those same days and on chosen planetary weekdays knows the grinding.
 
 **18.19.** Find the number of days elapsed from the chosen remainder of revolutions and so on by its grinder. Add the days of its divisor to it until the weekday is the chosen one.
 
-**18.20.** Whoever tells the number of days elapsed after seeing the signs and so on of a chosen mean planet, or from the sum of two or more planets or the difference of planets, knows the grinder.
+**18.20.** Whoever tells the number of days elapsed after seeing the signs and so on of a chosen mean planet, or from the sum of two or more planets or the difference of planets, knows the grinding.
 
 **18.21.** Multiply the reduced divisor by the signs and so on converted into minutes or smaller units, and divide by the minutes in a revolution. The quotient is the remainder of revolutions, and from that you find the number of days elapsed.
 
 **18.22.** In the same way, you find the number of days elapsed as before from a remainder of signs, degrees, minutes, or seconds. Put chosen numbers in the lost places, and do the rest as stated.
 
-**18.23.** Whoever determines the lost higher parts together with the mean planet from a given chosen remainder of signs, degrees, minutes, or seconds knows the grinder.
+**18.23.** Whoever determines the lost higher parts together with the mean planet from a given chosen remainder of signs, degrees, minutes, or seconds knows the grinding.
 
 **18.24.** Find the number that multiplies the divisor so that, when you add the remainder, it divides evenly by its own multiplier. That number is the elapsed part, and the quotient is the next remainder. In this way, from the remainder you get both the planet and the number of days elapsed.
 
-**18.25.** Whoever finds the elapsed time of the yuga from a given chosen remainder of intercalary months, or from a remainder of omitted lunar days, or from their sum, knows the grinder.
+**18.25.** Whoever finds the elapsed time of the cycle from a given chosen remainder of intercalary months, or from a remainder of omitted lunar days, or from their sum, knows the grinding.
 
-**18.26.** Whoever tells when the remainders of intercalary months and omitted lunar days will occur again on chosen days of the time-measures, either together or separately, knows the grinder.
+**18.26.** Whoever tells when the remainders of intercalary months and omitted lunar days will occur again on chosen days of the time-measures, either together or separately, knows the grinding.
 
 **18.27.** Take the Sun's remainder of degrees on a Wednesday, subtract 3, divide by 7, take the square root, subtract 8, multiply by 9, and add 1. When does that equal 100?
 
@@ -1660,23 +1660,23 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **18.46.** Add 1 to the degree remainder, take one-twelfth of it, multiply by 4, and add 8. When that equals the degree remainder plus 1, tell me the number of days elapsed.
 
-**18.47.** Subtract 2 from the remainder of intercalary months, divide by 3, add 7, and multiply by 2. When that equals the remainder of intercalary months, tell me the time elapsed in the yuga.
+**18.47.** Subtract 2 from the remainder of intercalary months, divide by 3, add 7, and multiply by 2. When that equals the remainder of intercalary months, tell me the time elapsed in the cycle.
 
-**18.48.** Subtract 1 from the remainder of omitted lunar days, divide by 6, and add 3. When that equals the remainder of omitted lunar days divided by 5, tell me the time elapsed in the yuga.
+**18.48.** Subtract 1 from the remainder of omitted lunar days, divide by 6, and add 3. When that equals the remainder of omitted lunar days divided by 5, tell me the time elapsed in the cycle.
 
 **18.49.** Subtract 2 from the Sun's remainder of revolutions, take the square root, subtract 1, multiply by 10, and add 2. When does that equal the remainder of revolutions minus 1 on a Wednesday?
 
 **18.50.** Subtract 3 from one-quarter of the remainder of intercalary months and square the result. When does that equal the remainder of intercalary months, or when does the same done to the remainder of omitted lunar days equal the remainder of omitted lunar days?
 
-**18.51.** Clear the other colors away from the first color, and divide by the coefficient of the first color to get the value of the first color. Bring two such values to a common denominator crosswise, and repeat. When many colors remain, use the grinder.
+**18.51.** Clear the other colors away from the first color, and divide by the coefficient of the first color to get the value of the first color. Bring two such values to a common denominator crosswise, and repeat. When many colors remain, use the grinding.
 
-**18.52.** Whoever tells the number of days elapsed from the elapsed days plus the elapsed revolutions, or from the elapsed days plus the revolution remainder, or from the elapsed days plus the sum of those two, or from the sum of the elapsed revolutions and their remainder, knows the grinder.
+**18.52.** Whoever tells the number of days elapsed from the elapsed days plus the elapsed revolutions, or from the elapsed days plus the revolution remainder, or from the elapsed days plus the sum of those two, or from the sum of the elapsed revolutions and their remainder, knows the grinding.
 
-**18.53.** Whoever tells the number of days elapsed from the elapsed days minus the elapsed revolutions, or from the elapsed days minus the revolution remainder, or from the elapsed days minus the sum of those two, or from the difference between the elapsed revolutions and their remainder, knows the grinder.
+**18.53.** Whoever tells the number of days elapsed from the elapsed days minus the elapsed revolutions, or from the elapsed days minus the revolution remainder, or from the elapsed days minus the sum of those two, or from the difference between the elapsed revolutions and their remainder, knows the grinding.
 
-**18.54.** Whoever tells the time elapsed in the yuga in the same way from signs and the rest and their remainders, and from the elapsed intercalary months and omitted lunar days and their remainders, knows the grinder.
+**18.54.** Whoever tells the time elapsed in the cycle in the same way from signs and the rest and their remainders, and from the elapsed intercalary months and omitted lunar days and their remainders, knows the grinding.
 
-**18.55.** Whoever tells the number of days elapsed on a Wednesday from the Sun's minute remainder plus its degree remainder, or from their difference, knows the grinder.
+**18.55.** Whoever tells the number of days elapsed on a Wednesday from the Sun's minute remainder plus its degree remainder, or from their difference, knows the grinding.
 
 **18.56.** When does the Sun's degree remainder plus 3, or plus 6, 7, 8, or 9, equal its minute remainder on a Wednesday? Whoever solves this within a year is a mathematician.
 
@@ -1750,7 +1750,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **18.91.** A man who within a year finds, from the remainder of omitted lunar days, the number of days elapsed, the mean or true Sun and Moon, and in the same way a lunar day or a planet, is a mathematician.
 
-**18.92.** Here is the statement of the numbers by which you multiply the one-day remainder of omitted lunar days so that, decreased by 1, by the revolutions of the Sun, or by the revolutions of the Moon, it divides evenly by the civil days, and decreased by 1, it divides evenly by the lunar days.
+**18.92.** Here is the statement of the numbers by which you multiply the one-day remainder of omitted lunar days so that the product, after you subtract 1, or the revolutions of the Sun, or the revolutions of the Moon, can be divided evenly by the civil days, and after you subtract 1, can be divided evenly by the lunar days.
 
 **18.93.** Multiply the remainder of omitted lunar days by 108,455 and divide by 3,506,481. The remainder is the number of days elapsed.
 
@@ -1770,7 +1770,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **18.101.** Just as the Sun destroys the brilliance of the stars, you destroy the brilliance of astronomers in a public assembly even by reciting the problems of the grinding, and how much more when you know them.
 
-**18.102.** These problems have been set down rule by rule among the rules with their examples, and with 103 āryā verses this is the eighteenth chapter, on the grinder.
+**18.102.** These problems have been set down rule by rule among the rules with their examples, and with 103 āryā verses this is the eighteenth chapter, on the grinding.
 
 ## Chapter 19
 
@@ -1792,13 +1792,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **19.8.** Whoever knows how high the Sun's light climbs on a wall when the man-lengths of the shadow and the distance between the water and the wall are known is one who knows the treatises.
 
-**19.9.** The prāṇas in the difference between the ghaṭikās of half a chosen day and 15 ghaṭikās are the prāṇas of the ascensional difference for that day. From them, find the geographical latitude as before.
+**19.9.** The breaths in the difference between the ghaṭikās of half a chosen day and 15 ghaṭikās are the breaths of the ascensional difference for that day. From them, find the geographical latitude as before.
 
 **19.10.** Using the rising times of the signs, increase the known planet by the nāḍikās between the risings of the known and unknown planets when the unknown planet is east of the known one, or decrease it when the unknown planet is west. That gives you the unknown planet.
 
 **19.11.** Add half a circle to the known planet. Using the rising times of the signs, increase it by the nāḍikās between their settings when the unknown planet is east of the known one, or decrease it when the unknown planet is west. Subtract half a circle from the result, and you get the unknown planet.
 
-**19.12.** Convert the planet you have found into a mean planet, and do the same again on another day. Their difference is the daily motion. From that daily motion, by the rule of three, you find the revolutions of the planet in a kalpa.
+**19.12.** Convert the planet you have found into a mean planet, and do the same again on another day. Their difference is the daily motion. From that daily motion, by the rule of three, you find the revolutions of the planet in a day of Brahmā.
 
 **19.13.** Work backward from the half-duration of a lunar eclipse to get the true diameter of the darkness. Find the diameters of the Sun and Moon from the rising of their disks, using the fraction of a ghaṭikā each takes and the rising time of the sign.
 
@@ -1830,7 +1830,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **20.5.** Start from the number of terms and take as many syllable counts as the number of feet minus 1, increasing by 1 at each step. Multiply them together and divide by the product of 1, 2, and so on up to the same count. That gives the final count for the varga and the other classes.
 
-**20.6.** When the number of feet is odd, the upper part stands at half of 1 more than the number of feet, and when even, at half the number of feet. Below it, for all of them, the writing space is twice the count less 1 digits.
+**20.6.** When the number of feet is odd, the upper part stands at half of 1 more than the number of feet, and when even, at half the number of feet. Below it, for all of them, the writing space is twice the count, less 1, in fingerbreadths.
 
 **20.7.** Work with the middle values, with those diminished by half, with the feet in direct order, and with the equal feet in reverse order and the rest. When the number is odd, remove the value minus 1 in the middle, and form the first ones from this.
 
@@ -1858,7 +1858,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **20.18.** Set the arrangements one below another, and below them write the numbers from 1 upward with a common difference of 1. Below each entry, write the sum of the other entries after it. With the first entries here, prastāra and the rest work just as stated before.
 
-**20.19.** Sixty heavy syllables make 1 vighaṭī. The writing space is twice the count less 1 digits. This is the twentieth chapter, the Supplement on the Stack of Meters, in 20 āryā verses.
+**20.19.** Sixty heavy syllables make 1 vighaṭī. The writing space is twice the count, less 1, in fingerbreadths. This is the twentieth chapter, the Supplement on the Stack of Meters, in 20 āryā verses.
 
 ## Chapter 21
 
@@ -1866,19 +1866,19 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **21.1.** For people on Earth, the circling of the planets and stars is not the same everywhere. Because you understand this from the sphere, I will explain the sphere.
 
-**21.2.** The globe of the Earth lies inside the orbit of the stars, surrounded by the orbits of the Moon, Mercury, Venus, the Sun, Mars, Jupiter, and Saturn. It is acquired through the good and bad deeds of living beings.
+**21.2.** The globe of the Earth lies inside the orbit of the stars, surrounded by the orbits of the Moon, Mercury, Venus, the Sun, Mars, Jupiter, and Saturn. Living beings have come to it through their good and bad deeds.
 
-**21.3.** The globe of the Earth sits in empty space. On top of it, on Meru, live the shining ones, and at its bottom live the elder ones. Above and below them, in space at the two ends of the axis of the circle of stars, stand the two poles.
+**21.3.** The globe of the Earth sits in empty space. On top of it, on Meru, live the gods, and at its bottom live the asuras. Above and below them, in space at the two ends of the axis of the circle of stars, stand the two poles.
 
-**21.4.** The wheel of the stars is fastened to the two poles and lies along the horizon. Driven by the Pravaha wind, it turns clockwise for the shining ones and counterclockwise for the elder ones.
+**21.4.** The wheel of the stars is fastened to the two poles. For those who live there it lies along the horizon. Driven by the Pravaha wind, it turns clockwise for the gods and counterclockwise for the asuras.
 
 **21.5.** Elsewhere, in every direction, the cage of stars rises and the pole dips. At Laṅkā, the wheel of the stars moves from east to west, and both poles sit on the horizon.
 
-**21.6.** At the equinox, the shining ones see the Sun move clockwise along the horizon, and the elder ones see it move counterclockwise. People living where the latitude is zero see it move due west.
+**21.6.** At the equinox, the gods see the Sun move clockwise along the horizon, and the asuras see it move counterclockwise. People living where the latitude is zero see it move due west.
 
-**21.7.** The shining ones always see the northern half of the ecliptic, from Aries on, move clockwise. The elder ones always see the southern half, from Libra on, move counterclockwise.
+**21.7.** The gods always see the northern half of the ecliptic, from Aries on, move clockwise. The asuras always see the southern half, from Libra on, move counterclockwise.
 
-**21.8.** Once the Sun has risen, the shining ones and the elder ones see it for half a solar year. The ancestors on the Moon see it for half a lunar month, and people on Earth see it for their own daytime.
+**21.8.** Once the Sun has risen, the gods and the asuras see it for half a solar year. The ancestors on the Moon see it for half a lunar month, and people on Earth see it for their own daytime.
 
 **21.9.** Laṅkā lies a quarter of the Earth's circumference from the top of the Earth and from its bottom. North of Laṅkā, at one-fifteenth of the Earth's circumference, lies Ujjayinī.
 
@@ -1886,7 +1886,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **21.11.** The circumference of the sky in yojanas is the Moon's revolutions multiplied by 324,000. Divide that by any planet's revolutions to get its orbit. The Sun's orbit is one-sixtieth of the orbit of the stars.
 
-**21.12.** Along their own orbits, the planets travel equal numbers of yojanas. In 60 solar years they travel as many yojanas as the circumference of the stars, and in the solar years of a kalpa they travel as many as the circumference of the sky.
+**21.12.** Along their own orbits, the planets travel equal numbers of yojanas. In 60 solar years they travel as many yojanas as the circumference of the stars, and in the solar years of a day of Brahmā they travel as many as the circumference of the sky.
 
 **21.13.** Below the circle of stars lie the orbits of Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon, in that order. Starting from Saturn, they grow faster in their daily motion in minutes.
 
@@ -1942,13 +1942,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **21.39.** In this way Varāhamihira, Śrīṣeṇa, Āryabhaṭa, Viṣṇucandra, and others have said what goes against common understanding and falls outside the Veda, the remembered teachings, and the collections.
 
-**21.40.** If that is so, the eclipse effects that Garga and others taught in the collections come to nothing, and without them there is no fruit from fire offerings, mantra recitation, bathing, and the like either.
+**21.40.** If that is so, the eclipse effects that Garga and others taught in the collections come to nothing, and without them there is no fruit from offerings into the fire, quiet recitation, bathing, and the like either.
 
-**21.41.** It is established, down to cowherds, women, and the like, that both eclipses are caused by Rāhu. It is also established that they bring many effects, and that mantra recitation, fire offerings, and bathing bear fruit during them.
+**21.41.** It is established, down to cowherds, women, and the like, that both eclipses are caused by Rāhu. It is also established that they bring many effects, and that quiet recitation, offerings into the fire, and bathing bear fruit during them.
 
 **21.42.** The remembered teachings say, "There is no bathing at night except when Rāhu is seen. When Rāhu seizes the Sun, all water is equal to the Gaṅgā."
 
-**21.43.** "Svarbhānu, of the elder ones, pierced the Sun with darkness." This is a saying of the Veda. So I now tell how the Veda, the collections, and the remembered teachings agree.
+**21.43.** "Svarbhānu, born of the asuras, pierced the Sun with darkness." This is a saying of the Veda. So I now tell how the Veda, the collections, and the remembered teachings agree.
 
 **21.44.** By Brahmā's gift of a boon, Rāhu covers whatever part of the Moon enters the darkness of the Earth's shadow at the end of the fifteenth lunar day of the bright half month.
 
@@ -1968,7 +1968,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **21.52.** The ecliptic meets the celestial equator at the beginnings of Aries and Libra. It stands 24 degrees north of it at the beginning of Cancer and 24 degrees south at the beginning of Capricorn. The Sun is on this circle.
 
-**21.53.** The nodes of the Moon and the other planets revolve, and the Earth's shadow revolves half the wheel of the stars away from the Sun. Starting from each node, the inclined orbits diverge by their own latitudes, just like the ecliptic.
+**21.53.** The nodes of the Moon and the other planets revolve on it too, and so does the Earth's shadow, half the wheel of the stars away from the Sun. Starting from each node, the inclined orbits diverge by their own latitudes, just like the ecliptic.
 
 **21.54.** The first half of each inclined orbit is northern, and the second half is southern. Along these orbits revolve the Moon, Mars, Jupiter, and Saturn, while Mercury and Venus move along them by their fast apogees.
 
@@ -1980,7 +1980,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **21.58.** tie another 3 circles south of the celestial equator, and those same 3 serve in reverse order for the signs beginning with Capricorn. These are their day circles, and their diameters are distinct. Tie any desired day circle in the same way.
 
-**21.59.** At Laṅkā, the wheel of the stars moves straight west and turns 1 minute in 1 prāṇa. A sign is a twelfth part of the ecliptic. As they touch the horizon,
+**21.59.** At Laṅkā, the wheel of the stars moves straight west and turns 1 minute in 1 breath. A sign is a twelfth part of the ecliptic. As they touch the horizon,
 
 **21.60.** Aries and the other signs rise, so at Laṅkā their risings are not equal in time because of declination. The decrease and increase of those rising times come from geographical latitude.
 
@@ -1994,7 +1994,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **21.65.** On an orbit, the downward parallax from the zenith equals the minutes of half the Earth's diameter at the horizon. The minutes of parallax in latitude are south or north, and elsewhere it is just as in an eclipse of the Sun.
 
-**21.66.** In the northern and southern halves of the year, the declination of the planet plus 3 signs is the deflection. Multiplied by the planet's latitude and divided by the Radius, it is negative or positive for the planet. The other correction for the observer works like the ascensional difference.
+**21.66.** In the northern and southern halves of the year, the declination of the point 3 signs ahead of the planet is the deflection. Multiplied by the planet's latitude and divided by the Radius, it is negative or positive for the planet. The other correction for the observer works like the ascensional difference.
 
 **21.67.** Equal in size to the orbital circle, the east-west circle, the south-north circle, the horizon, the six o'clock circle, and the celestial equator are fixed for the planets and the stars.
 
@@ -2052,7 +2052,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **22.22.** Or multiply the Radius by half of that distance and divide by the day radius for the staff. Double the degrees of the arc of the result and divide by 6 to get the ghaṭikās.
 
-**22.23.** Or on the circle whose radius is the staff, mark the ghaṭikās from the base by the digits of the gnomon and the rest. With the plumb line, you then find the elapsed or remaining ghaṭikās of the day.
+**22.23.** Or on the circle whose radius is the staff, mark the ghaṭikās from the base by the fingerbreadths of the gnomon and the rest. With the plumb line, you then find the elapsed or remaining ghaṭikās of the day.
 
 **22.24.** Draw a circle on the ground whose radius is the staff, marked with 360 degrees. Join two staves on a pin at their base, and tie them separately at their two tips.
 
@@ -2084,7 +2084,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **22.38.** Some have said that if you multiply the pointer by the Radius, divide by the staff, and take the arc, you get the distance between houses. They are fools, because the distance between sight-lines is not the Sine of the zenith distance.
 
-**22.39.** The gnomon is 2 digits wide at the base, pointed like a needle at the tip, and 12 digits high. Bore a hole across it at the base and another at the tip. Hold it straight by a plumb line from the hole at the tip.
+**22.39.** The gnomon is 2 fingerbreadths wide at the base, pointed like a needle at the tip, and 12 fingerbreadths high. Bore a hole across it at the base and another at the tip. Hold it straight by a plumb line from the hole at the tip.
 
 **22.40.** Take the shadow as the Sine of the zenith distance, the hypotenuse of the shadow as the sight-line, and the gnomon as the plumb line. With that setup, apply to the gnomon instrument the rules for ghaṭikās and the rest that were taught for the staff.
 
@@ -2098,17 +2098,17 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **22.45.** Make a level seat at eye height with a radius equal to the staff, marked around its circumference with the cardinal directions and the degrees of a revolution. On its top you find the Sine of the amplitude, and the ghaṭikās and the rest are as taught for the staff.
 
-**22.46.** Pierce a hollow tube at its base and divide its full height by the ghaṭikās it takes to drain out. With those resulting digits, you next build instruments that mark the nāḍikās.
+**22.46.** Pierce a hollow tube at its base and divide its full height by the ghaṭikās it takes to drain out. With those resulting fingerbreadths, you next build instruments that mark the nāḍikās.
 
-**22.47.** Set up another tube with pellets held in a jar and spaced on a cord at intervals of those ghaṭikā-digits. On top sits a man, hollow inside, with a horizontal pin in the middle of his mouth.
+**22.47.** Set up another tube with pellets held in a jar and spaced on a cord at intervals of those fingerbreadths for a ghaṭikā. On top sits a man, hollow inside, with a horizontal pin in the middle of his mouth.
 
 **22.48.** Tie a gourd holding mercury to the cord that runs over the pin. As the water drains out, the man drops a pellet, and tortoises and the like work in the same way.
 
 **22.49.** A human figure or another creature built on top of four wheels sprays out water from its breasts, mouth, ears, and the like by means of jars filled with water.
 
-**22.50.** In the same way, make a bride and groom. Linked by the nāḍikā-digits, the bride is brought to the groom. Make battles of wrestlers, elephants, buffaloes, rams, and bearers of various weapons as well.
+**22.50.** In the same way, make a bride and groom. Linked by the fingerbreadths for a nāḍikā, the bride is brought to the groom. Make battles of wrestlers, elephants, buffaloes, rams, and bearers of various weapons as well.
 
-**22.51.** A peacock swallows and spits out a snake in segments marked by the ghaṭikā-digits. In the same way, with pellets on a cord and Vedic students and the like set on top,
+**22.51.** A peacock swallows and spits out a snake in segments marked by the fingerbreadths for a ghaṭikā. In the same way, with pellets on a cord and Vedic students and the like set on top,
 
 **22.52.** a drum or a bell struck by the lifting of a pin makes a sound. In this way, you can build thousands of instruments from this seed.
 
@@ -2124,19 +2124,19 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 ## Chapter 23
 
-**Measures** (*Māna*) — The nine measures of time (solar, lunar, sidereal, civil, human, ancestral, shining ones, Brahmā, and Jupiter), the six seasons, and deriving the Earth's shadow diameter. ([Sanskrit + notes for Chapter 23](chapters/ch23.md))
+**Measures** (*Māna*) — The nine measures of time (solar, lunar, sidereal, civil, human, and those of the ancestors, the gods, Brahmā, and Jupiter), the six seasons, and deriving the Earth's shadow diameter. ([Sanskrit + notes for Chapter 23](chapters/ch23.md))
 
-**23.1.** Years come from the solar measure, and months and lunar days from the lunar measure. Civil measures give days, the lords of the day, month, and year, and the mean planets. You do not get that without the measures of the Sun and Moon.
+**23.1.** Years come from the solar measure, and months and lunar days from the lunar measure. Civil measures give days, the rulers of the day, month, and year, and the mean planets. You do not get that without the measures of the Sun and Moon.
 
 **23.2.** The measures are solar, lunar, sidereal, and civil. With these you compute the planets. By the four measures separately, people here carry on their practical affairs.
 
-**23.3.** From the solar measure come yugas, years, equinoxes, solstices, seasons, and the increase and decrease of day and night. From the lunar measure come lunar days, half lunar days, intercalary months, omitted lunar days, and rites at new and full moons.
+**23.3.** From the solar measure come cycles, years, equinoxes, solstices, seasons, and the increase and decrease of day and night. From the lunar measure come lunar days, half lunar days, intercalary months, omitted lunar days, and rites at new and full moons.
 
-**23.4.** From the civil measure you determine the length of sacrifices and soma-pressings, the daily motion of the planets, fasts, periods of birth-impurity, medical treatments, rites of expiation, and other rites.
+**23.4.** From the civil measure you determine the length of offerings and soma-pressings, the daily motion of the planets, fasts, the days of impurity after a birth or a death, medical treatments, the rites that put things right, and other rites.
 
-**23.5.** Because the Sun and the other planets get their own civil days from the sidereal civil day, slow minds find the sidereal measure hard to grasp.
+**23.5.** Because the Sun and the other planets get their own civil days from the sidereal day, slow minds find the sidereal measure hard to grasp.
 
-**23.6.** The human measure and those of the ancestors, the shining ones, and Brahmā make eight measures stated for knowing formless time. The measure of Jupiter is a separate ninth.
+**23.6.** The human measure and those of the ancestors, the gods, and Brahmā make eight measures stated for knowing formless time. The measure of Jupiter is a separate ninth.
 
 **23.7.** From Capricorn onward, apportion the six seasons at two signs each according to the Sun's motion. They are late winter, spring, summer, the rains, autumn, and early winter.
 
@@ -2156,27 +2156,27 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **24.1.** Because you cannot clearly understand what is named without a name, the names for 1 and the numbers that follow are those well known in the world, beginning with the Moon.
 
-**24.2.** The yuga begins at the same moment: from sunrise in the south, from midnight in the west, from sunset in the north, and from noon in the east.
+**24.2.** The cycle begins at the same moment: from sunrise in the south, from midnight in the west, from sunset in the north, and from noon in the east.
 
-**24.3.** Because Sūrya, Indu, Puliśa, Romaka, Vasiṣṭha, Yavana, and others made this very same siddhānta, there is one siddhānta. What differs is the composition of the text.
+**24.3.** Because Sūrya, Indu, Puliśa, Romaka, Vasiṣṭha, Yavana, and others made this very same system, there is one system. What differs is the composition of the text.
 
-**24.4.** If siddhāntas differ, there are as many entries of the Sun into the signs as there are different versions. The correct siddhānta is the one for which the Sun rises due east at the equinox.
+**24.4.** If systems differ, there are as many entries of the Sun into the signs as there are different versions. The correct system is the one for which the Sun rises due east at the equinox.
 
 **24.5.** Examination of the Treatises, Mathematics, the five chapters starting with the Supplement on Mean Motion, the Grinding, Observation, the Supplement on the Stack of Meters, the Sphere,
 
-**24.6.** Instruments, Measures, and Names make up 14 chapters in the Brāhma siddhānta. Together with the first 10 chapters, there are 24 chapters.
+**24.6.** Instruments, Measures, and Names: these 14 chapters stand in the system of Brahmā. Together with the first 10 chapters, there are 24 chapters.
 
 **24.7.** When the illustrious Vyāghramukha, ornament of the illustrious Cāpa dynasty, was king, and 550 years of the Śaka kings had passed,
 
-**24.8.** Brahmagupta, son of Jiṣṇu, composed the exact Brāhma siddhānta at the age of 30 for the delight of good people, mathematicians, and those who know the sphere.
+**24.8.** Brahmagupta, son of Jiṣṇu, composed the exact system of Brahmā at the age of 30 for the delight of good people, mathematicians, and those who know the sphere.
 
-**24.9.** Because the result of the Dhyānagraha chapter is established by calculation in the Brāhma siddhānta, I have not written the Dhyānagraha of 72 āryā verses here.
+**24.9.** Because the result of the Dhyānagraha chapter is established by calculation in the system of Brahmā, I have not written the Dhyānagraha of 72 āryā verses here.
 
-**24.10.** Master Bhaṭabrahma, son of Jiṣṇu, who knows mathematics and the sphere, composed the exact Brāhma siddhānta in 1,008 āryā verses.
+**24.10.** Master Bhaṭabrahma, son of Jiṣṇu, who knows mathematics and the sphere, composed the exact system of Brahmā in 1,008 āryā verses.
 
 **24.11.** The Moon's Sine of the altitude, found as in a conjunction of a star and a planet, is equal to the one from the ascendant minus 3 signs taught for a solar eclipse. Because it takes so many operations, I did not compute it in a solar eclipse.
 
-**24.12.** Whoever states, even after a year, the Sine of the altitude and the shadow of the Sun when it stands in the southeast and southwest on a given day knows the Sun.
+**24.12.** Whoever states, even after a year, the Sine of the altitude and the shadow of the Sun when it stands in the southeast or the southwest on a given day knows the Sun.
 
 **24.13.** Whatever I have not stated here, an intelligent person should infer by reasoning from the sphere. This is the 24th chapter, the Chapter on Names, in 13 āryā verses.
 
@@ -2202,7 +2202,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **D.9.** For each day, add 1 to the weekday and subtract 1 nāḍikā minus 4 vināḍikās. Add 1 asterism to the anomaly, along with the quotient from 2 asterisms on what is measured by 4 ghaṭikās.
 
-**D.10.** East of the prime meridian of Ujjayinī, 1 nāḍikā for every 60 yojanas is positive, and west of it negative. Half the ascensional difference is also positive in the north and negative in the south.
+**D.10.** East of the prime meridian of Ujjayinī, 1 nāḍikā for every 60 yojanas is positive, and west of it negative. The ascensional difference is also positive in the north and negative in the south.
 
 **D.11.** Subtract a tenth part from the lunar days and add the Sun's asterisms. That gives the mean Moon. Increase the nāḍikās of the lunar day's span by their sixtieth part and subtract them from the anomaly.
 
@@ -2324,10 +2324,10 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **D.68.** Multiply the elapsed or remaining nāḍikās by 6 and divide by half the day to find the Sine. Multiply the Radius by the midday hypotenuse and divide by that Sine. The result is the hypotenuse.
 
-**D.69.** Multiply the midday hypotenuse by the Radius, divide by the hypotenuse, and take the arc of the result. Multiply that arc by half the day and divide by 15 to get the elapsed or remaining prāṇas of the day, in that order.
+**D.69.** Multiply the midday hypotenuse by the Radius, divide by the hypotenuse, and take the arc of the result. Multiply that arc by half the day and divide by 15 to get the elapsed or remaining breaths of the day, in that order.
 
 **D.70.** Subtract the Sine differences from the Sine in order, as many as will go. Multiply the remainder by 900 and divide by the first difference that could not be subtracted. Add 900 multiplied by the number of subtracted differences to get the arc.
 
 **D.71.** So Brahmagupta has condensed this into 72 āryā verses, exceedingly exact, for establishing the lunar day, the asterism, the day, the shadow, and the like.
 
-**D.72.** This chapter on the mental calculation of the planets, composed by Brahmagupta, son of Jiṣṇu, must not be given to a wicked person, an ungrateful person, an enemy, or a slanderer.
+**D.72.** This chapter on the mental calculation of the planets, composed by Brahmagupta, son of Jiṣṇu, must not be given to a wicked person, an ungrateful person, an enemy, or someone who makes a travesty of it.

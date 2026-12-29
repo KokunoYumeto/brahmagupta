@@ -32,7 +32,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 [Contents](#contents) · [Sanskrit and notes](chapters/ch01.md)
 
-**[1.1](chapters/ch01.md#11).** I bow to the ground before Mahādeva, the cause of the world's coming into being, its endurance and its dissolution. I will set out the Khaṇḍakhādyaka, which gives the same results as master Āryabhaṭa.
+**[1.1](chapters/ch01.md#11).** I bow to the ground before Mahādeva, the cause that makes the world arise, last, and dissolve. I will set out the Khaṇḍakhādyaka, which gives the same results as master Āryabhaṭa.
 
 **[1.2](chapters/ch01.md#12).** For weddings, births and the like, it is mostly impossible to do the everyday work with Āryabhaṭa's treatise day after day. That is why I give this shorter account, with results equal to his.
 
@@ -160,7 +160,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[3.8](chapters/ch03.md#38).** Subtract the degrees of declination from the latitude of your place, or add them to it, and keep the result. Subtract that result from 90 and take the Sine. This is the divisor. Multiply the Sine of the result you kept by 12 and divide by the divisor, and you get the midday shadow.
 
-**[3.9](chapters/ch03.md#39).** Take the sum or the difference of the degrees of declination and of latitude, subtract it from 3 signs, and take the Sine. Multiply the Radius by 12 and divide by this Sine. The result, in digits and their parts, is the midday shadow hypotenuse.
+**[3.9](chapters/ch03.md#39).** Take the sum or the difference of the degrees of declination and of latitude, subtract it from 3 signs, and take the Sine. Multiply the Radius by 12 and divide by this Sine. The result, in fingerbreadths and their parts, is the midday shadow hypotenuse.
 
 **[3.10](chapters/ch03.md#310).** Subtract the square of the gnomon from the square of the hypotenuse, and the square root is the shadow. Add the square of the gnomon to the square of the shadow, and the square root is the hypotenuse. Half the day less the hour angle is the elapsed part of the day, or the remaining part.
 
@@ -172,7 +172,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[3.14](chapters/ch03.md#314).** You can also get the divisor in another way. Take the elapsed part of the day in the forenoon, or the remaining part in the afternoon. Subtract the ascensional difference from it, take the direct Sine, and add the Sine of the ascensional difference. Where you have to add the ascensional difference, subtract its Sine at the end.
 
-**[3.15](chapters/ch03.md#315).** Multiply the end-Sine by the midday shadow hypotenuse and divide by the hypotenuse of the shadow. Subtract the result from the end-Sine. The arc of the remainder, taken as a Versed Sine, is the hour angle from midday, in prāṇas.
+**[3.15](chapters/ch03.md#315).** Multiply the end-Sine by the midday shadow hypotenuse and divide by the hypotenuse of the shadow. Subtract the result from the end-Sine. The arc of the remainder, taken as a Versed Sine, is the hour angle from midday, in breaths.
 
 **[3.16](chapters/ch03.md#316).** Take the result of that division once more. Diminish or increase it by the Sine of the ascensional difference, and take its arc as a direct Sine. Add or subtract the ascensional difference, and you get the elapsed part of the day in the forenoon, or the remaining part in the afternoon.
 
@@ -223,7 +223,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[6.3](chapters/ch06.md#63).** Subtract each planet's own node from its true place at the moment in question. For Mercury and Venus, subtract it from the fast apogee. Take the Sine of the remainder, multiply it by the planet's mean latitude, and divide by the last hypotenuse. That gives the latitude.
 
-**[6.4](chapters/ch06.md#64).** Multiply the latitude by the Sine of the planet's place plus 3 signs and divide by 371. The result is in minutes. When the latitude and the planet's half of the year have the same direction, north or south, subtract these minutes from the planet. When the directions differ, add them.
+**[6.4](chapters/ch06.md#64).** Multiply the latitude by the Sine of the point 3 signs ahead of the planet and divide by 371. The result is in minutes. When the latitude and the planet's half of the year have the same direction, north or south, subtract these minutes from the planet. When the directions differ, add them.
 
 **[6.5](chapters/ch06.md#65).** Multiply the latitude by the equinoctial shadow and divide by 12. When the latitude is north, take the result as negative for the rising ascendant and positive for the descendant. When the latitude is south, take it as positive for the rising ascendant and negative for the descendant.
 
@@ -240,9 +240,9 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[7.2](chapters/ch07.md#72).** Take the declinations of the Sun and the Moon in minutes. If the two are in the same hemisphere, find the difference, and if they are in different hemispheres, the sum. Take the Sine of it, multiply by the hypotenuse of the Moon's shadow, and divide by the Sine of the colatitude.
 
-**[7.3](chapters/ch07.md#73).** The digits of the equinoctial shadow always count as south. If the result has the same direction, add them to it, and if not, take the difference. This is the base, and it points to the side where the Moon is. The upright is 12. Take the square root of the sum of their squares.
+**[7.3](chapters/ch07.md#73).** The fingerbreadths of the equinoctial shadow always count as south. If the result has the same direction, add them to it, and if not, take the difference. This is the base, and it points to the side where the Moon is. The upright is 12. Take the square root of the sum of their squares.
 
-**[7.4](chapters/ch07.md#74).** That root is the hypotenuse. Divide the degrees between the Sun and the Moon by 15, and you have the bright part. Mark it off along the hypotenuse on a disk of the Moon 12 digits wide. Find the Moon's shadow in the same way as the Sun's.
+**[7.4](chapters/ch07.md#74).** That root is the hypotenuse. Divide the degrees between the Sun and the Moon by 15, and you have the bright part. Mark it off along the hypotenuse on a disk of the Moon 12 fingerbreadths wide. Find the Moon's shadow in the same way as the Sun's.
 
 <a id="ch08"></a>
 ## Chapter 8: Meetings of the Planets
@@ -352,7 +352,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[S1.19](chapters/s1.md#s119).** Repeat this with the planets for the moment you have found. Then decrease or increase those planets by their motions for the chosen ghaṭikās, and find the first quantity as before. That first quantity is the divisor of the minutes of half the sum of the diameters
 
-**[S1.20](chapters/s1.md#s120).** multiplied by the chosen ghaṭikās. Repeat this, and find the beginning and end from the nāḍikās you obtain. The calculation of vyatipāta and vaidhṛta is not found in treatises other than the Brāhma.
+**[S1.20](chapters/s1.md#s120).** multiplied by the chosen ghaṭikās. Repeat this, and find the beginning and end from the nāḍikās you obtain. The calculation of vyatipāta and vaidhṛta is not found in treatises other than that of Brahmā.
 
 <a id="s2"></a>
 ## Supplement 2: Supplement to the True Motion
@@ -372,7 +372,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[S3.1](chapters/s3.md#s31).** Once the Sun, the Sines, the declination, and the arcs have been corrected by the rules of the supplement, everything in the three questions is taken care of. That is why I do not treat it separately.
 
-**[S3.2](chapters/s3.md#s32).** The gnomon is 2 digits wide at the base, pointed like a needle at the tip, and 12 digits high. Bore a hole across it at the base and another at the tip. Hold it straight by a plumb line from the hole at the tip.
+**[S3.2](chapters/s3.md#s32).** The gnomon is 2 fingerbreadths wide at the base, pointed like a needle at the tip, and 12 fingerbreadths high. Bore a hole across it at the base and another at the tip. Hold it straight by a plumb line from the hole at the tip.
 
 **[S3.3](chapters/s3.md#s33).** The water clock is a copper vessel shaped like half a jar, light at the bottom, with a hole at the center, made so that 60 sinkings of it in water make one day and night.
 
@@ -387,11 +387,11 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[S4.3](chapters/s4.md#s43).** In the Sun's own daily motion, the corrections are negative, positive, negative, and positive in the four quadrants of the anomaly while the Sun is in the eastern half of the sky, and the opposite in the western half. In the Moon's own daily motion, they are in the western half the same as for the Sun in the eastern half. In the eastern half they are positive, negative, negative, and positive.
 
-**[S4.4](chapters/s4.md#s44).** Take the length of the day. In a lunar eclipse this is the Moon's day, and in a solar eclipse the Sun's. Add the elapsed part of that day or the remaining part, whichever is smaller. Add a fourth of the day as well, and divide by half the day. This gives you the number of minutes in a digit. A digit is as wide as six husked barley grains side by side.
+**[S4.4](chapters/s4.md#s44).** Take the length of the day. In a lunar eclipse this is the Moon's day, and in a solar eclipse the Sun's. Add the elapsed part of that day or the remaining part, whichever is smaller. Add a fourth of the day as well, and divide by half the day. This gives you the number of minutes in a fingerbreadth. A fingerbreadth is as wide as six husked barley grains side by side.
 
-**[S4.5](chapters/s4.md#s45).** Divide by this number of minutes in a digit to turn minutes into digits. Do so for half the diameter of the one that is seized, for half the diameter of the one that seizes, for the sum of these two halves, and for the latitude. For the Radius and the Sine of the deflection, use any divisor you like.
+**[S4.5](chapters/s4.md#s45).** Divide by this number of minutes in a fingerbreadth to turn minutes into fingerbreadths. Do so for half the diameter of the one that is seized, for half the diameter of the one that seizes, for the sum of these two halves, and for the latitude. For the Radius and the Sine of the deflection, use any divisor you like.
 
-**[S4.6](chapters/s4.md#s46).** Take a compass and draw three circles on the ground. Their radii, in digits, are half the diameter of the one that is seized, half the sum of the two diameters, and the Radius. Then establish the directions in this figure.
+**[S4.6](chapters/s4.md#s46).** Take a compass and draw three circles on the ground. Their radii, in fingerbreadths, are half the diameter of the one that is seized, half the sum of the two diameters, and the Radius. Then establish the directions in this figure.
 
 **[S4.7](chapters/s4.md#s47).** Mark the directions with the Sines of the deflection that belong to each, starting from the east for the Moon and from the west for the Sun. Lay off the latitudes to the opposite side for the Moon, and to their own side for the Sun.
 
@@ -419,13 +419,13 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[S4.19](chapters/s4.md#s419).** Subtract the node from the Sun. Take the minutes by which the remainder falls short of or exceeds half a circle or a full circle, and divide them by the sum of the two daily motions. That many days away lies the meeting of the Sun and the node. When this comes near the end of a month,
 
-**[S4.20](chapters/s4.md#s420).** it is the syzygy for an eclipse of the Sun. When it comes near the end of a half month, it is the syzygy for an eclipse of the Moon. If the remainder is greater, the meeting was earlier, and if it is smaller, the meeting is later. If no eclipse occurs at that syzygy, take 5, 24, 27, 6 for the Sun,
+**[S4.20](chapters/s4.md#s420).** it is the new moon for an eclipse of the Sun. When it comes near the end of a half month, it is the full moon for an eclipse of the Moon. If the remainder is greater, the meeting was earlier, and if it is smaller, the meeting is later. If no eclipse occurs at that new or full moon, take 5, 24, 27, 6 for the Sun,
 
 **[S4.21](chapters/s4.md#s421).** 5, 22, 12, 53 for the Moon, 0, 19, 42, 56 for its slow apogee, and for the Moon's node
 
-**[S4.22](chapters/s4.md#s422).** 0, 9, 22, 40, beginning with signs. Multiply these by the desired number of syzygies. When the syzygy is still to come, add them to the mean positions, but subtract them from the node. When it has already passed, do the opposite.
+**[S4.22](chapters/s4.md#s422).** 0, 9, 22, 40, beginning with signs. Multiply these by the number of steps to the new or full moon you want. When it is still to come, add them to the mean positions, but subtract them from the node. When it has already passed, do the opposite.
 
-**[S4.23](chapters/s4.md#s423).** Find the true positions and the rest for the Sun and the Moon as explained for an eclipse. In this way you get exact knowledge of syzygies and eclipses by calculation.
+**[S4.23](chapters/s4.md#s423).** Find the true positions and the rest for the Sun and the Moon as explained for an eclipse. In this way you get exact knowledge of new and full moons and of eclipses by calculation.
 
 <a id="s5"></a>
 ## Supplement 5: Supplement to Rising and Setting
@@ -541,13 +541,13 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[B.30](chapters/commentary.md#b30).** Multiply the number of days elapsed by 50 and divide by 1,296. Add 1,063 to the quotient, and add all this to the number of days elapsed. Divide by 180.
 
-**[B.31](chapters/commentary.md#b31).** The quotient is the number of syzygies. Divide it by 7 and count off the remainder, beginning with Brahmā, the lotus-born. Now look at what was left over from the division by 180. That is the part that has passed, and what it lacks of 180 is the part still to come. If either of the two is less than 15, this is the syzygy for an eclipse of the Moon. If either is less than 30, it is the syzygy for an eclipse of the Sun.
+**[B.31](chapters/commentary.md#b31).** The quotient is the number of eclipse times. Divide it by 7 and count off the remainder, beginning with Brahmā, the lotus-born. Now look at what was left over from the division by 180. That is the part that has passed, and what it lacks of 180 is the part still to come. If either of the two is less than 15, this is the time for an eclipse of the Moon. If either is less than 30, it is the time for an eclipse of the Sun.
 
 **[B.32](chapters/commentary.md#b32).** For the bite at a given time, and in the same way for the closing and the opening, mathematicians should always work out the base, the upright and the hypotenuse for the drawing. This holds for eclipses of the Sun and of the Moon.
 
 **[B.33](chapters/commentary.md#b33).** Find the Moon's rising ascendant and its descendant. Use the rising times to bring the rising ascendant up to the descendant, and you have the exact length of the Moon's day.
 
-**[B.34](chapters/commentary.md#b34).** If the hour angle is more than 15 ghaṭikās, subtract it from 30. Always turn what is left into prāṇas and take its Versed Sine.
+**[B.34](chapters/commentary.md#b34).** If the hour angle is more than 15 ghaṭikās, subtract it from 30. Always turn what is left into breaths and take its Versed Sine.
 
 **[B.35](chapters/commentary.md#b35).** Add 3 signs to the place of the one that is seized. Always calculate the declination of this point with the differences of declination set in reverse order, and calculate a Sine with the differences of the Sines in the same way. Each is the sum of the traversed differences.
 
@@ -585,7 +585,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[B.52](chapters/commentary.md#b52).** Take a point as the Sun. From it, lay off the base in its own direction. From the tip of the base, lay off the upright east or west, and from there draw the hypotenuse slantwise to the Sun.
 
-**[B.53](chapters/commentary.md#b53).** At the tip of the hypotenuse, draw the Moon with a radius of 6 digits. Bring the bright part into the disk along the hypotenuse. From the point it reaches, lay off a cord 6 digits long, again along the hypotenuse,
+**[B.53](chapters/commentary.md#b53).** At the tip of the hypotenuse, draw the Moon with a radius of 6 fingerbreadths. Bring the bright part into the disk along the hypotenuse. From the point it reaches, lay off a cord 6 fingerbreadths long, again along the hypotenuse,
 
 **[B.54](chapters/commentary.md#b54).** and make its inner tip the center. Draw a circle that passes through the Moon's disk. This gives you the bright piece and the dark piece of the Moon.
 
@@ -593,7 +593,7 @@ The handbook, its supplement, and the verses in Bhaṭṭotpala’s commentary: 
 
 **[B.56](chapters/commentary.md#b56).** Subtract half the sum of the diameters from the distance between the two planets, and you have a more exact distance. Divide it by 60, and the quotient is in cubits. Take what is left over,
 
-**[B.57](chapters/commentary.md#b57).** multiply it by 2, and divide by 5. The result is in digits. If the distance between the planets is less than half the sum of the diameters, know that one planet cuts into the other.
+**[B.57](chapters/commentary.md#b57).** multiply it by 2, and divide by 5. The result is in fingerbreadths. If the distance between the planets is less than half the sum of the diameters, know that one planet covers the other.
 
 **[B.58](chapters/commentary.md#b58).** Subtract the distance from half the sum of the diameters. What remains is the covered part. If it is greater than the diameter of the planet that is covered, the eclipse is total. If it is smaller, know that the eclipse is partial.
 
