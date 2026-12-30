@@ -6,7 +6,7 @@ Brahmagupta, the son of Jiṣṇu, wrote the *Brāhmasphuṭasiddhānta* in 628,
 
 **Where the English words come from.** [The glossary](translation/glossary_cited.tsv) gives the reason for each English word: most often the verse in which Brahmagupta's own rule fixes the quantity, or a Sanskrit commentator who explains the word. Words in square brackets do not stand in his verses; his commentators and later authors have them for the same things. Where we know that an earlier translator coined the English word, the translator is named.
 
-**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub) (EPUB, 0.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub) (EPUB, 0.9 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
 | | PDF | In the browser |
 | --- | --- | --- |
