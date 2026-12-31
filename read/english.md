@@ -1000,7 +1000,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **12.16.** Divide the total gain by the sum of the investments, and multiply each investment by that quotient to get the profits. When the profits are diminished or increased by given differences, increase the total gain by them in the first case or decrease it by them in the second, and compute each result as before. Then decrease each result by its own difference in the first case, or increase it by its own difference in the second.
 
-**12.17.** Subtract 1 from the number of terms, multiply by the common difference, and add the first term to get the last term. Half the sum of the first term and the last term is the middle term. Multiply that by the number of terms to get the sum.
+**12.17.** Subtract 1 from the number of terms, multiply by the common difference, and add the first term to get the last term. Half the sum of the first term and the last term is the middle amount. Multiply that by the number of terms to get the sum.
 
 **12.18.** Subtract the common difference from twice the first term, square the remainder, and add it to eight times the product of the sum and the common difference. Take the square root, subtract that same remainder, and divide by twice the common difference to get the number of terms.
 
@@ -1838,13 +1838,13 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **20.9.** Take the middle numbers you have formed and halve them. When the count is even, add the half in direct order and in reverse order. When the count is odd, subtract 1, then add the half in direct order and the half plus 1 in reverse order.
 
-**20.10.** When the count is even, proceed from the sopa in direct and reverse order, and do the same when the count is odd. When an entry is given, the first foot yields the accumulated layout-count, and the remaining syllables go at the end.
+**20.10.** When the count is even, proceed from the sopa in direct and reverse order, and do the same when the count is odd. When an entry is given, the first foot is the accumulated layout-count, and the remaining syllables go at the end.
 
 **20.11.** The count of equal, half-equal, and uneven meters is the product of the patterns of a foot, of a half-verse, and of the whole verse. Take the product of its own first count with the other feet, and for the class after it, take the product of the preceding counts with the count plus 1.
 
 **20.12.** Below the first entry, place the next pattern, keep the rest the same, and place the first pattern before it. That layout, the square minus the other class, is the listing of half-equal and uneven meters.
 
-**20.13.** When finding what is lost for half-equal and uneven meters, start from the last foot and take the product of the pattern-counts below each foot with its rank minus 1. For meters with equal pattern-counts, subtract 1, set it down separately, and divide by its own count or its square to get the result.
+**20.13.** When finding what is lost for half-equal and uneven meters, start from the last foot and take the product of the pattern-counts below each foot with its rank minus 1. Subtract 1, set it down separately, and divide by its own count or its square: the quotient is the number of meters with equal patterns.
 
 **20.14.** When a number is specified for half-equal and uneven meters, divide it by the pattern-count. The remainder gives the first foot, and the quotient plus 1 gives the next foot. Repeat this, or first add the part from dividing by the square and add 1.
 

@@ -114,7 +114,7 @@ Every proposed verse below scans cleanly as *āryā* (`30 + 27` morae, 0 faults,
 - **`20.10` (`MS 10`) — `open`** *(adopted `कल्प्योपचिते` → 1497 MS `कल्प्योपचितो`; Table 1 confirms `uddiṣṭa (alternative)`; `20.10b` verified as inverse of `20.8`, `20.10a` open)*
   > समसंख्यायां सोपात् क्रमोत्क्रमाभ्यां तथैव विषमायाम् ।
   > कल्प्योपचितो दृष्टे प्रथमः शेषाक्षराण्यन्ते ॥
-  *When the count is even, proceed from the sopa in direct and reverse order, and likewise when it is odd. When [an entry] is given, the first [foot yields] the accumulated layout-count, and the remaining syllables go at the end.*
+  *When the count is even, proceed from the sopa in direct and reverse order, and likewise when it is odd. When [an entry] is given, the first [foot] is the accumulated layout-count, and the remaining syllables go at the end.*
 
 ### Part II: Classical (*Laukika*) Heavy-and-Light Meter Combinatorics (`20.11`–`20.19`)
 
@@ -131,7 +131,7 @@ Every proposed verse below scans cleanly as *āryā* (`30 + 27` morae, 0 faults,
 - **`20.13` (`MS 13`) — `probable`** *(adopted avagraha `नष्टेऽन्त्यात्`; Table 1 confirms *naṣṭa*; meter rules out a simple copyist swap with `उद्दिष्टे`, and `20.13a` Horner multiplication $x \mapsto x K_i - (K_i - p_i)$ runs meter → index; single vs. two-step equal-meter reduction in `20.13b` awaits commentaries)*
   > नष्टेऽन्त्यात् स्वाधस्थोनकल्पघातोऽर्धतुल्यविषमाणाम् ।
   > व्येकः पृथक् स्ववर्गोद्धृतः फलं तुल्यकल्पानाम् ॥
-  *When finding what is lost for half-equal and uneven meters, start from the last foot, multiply by each foot's pattern-count, and subtract the patterns standing below it. For meters with equal pattern-counts, subtract 1, set it aside separately, and divide by its own count or its square to get the result.*
+  *When finding what is lost for half-equal and uneven meters, start from the last foot, multiply by each foot's pattern-count, and subtract the patterns standing below it. Subtract 1, set it aside separately, and divide by its own count or its square: the quotient is the number of meters with equal patterns.*
 
 - **`20.14` (`MS 14`) — `proved by calculation`** *(Table 1 confirms *uddiṣṭa*; meter rules out a simple copyist swap with `नष्टे`, and repeated division runs index → meter; mixed-radix generalization of Piṅgala 8.24–25)*
   > उद्दिष्टे कल्पहृतेऽतीतैः प्रथमः फले सरूपेऽन्यः ।
