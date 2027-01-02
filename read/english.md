@@ -1084,7 +1084,7 @@ Complete English translation of all 24 chapters and the appended *Dhyānagrahopa
 
 **12.58.** Multiply the divisor by the result. Divide that product by the multiplier to get the multiplicand, or by the multiplicand to get the multiplier. Multiply the multiplicand by the multiplier. Divide that product by the divisor to get the result, or by the result to get the divisor.
 
-**12.59.** If any two of the multiplicand, multiplier, divisor, and quotient are lost, reverse the two that remain visible and set them in those two empty places. They are the two desired values.
+**12.59.** If any two of the multiplicand, multiplier, divisor, and quotient are lost, let the two that are still visible change over to the empty places, and put two chosen numbers in the places they leave.
 
 **12.60.** Multiply either the multiplicand or the multiplier by the denominator of the divisor. Also multiply the divisor by the denominators of the multiplicand and the multiplier.
 
